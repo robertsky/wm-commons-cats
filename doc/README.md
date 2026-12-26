@@ -64,7 +64,7 @@ flowchart TB
     collect["Entity and boundary collection"]
   end
   subgraph storage["3 · Storage by deployment"]
-    graph[("Category graph")]
+    categoryIndex[("Category graph")]
     db[("Authoritative catalogue")]
     images["Raster cache and separately approved references"]
     geo[("Geographic index")]
@@ -102,7 +102,7 @@ flowchart TB
   end
   commons --> read
   places --> read
-  read --> crawl --> graph
+  read --> crawl --> categoryIndex
   read --> fetch --> decode
   decode -->|Minimal snapshot and provenance| db
   decode -->|Transient workspace| images
@@ -126,7 +126,7 @@ flowchart TB
   schema -->|Invalid| hold
   schema -->|Valid| reconcile
   context --> reconcile --> validate
-  graph --> validate
+  categoryIndex --> validate
   read -->|Live lookup| validate
   validate --> clear
   clear -->|No| hold
@@ -170,11 +170,11 @@ flowchart TD
   quota -->|Step limit reached| stop
   quota -->|Yes| reserve["Reserve quota and record attempt"] --> eligibility{"Exact payload still cleared at dispatch?"}
   eligibility -->|No| stop
-  eligibility -->|Yes| call["Commit intent, recheck at transport and dispatch"]
-  call -->|Uncertain| unknown["Keep charge and reconcile before retry"]
-  call -->|Known transient failure| pause
+  eligibility -->|Yes| providerRequest["Commit intent, recheck at transport and dispatch"]
+  providerRequest -->|Uncertain| unknown["Keep charge and reconcile before retry"]
+  providerRequest -->|Known transient failure| pause
   local --> save["Fenced transaction checks holds and commits result with progress"]
-  call -->|Validated response| save
+  providerRequest -->|Validated response| save
   save -.->|Trial only| checkpoint
   save -->|Recheck before next operation| check
   step -->|Complete| out["Commit unique proposals under current lease and holds"]

@@ -19,8 +19,8 @@ Apply the [security acceptance tests](security.md#security-acceptance-tests) thr
 ```mermaid
 flowchart TD
   contracts["ADRs 0007-0009: lifecycle, authority and job contracts"] --> foundation
-  foundation["0 · Foundation<br/>Composition root and import tests<br/>Loopback access and capability checks"] --> graph["1 · Category knowledge base<br/>Categories and read adapters<br/>Restricted category reads"]
-  graph --> intake["2 · Discovery and ingestion<br/>Discovery and media adapters<br/>Isolated media decoding"]
+  foundation["0 · Foundation<br/>Composition root and import tests<br/>Loopback access and capability checks"] --> categoryIndex["1 · Category knowledge base<br/>Categories and read adapters<br/>Restricted category reads"]
+  categoryIndex --> intake["2 · Discovery and ingestion<br/>Discovery and media adapters<br/>Isolated media decoding"]
   intake --> targets["Independent file and entity snapshots"] --> privacy["Local privacy routing and holds"]
   privacy --> benchmark["3 · Benchmark and evaluation<br/>Evaluation and fixture ports<br/>Adversarial fixtures"]
   benchmark --> geography["4 · Geospatial intelligence<br/>Geography and provider adapters<br/>Typed geographic inputs"]
