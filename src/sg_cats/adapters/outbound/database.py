@@ -57,12 +57,14 @@ class Database:
                     raise ValueError("Refusing to modify a non-catalogue SQLite database")
             q("CREATE TABLE IF NOT EXISTS sg_schema (version INTEGER PRIMARY KEY)")
             version = q("SELECT version FROM sg_schema").fetchone()
-            if version:
-                if version["version"] != 1:
-                    raise ValueError("Unknown catalogue version")
-                return
-            for folder in ("common", self.profile):
-                for sql in (root / folder / "001.sql").read_text("utf8").split(";"):
-                    if sql.strip():
-                        q(sql)
-            q("INSERT INTO sg_schema VALUES (1)")
+            current = version["version"] if version else 0
+            if current not in (0, 1, 2):
+                raise ValueError("Unknown catalogue version")
+            for number in range(current + 1, 3):
+                folders = ("common", self.profile) if number == 1 else ("common",)
+                for folder in folders:
+                    for sql in (root / folder / f"{number:03}.sql").read_text("utf8").split(";"):
+                        if sql.strip():
+                            q(sql)
+                q("DELETE FROM sg_schema")
+                q("INSERT INTO sg_schema VALUES (?)", number)

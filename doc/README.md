@@ -14,9 +14,9 @@
 
 The local application discovers Commons photographs within a geographic area, identifies visible subjects and proposes edits. The reviewer decides what to publish. Only the Commons userscript and QuickStatements perform Wikimedia edits.
 
-The repository includes the Singapore category crawler and the [Phase 0 fixture workflow](../README.md#run-the-phase-0-exercise). The diagrams describe the target system. Live processing, full review and publishing remain planned.
+The repository includes the [Phase 1 category index](category-index.md) and the [Phase 0 fixture workflow](../README.md#run-the-phase-0-exercise). The diagrams describe the target system. Live image processing, full review and publishing remain planned.
 
-The [pre-Phase 0 review](phase-0-review.md) maps all nine findings to decisions and delivery tests. Architecture decisions describe intended behaviour. See the Phase 0 checkpoint for the implemented subset.
+The [pre-Phase 0 review](phase-0-review.md) maps all nine findings to decisions and delivery tests. Architecture decisions describe intended behaviour. See the Phase 0 and Phase 1 checkpoints for the implemented subset.
 
 ## Code dependencies
 

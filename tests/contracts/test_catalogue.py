@@ -166,3 +166,67 @@ def test_evidence_change_while_tab_open(app):
         jobs.decide(reviewer, key, 1, "approved")
     jobs.decide(reviewer, key, 2, "approved")
     assert [d["outcome"] for d in jobs.snapshot(key)["history"]] == [None, "approved"]
+
+
+def test_graph_import_rollback_and_history(app, tmp_path, monkeypatch):
+    import categories
+    from sg_cats.application.refresh_categories import pin_work
+
+    store = app.graphs
+    path = tmp_path / "incoming.sqlite"
+    tick(app)
+    app.jobs.decide(reviewer, key, 1, "approved")
+    original = app.jobs.snapshot(key)
+    categories.build(path, lambda _: [], seed=True)
+    with pytest.raises(ValueError):
+        store.promote(path, categories.SCOPE)
+    categories.ensure(path, fetch=lambda _: [("Category:Bedok", True)])
+    first = store.promote(path, categories.SCOPE)
+    assert store.pin() == first
+    pinned = pin_work(store, SAMPLE)
+    app.jobs.enqueue(pinned)
+    categories.ensure(path, True, lambda _: [("Category:Jurong", True)])
+    stage = store._stage
+
+    def interrupt(q, graph):
+        stage(q, graph)
+        raise InterruptedError
+
+    with monkeypatch.context() as patch:
+        patch.setattr(store, "_stage", interrupt)
+        with pytest.raises(InterruptedError):
+            store.promote(path, categories.SCOPE)
+    assert store.pin() == first
+    with pytest.raises(ValueError):
+        store.promote(path, "wrong-scope")
+    second = store.promote(path, categories.SCOPE)
+    assert store.pin() == second != first
+    assert pin_work(store, pinned).graph_generation == first
+    assert app.jobs.snapshot(pinned.key)["inputs"]["graph_generation"] == first
+    assert pin_work(store, SAMPLE).key != pinned.key
+    assert store.children(first, categories.ROOT) == ["Category:Bedok"]
+    assert store.children(second, categories.ROOT) == ["Category:Jurong"]
+    assert app.jobs.snapshot(key) == original
+
+
+def test_existing_phase_zero_catalogue(tmp_path):
+    from pathlib import Path
+    import sqlite3
+    from sg_cats.adapters.outbound import database
+
+    migrations = Path(database.__file__).parent / "migrations"
+    path = tmp_path / "existing.sqlite"
+    con = sqlite3.connect(path)
+    try:
+        con.executescript((migrations / "common/001.sql").read_text())
+        con.executescript("CREATE TABLE sg_schema(version INTEGER PRIMARY KEY); INSERT INTO sg_schema VALUES(1);")
+        con.execute("INSERT INTO jobs(id,inputs,state,revision) VALUES (?, '{}','approved',1)", (key,))
+        con.execute("INSERT INTO proposals VALUES (?,1,'{}')", (key,))
+        con.execute("INSERT INTO decisions VALUES (?,1,'approved','local-operator',1234)", (key,))
+        con.commit()
+    finally:
+        con.close()
+    upgraded = build(Settings(location=str(path)))
+    assert upgraded.jobs.snapshot(key)["history"][0]["outcome"] == "approved"
+    with pytest.raises(LookupError):
+        upgraded.graphs.pin()

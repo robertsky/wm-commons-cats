@@ -158,6 +158,8 @@ Organise `tests/unit/` by domain and `tests/integration/` by adapter. Use `tests
 
 ## Existing crawler migration
 
+Phase 1 retains the two root compatibility modules. The domain now owns scope and category records. The refresh use case coordinates the Commons, SQLite graph and catalogue adapters. See the [index guide](category-index.md). Source seed files and the existing database have not moved.
+
 | Current path | Planned destination |
 |---|---|
 | `categories.py` | Split graph rules into `domains/categories/`, refresh orchestration into `application/`, HTTP and storage into outbound adapters, commands into `adapters/inbound/cli/` |

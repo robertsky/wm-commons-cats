@@ -29,6 +29,11 @@ class Work:
         return digest(self)
 
 
+@dataclass(frozen=True, kw_only=True)
+class GraphWork(Work):
+    graph_generation: str
+
+
 @dataclass(frozen=True)
 class Observation:
     subject: str

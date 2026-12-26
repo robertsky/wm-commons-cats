@@ -3,6 +3,7 @@ from dataclasses import dataclass, field
 from sg_cats.adapters.outbound.catalogue import Catalogue
 from sg_cats.adapters.outbound.database import Database
 from sg_cats.adapters.outbound.fixture import FixtureAnalyser
+from sg_cats.adapters.outbound.graph_store import GraphStore
 from sg_cats.application.observability.ports import Disabled
 from sg_cats.application.workflows.image_analysis import PythonRunner
 from sg_cats.application.workflows.ports import Workflow
@@ -27,9 +28,10 @@ class Settings:
 class App:
     jobs: Catalogue
     workflow: Workflow
+    graphs: GraphStore
 
 
 def build(settings=None, clock=None):
     settings = settings or Settings.environment()
     jobs = Catalogue(Database(settings.profile, settings.location, clock))
-    return App(jobs, PythonRunner(jobs, FixtureAnalyser(), Disabled()))
+    return App(jobs, PythonRunner(jobs, FixtureAnalyser(), Disabled()), GraphStore(jobs.db))

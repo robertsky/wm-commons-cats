@@ -76,6 +76,8 @@ Define Python modules, FastAPI entry point, configuration, profile-specific migr
 
 ## Phase 1 — Category knowledge base
 
+**Implementation checkpoint.** The [category index guide](category-index.md) covers the offline commands, read-only live checks, v3 snapshot format and catalogue promotion. The contract suite uses small deterministic full graphs for failure and concurrency cases. The bundled seed remains partial.
+
 **Storage trial.** Import a completed SQLite graph into staging. Interrupt promotion and verify the previous graph remains active.
 
 Integrate [categories.py](../categories.py) using the [existing refresh rules](../DECISIONS.md). Add ancestor and descendant queries, title search, redirects, category descriptions, Wikidata associations and live checks. Audit skipped branches.

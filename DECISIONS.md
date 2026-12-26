@@ -33,14 +33,14 @@ the previous snapshot. Run python -m unittest to check refresh behaviour.
 
 ## Geographic scope and cycles
 
-Check every child before enqueueing. scope.py accepts explicit Singapore location
+Check every child before enqueueing. scope.py delegates to the category domain for explicit Singapore location
 qualifiers and reviewed exact local titles in local.json, including neighbourhoods
 from https://commons.wikimedia.org/wiki/Category:Places_in_Singapore.
 Stop at foreign, wider regional and ambiguous titles. Nationality alone does
 not establish location. This conservative title heuristic can miss local sites
 or misclassify ambiguous names. Review SELECT parent, child FROM skipped
-before extending local.json. Start a fresh refresh after changing scope rules
-and set a new PRAGMA user_version in categories.py to invalidate old queues.
+before extending local.json. Changes to local.json change the scope fingerprint automatically.
+Bump the scope prefix in categories.py when changing rule semantics. SQLite user_version tracks the storage format.
 The skipped table is for audit only. Only accepted edges appear in offline results.
 A unique nodes.title and persistent done flag prevent re-expansion through cycles
 and shared parents. For recursive SQLite reads use UNION on title alone to
@@ -56,6 +56,14 @@ Send the following User-Agent on every API request, including retries and pagina
 On HTTP 429 honour Retry-After in seconds or as an HTTP date. If missing or
 invalid, wait 60, 120, 240 and 480 seconds between attempts. A fifth failure
 stops the run and preserves the crawl checkpoint.
+
+## Phase 1 category generations
+
+The standard-library CLI and scheduler share a nonblocking OS lock per index. A second writer fails promptly. The lock file may remain after the OS releases the lock. Do not delete it to force entry. Close readers on Windows and retry a failed replacement. A compatible completed stage can be promoted without downloading again.
+
+Version 2 graphs remain readable offline. Version 3 adds a generation ID, scope fingerprint, seed marker, bounded metadata and optional FTS5 trigram search. Legacy staging queues restart because their scope cannot be verified. Keep the last active database until replacement succeeds.
+
+Catalogue migration 002 stores immutable graph generations separately from editorial state. Only completed current-scope graphs can be promoted. Use the pinned generation on graph-dependent jobs. Preserve old generations for reproducibility. See [Phase 1 notes](doc/category-index.md).
 
 ## Commit messages
 
