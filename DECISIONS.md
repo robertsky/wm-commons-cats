@@ -60,3 +60,7 @@ stops the run and preserves the crawl checkpoint.
 ## Commit messages
 
 Use Conventional Commits 1.0.0 as requested by the project owner to keep change types consistent in Git history. See [AGENTS.md](AGENTS.md).
+
+## Phase 0 implementation
+
+The crawler stays standard-library only. The separate `sg_cats` package runs the synthetic exercise on a trusted loopback interface without authentication. See [ADRs 0007–0009](doc/decisions/) for retention, authority and recovery. Keep SQLite and the PostgreSQL/PostGIS trial on one repository contract. Bundle the versioned SQL with the Python wheel so installed commands do not depend on a repository checkout. Keep PostgreSQL a trial and do not install a scheduler task or enable live AI or wiki edits during Phase 0.

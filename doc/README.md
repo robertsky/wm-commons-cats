@@ -14,9 +14,9 @@
 
 The local application discovers Commons photographs within a geographic area, identifies visible subjects and proposes edits. The reviewer decides what to publish. Only the Commons userscript and QuickStatements perform Wikimedia edits.
 
-The repository already contains the Singapore category crawler and its SQLite graph. The other components below are planned. The diagrams use Mermaid.
+The repository includes the Singapore category crawler and the [Phase 0 fixture workflow](../README.md#run-the-phase-0-exercise). The diagrams describe the target system. Live processing, full review and publishing remain planned.
 
-The [pre-Phase 0 review](phase-0-review.md) maps all nine findings to decisions and delivery tests. Architecture decisions describe intended behaviour. Only the existing crawler is implemented.
+The [pre-Phase 0 review](phase-0-review.md) maps all nine findings to decisions and delivery tests. Architecture decisions describe intended behaviour. See the Phase 0 checkpoint for the implemented subset.
 
 ## Code dependencies
 

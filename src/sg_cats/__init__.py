@@ -1,0 +1,1 @@
+"""Offline categorisation foundation."""

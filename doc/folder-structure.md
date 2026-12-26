@@ -27,7 +27,6 @@ wm-commons-sg-cats/
 ├── web/                            # Local React application
 ├── userscript/                     # Independently built Commons importer
 ├── contracts/v1/                   # JSON schemas and compatibility fixtures
-├── migrations/                     # Versioned database changes by store
 ├── config/                         # Reviewed defaults, seeds and policy
 ├── benchmarks/                     # Dataset definitions and splits
 ├── tests/                          # Python and cross-application checks
@@ -151,7 +150,7 @@ Keep transient data under `var/tmp/` and time-limited extracts under `var/restri
 
 ## Data and tests
 
-Keep engine-specific migrations in `migrations/sqlite/` and `migrations/postgresql/`. Run common repository contracts against both, plus production-only locking and PostGIS tests. Select one adapter at startup. Reserve `adapters/outbound/duckdb/` for optional snapshot reporting. Server data directories are managed outside the repository.
+Phase 0 shares `adapters/outbound/catalogue.py` and selects the database dialect in `adapters/outbound/database.py`. Package SQL in `adapters/outbound/migrations/{common,sqlite,postgresql}/` so the installed CLI can migrate outside the source tree. Split engine packages when their implementations diverge. Run common repository contracts against both, plus production-only locking and PostGIS tests. Select one adapter at startup. Reserve `adapters/outbound/duckdb/` for optional snapshot reporting. Server data directories are managed outside the repository.
 
 Keep reviewed configuration in `config/` under `categories/`, `geography/`, `policies/` and `processing/`. Exclude `var/` from Git before use. Store databases in `var/db/` and separate `cache/`, `models/`, `references/`, `quarantine/`, `exports/`, `reports/`, `logs/` and `backups/` beneath `var/`. Keep credentials outside the repository. A separate folder alone provides no access control.
 

@@ -52,9 +52,11 @@ flowchart TD
 | M6 · Publisher | 10 | Export, preview, apply and reconcile changes |
 | M7 · Production readiness | 11 | Scale subject types that meet quality targets |
 
-The [review register](phase-0-review.md) tracks design closure. The checks below are future implementation gates. PostgreSQL with PostGIS is a trial profile. Routine local development remains SQLite-based.
+The [review register](phase-0-review.md) tracks design closure. Each phase lists its implementation gates. PostgreSQL with PostGIS is a trial profile. Routine local development remains SQLite-based.
 
 ## Phase 0 — Foundation and data contracts
+
+**Implementation checkpoint.** The [offline exercise](../README.md#run-the-phase-0-exercise) covers one synthetic snapshot, a deterministic analyser and local decisions. Shared tests in `tests/contracts/test_catalogue.py` exercise SQLite and a disposable PostgreSQL/PostGIS instance. The single-window reservation primitive simulates provider attempts. Multi-window scheduling, real media cleanup, live inference and publication belong to later phases. No system task is installed.
 
 **Storage trial.** Test repository contracts and migrations on SQLite and real PostgreSQL with PostGIS. Reject misconfigured production profiles.
 

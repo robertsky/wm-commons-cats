@@ -2,7 +2,25 @@
 
 The goal is to help Wikimedia Commons contributors find photographs taken in Singapore and suggest categories for the subjects visible in each image.
 
-**Available today** is a Python crawler that builds a local SQLite index of [Category:Singapore](https://commons.wikimedia.org/wiki/Category:Singapore) and its subcategories. You can browse the index offline. Image analysis, review and publishing are still on the [roadmap](doc/implementation.md).
+The Python crawler builds a local SQLite index of [Category:Singapore](https://commons.wikimedia.org/wiki/Category:Singapore) and its subcategories. Phase 0 also includes a separate offline review exercise. Live image analysis, the full review workspace and publishing remain on the [roadmap](doc/implementation.md).
+
+## Run the Phase 0 exercise
+
+From the repository root in PowerShell, install once and start the loopback server.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e ".[test,postgresql]"
+.\.venv\Scripts\python.exe -m sg_cats serve
+```
+
+Open [127.0.0.1:8765](http://127.0.0.1:8765), click **Run fixture** and approve or reject the synthetic proposal. Stop with Ctrl+C. Restarting preserves the decision. This trusts local processes and requires no login. Never expose it through a tunnel or proxy.
+
+The fixture uses a fixed observation without a photograph, AI credentials or Wikimedia calls. The CLI commands `python -m sg_cats run` and `python -m sg_cats status` use the same catalogue when run with the virtual environment's interpreter. Set `SG_CATS_DB` to a new path to start a separate exercise. The default is `var/db/catalogue.sqlite` relative to the working directory. Leave the crawler's `singapore.sqlite` separate.
+
+For the PostgreSQL trial set `SG_CATS_PROFILE=postgresql` and provide `SG_CATS_DSN` via the environment for a dedicated database with PostGIS enabled. Missing configuration fails without switching to SQLite. Do not use a live database.
+
+Run `.\.venv\Scripts\python.exe -m pytest -q tests test_categories.py`. To include the PostgreSQL contracts, set `SG_CATS_TEST_DSN` to a disposable PostGIS database with permission to create test schemas and the default search path. Tests create and remove a unique schema per case. Without this variable the PostgreSQL cases skip. Neither optional AI SDK is needed.
 
 ## Browse categories offline
 
