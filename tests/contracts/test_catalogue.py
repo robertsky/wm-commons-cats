@@ -230,3 +230,54 @@ def test_existing_phase_zero_catalogue(tmp_path):
     assert upgraded.jobs.snapshot(key)["history"][0]["outcome"] == "approved"
     with pytest.raises(LookupError):
         upgraded.graphs.pin()
+    assert upgraded.discovery.collection_files("col_missing") == []
+
+
+def test_discovery_store_contract(app):
+    from sg_cats.domains.discovery.model import (
+        CategoryExpectationStatus,
+        ChangeKind,
+        DiscoveredFile,
+        GeoPoint,
+        ImageVersion,
+        MediaInfoVersion,
+        SearchShard,
+        WikidataVersion,
+        canonical_digest,
+        evaluate_category_expectation,
+    )
+
+    store = app.discovery
+    store.create_collection("col_1", "Chinatown", {"category": "Category:Chinatown"})
+    shard = SearchShard("cat:1", "category", {"category": "Category:Chinatown"})
+    store.save_checkpoint("col_1", shard, {"gcmcontinue": "tok"}, "running")
+    pending = store.pending_checkpoints("col_1")
+    assert len(pending) == 1 and pending[0][1] == {"gcmcontinue": "tok"}
+    store.save_checkpoint("col_1", shard, None, "complete")
+    assert store.pending_checkpoints("col_1") == []
+
+    f1 = DiscoveredFile(
+        page_id=901,
+        title="File:Example.png",
+        page_rev_id=10,
+        image=ImageVersion("sha-v1", 50, 4, 4, "image/png", "https://upload.wikimedia.org/a.png"),
+        wikitext="original",
+        categories=("Category:Singapore",),
+        coordinates=GeoPoint(1.28, 103.84),
+        mediainfo=MediaInfoVersion("M901", 1, canonical_digest({"P180": ["Q1"]}), {"P180": ["Q1"]}),
+        wikidata=WikidataVersion("Q1", 1, canonical_digest({"a": 1})),
+    )
+    c1 = store.upsert_file("col_1", f1, None, "standard", "clear")
+    assert [c.kind for c in c1] == [ChangeKind.INITIAL]
+    # Re-upserting same file deduplicates within collection
+    assert store.upsert_file("col_1", f1, None, "standard", "clear") == []
+    assert len(store.collection_files("col_1")) == 1
+
+    # Independent MediaInfo statement update
+    f2 = replace(f1, mediainfo=MediaInfoVersion("M901", 2, canonical_digest({"P180": ["Q1", "Q2"]}), {"P180": ["Q1", "Q2"]}))
+    c2 = store.upsert_file("col_1", f2, None, "standard", "clear")
+    assert [c.kind for c in c2] == [ChangeKind.MEDIAINFO_EDITED]
+
+    exp = evaluate_category_expectation("Category:Future_SG", "exists", page_id=42)
+    store.record_category_expectation(exp)
+    assert store.category_expectation("Category:Future_SG").observed is CategoryExpectationStatus.CONCURRENTLY_CREATED

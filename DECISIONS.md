@@ -76,3 +76,7 @@ The crawler stays standard-library only. The separate `sg_cats` package runs the
 ## Wikimedia engineering guidance
 
 Adapt upstream observations in [engineering-notes.md](engineering-notes.md) because the source targets English Wikipedia and Wikidata. Keep Commons requests serial and retain local retry and snapshot policy. Recheck endpoint-specific assumptions before relying on them.
+
+## Phase 2 discovery and isolated ingestion
+
+Catalogue migration 003 adds collections, resumable search checkpoints, independent file/image/MediaInfo/Wikidata version snapshots, deduplicated collection membership, snapshot change history and category absence expectations while keeping SQLite and PostgreSQL on one contract. Media decoding runs in a separate isolated Python subprocess (`-I`) with a stripped environment (no secrets or proxy variables), bounded byte/pixel/frame/time limits, guaranteed transient raw file deletion and fresh PNG re-encoding that strips metadata chunks and trailing bytes. Local privacy screening runs before any external clearance and fails closed to `local` or `hold` on detector failure, crowds, portraits or potential minors. Ingestion telemetry records only opaque IDs, durations and outcome codes.

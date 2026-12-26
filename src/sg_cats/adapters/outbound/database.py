@@ -58,9 +58,9 @@ class Database:
             q("CREATE TABLE IF NOT EXISTS sg_schema (version INTEGER PRIMARY KEY)")
             version = q("SELECT version FROM sg_schema").fetchone()
             current = version["version"] if version else 0
-            if current not in (0, 1, 2):
+            if current not in (0, 1, 2, 3):
                 raise ValueError("Unknown catalogue version")
-            for number in range(current + 1, 3):
+            for number in range(current + 1, 4):
                 folders = ("common", self.profile) if number == 1 else ("common",)
                 for folder in folders:
                     for sql in (root / folder / f"{number:03}.sql").read_text("utf8").split(";"):

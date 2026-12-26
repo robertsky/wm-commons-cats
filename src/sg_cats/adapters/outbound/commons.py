@@ -45,9 +45,13 @@ class CommonsClient:
         self.sleep = sleep
 
     def query(self, **params):
-        params.update(action="query", format="json", formatversion=2, maxlag=5,
-                      prop="categoryinfo|pageprops|info|revisions", ppprop="wikibase_item",
-                      rvprop="content", rvslots="main")
+        params.setdefault("prop", "categoryinfo|pageprops|info|revisions")
+        if "pageprops" in params["prop"]:
+            params.setdefault("ppprop", "wikibase_item")
+        if "revisions" in params["prop"]:
+            params.setdefault("rvprop", "content")
+            params.setdefault("rvslots", "main")
+        params.update(action="query", format="json", formatversion=2, maxlag=5)
         request = Request(ENDPOINT + urlencode(params), headers={"User-Agent": USER_AGENT})
         for attempt in range(5):
             self.sleep(.5)
