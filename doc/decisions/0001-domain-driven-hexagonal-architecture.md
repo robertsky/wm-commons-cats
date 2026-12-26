@@ -34,4 +34,4 @@ The design adds interfaces, wiring and contract tests. Keep small domains flat a
 
 Enforce import direction and forbidden capabilities in architecture tests. Run the same approval and hold cases through each applicable entry point. Python imports alone cannot isolate a decoder or authenticate an export. Apply the [runtime security controls](../security.md) independently.
 
-Preserve the [existing crawler contract](../../decisions.md) during migration. A future change to dependency direction, publication authority or deployment boundaries should supersede this record with a new numbered ADR.
+Preserve the [existing crawler contract](../../DECISIONS.md) during migration. A future change to dependency direction, publication authority or deployment boundaries should supersede this record with a new numbered ADR.

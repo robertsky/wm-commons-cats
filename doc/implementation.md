@@ -76,7 +76,7 @@ Define Python modules, FastAPI entry point, configuration, profile-specific migr
 
 **Storage trial.** Import a completed SQLite graph into staging. Interrupt promotion and verify the previous graph remains active.
 
-Integrate [categories.py](../categories.py) using the [existing refresh rules](../decisions.md). Add ancestor and descendant queries, title search, redirects, category descriptions, Wikidata associations and live checks. Audit skipped branches.
+Integrate [categories.py](../categories.py) using the [existing refresh rules](../DECISIONS.md). Add ancestor and descendant queries, title search, redirects, category descriptions, Wikidata associations and live checks. Audit skipped branches.
 
 **Review closure test.** Coordinate every refresh path through one interprocess lock. Race scheduled and CLI refreshes with an open reader. Pin graph generations, reject seed promotion and preserve the last complete graph after interrupted replacement.
 

@@ -10,7 +10,7 @@
 
 [ADR 0001](decisions/0001-domain-driven-hexagonal-architecture.md) | [Folder structure](folder-structure.md)
 
-**Target architecture** · [Implementation phases and acceptance criteria](implementation.md) · [Security and prompt injection](security.md) · [Existing crawler decisions](../decisions.md)
+**Target architecture** · [Implementation phases and acceptance criteria](implementation.md) · [Security and prompt injection](security.md) · [Existing crawler decisions](../DECISIONS.md)
 
 The local application discovers Commons photographs within a geographic area, identifies visible subjects and proposes edits. The reviewer decides what to publish. Only the Commons userscript and QuickStatements perform Wikimedia edits.
 
@@ -214,7 +214,7 @@ In development use SQLite FTS5 for title search, Shapely and PyProj for geometry
 
 ### Discovery and provenance
 
-Combine polygons, bounding boxes or radii with category, uploader, date and explicit file filters. Subdivide dense searches, follow continuation and deduplicate by Commons page ID. Report gaps in coverage, especially files without coordinates. Follow the [Commons request policy](../decisions.md#commons-request-policy).
+Combine polygons, bounding boxes or radii with category, uploader, date and explicit file filters. Subdivide dense searches, follow continuation and deduplicate by Commons page ID. Report gaps in coverage, especially files without coordinates. Follow the [Commons request policy](../DECISIONS.md#commons-request-policy).
 
 Capture stable wiki and page identifiers, image hash and independently versioned file, MediaInfo and Wikidata state. Extract only permitted typed facts from wikitext and EXIF. Keep camera and subject coordinates distinct. Preserve source versions, region coordinates, model and prompt versions, evidence provenance, validation results and decisions under ADR 0007. Reacquire matching originals when needed. Never substitute another image for missing evidence.
 

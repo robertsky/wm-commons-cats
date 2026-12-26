@@ -166,6 +166,6 @@ Organise `tests/unit/` by domain and `tests/integration/` by adapter. Use `tests
 | `test_categories.py` | Domain unit tests and refresh integration tests |
 | `seed.json`, `local.json` | `config/categories/` |
 | `singapore.sqlite` | `var/db/singapore.sqlite` after explicit data migration |
-| [decisions.md](../decisions.md) | Retain as the crawler operating guide while existing commands are supported |
+| [DECISIONS.md](../DECISIONS.md) | Retain as the crawler operating guide while existing commands are supported |
 
 First capture existing behaviour in tests. Keep `python categories.py` and `categories.ensure()` compatible during migration. Check scheduled invocations, relative paths, interrupted crawl recovery, offline mode and atomic replacement on Windows. Avoid silently opening a new empty database when an existing index is present.
