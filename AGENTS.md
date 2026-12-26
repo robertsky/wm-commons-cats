@@ -33,3 +33,6 @@ These project rules apply to every agent working in this folder. Keep existing p
 - Report checks with their exact command or method, result, and the checkpoint they cover. Separate passed, failed, and not-run checks. Later edits can make an earlier pass stale. Verify relevant claims before repeating them as facts.
 - Preserve source files and uncommitted work. Do not reset, clean, stash, commit, push, deploy, or publish merely to prepare a handoff.
 - Mark complete only when the recorded acceptance criteria are satisfied. A handoff is continuation of unfinished work, not a claim that the task is done.
+## Wikimedia engineering
+
+Read [engineering-notes.md](engineering-notes.md) before changing Wikimedia queries, caching or recommendation evaluation. Preserve the Commons request and snapshot rules in [DECISIONS.md](DECISIONS.md).
