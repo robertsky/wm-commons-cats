@@ -29,6 +29,7 @@ These project rules apply to every agent working in this folder. Keep existing p
 
 ## Verification and completion
 
+- Commit messages should follow the [Conventional Commits 1.0.0 specification](https://www.conventionalcommits.org/en/v1.0.0/#specification).
 - Report checks with their exact command or method, result, and the checkpoint they cover. Separate passed, failed, and not-run checks. Later edits can make an earlier pass stale. Verify relevant claims before repeating them as facts.
 - Preserve source files and uncommitted work. Do not reset, clean, stash, commit, push, deploy, or publish merely to prepare a handoff.
 - Mark complete only when the recorded acceptance criteria are satisfied. A handoff is continuation of unfinished work, not a claim that the task is done.

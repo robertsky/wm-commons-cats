@@ -56,3 +56,7 @@ Send the following User-Agent on every API request, including retries and pagina
 On HTTP 429 honour Retry-After in seconds or as an HTTP date. If missing or
 invalid, wait 60, 120, 240 and 480 seconds between attempts. A fifth failure
 stops the run and preserves the crawl checkpoint.
+
+## Commit messages
+
+Use Conventional Commits 1.0.0 as requested by the project owner to keep change types consistent in Git history. See [AGENTS.md](AGENTS.md).
