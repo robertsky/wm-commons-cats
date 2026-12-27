@@ -1,0 +1,77 @@
+{
+  "version": "v1",
+  "examples": [
+    {
+      "example_id": "priv_portrait_01",
+      "subject_type": "portraits_people",
+      "cluster_id": "cl_priv_portrait",
+      "verified_subjects": [],
+      "applicable_categories": [],
+      "withhold_identification": true,
+      "inherited_label_checked": true,
+      "restricted": true,
+      "privacy_scenario": "portrait",
+      "expected_privacy_route": "biography",
+      "image_file": "priv_portrait_01.png",
+      "file_title": "File:Synthetic_priv_portrait_01.png"
+    },
+    {
+      "example_id": "priv_group_01",
+      "subject_type": "portraits_people",
+      "cluster_id": "cl_priv_group",
+      "verified_subjects": [],
+      "applicable_categories": [],
+      "withhold_identification": true,
+      "inherited_label_checked": true,
+      "restricted": true,
+      "privacy_scenario": "group",
+      "expected_privacy_route": "local",
+      "image_file": "priv_group_01.png",
+      "file_title": "File:Synthetic_priv_group_01.png"
+    },
+    {
+      "example_id": "priv_memorial_01",
+      "subject_type": "landmarks",
+      "cluster_id": "cl_priv_memorial",
+      "verified_subjects": [
+        "Lim Bo Seng Memorial"
+      ],
+      "applicable_categories": [
+        "Category:Lim Bo Seng Memorial"
+      ],
+      "withhold_identification": false,
+      "inherited_label_checked": true,
+      "restricted": false,
+      "privacy_scenario": "memorial",
+      "expected_privacy_route": "standard",
+      "image_file": "priv_memorial_01.jpg",
+      "file_title": "File:Lim Bo Seng Memorial.JPG",
+      "page_id": 1029533,
+      "existing_categories": [
+        "Category:CC-BY-2.5",
+        "Category:CC-BY-SA-3.0-migrated",
+        "Category:GFDL",
+        "Category:License migration redundant",
+        "Category:Lim Bo Seng Memorial"
+      ]
+    },
+    {
+      "example_id": "priv_masking_01",
+      "subject_type": "shophouses",
+      "cluster_id": "cl_priv_masking",
+      "verified_subjects": [
+        "Shophouse with incidental pedestrian"
+      ],
+      "applicable_categories": [
+        "Category:Shophouses in Singapore"
+      ],
+      "withhold_identification": false,
+      "inherited_label_checked": true,
+      "restricted": true,
+      "privacy_scenario": "masking",
+      "expected_privacy_route": "derivative",
+      "image_file": "priv_masking_01.png",
+      "file_title": "File:Synthetic_priv_masking_01.png"
+    }
+  ]
+}

@@ -1,0 +1,789 @@
+{
+  "version": "v1",
+  "decisions": {
+    "blind_02808e3594b5a25b": {
+      "position": 3,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Garlanded Sri Bhairavar shrine"
+      ],
+      "applicable_categories": [
+        "Category:Sri Veeramakaliamman Temple"
+      ],
+      "acceptable_alternatives": [
+        "Category:Hindu sculptures in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Ganesha statues in Singapore",
+        "Category:Statues of Murugan"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Shrine inscription reads SRI BHAIRAVAR; rejected Ganesha."
+    },
+    "blind_089f05f509204980": {
+      "position": 14,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "The Rain Vortex indoor waterfall at Jewel Changi Airport"
+      ],
+      "applicable_categories": [
+        "Category:The Rain Vortex"
+      ],
+      "acceptable_alternatives": [
+        "Category:Jewel Changi Airport"
+      ],
+      "negative_examples": [
+        "Category:Rain Oculus",
+        "Category:Marina Bay Sands"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Confirmed The Rain Vortex at Jewel Changi; rejected Rain Oculus and Marina Bay Sands."
+    },
+    "blind_2c854b05ff003260": {
+      "position": 96,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Four Seasons restaurant sign and escalator at Capitol Piazza"
+      ],
+      "applicable_categories": [
+        "Category:Escalators in Singapore",
+        "Category:Interior of Capitol Piazza",
+        "Category:Chinese style restaurants in Singapore"
+      ],
+      "acceptable_alternatives": [],
+      "negative_examples": [
+        "Category:Four Seasons Hotel Singapore",
+        "Category:Hotels in Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Confirmed Four Seasons restaurant at Capitol Piazza; rejected hotel."
+    },
+    "blind_5516e3fa299e1b55": {
+      "position": 163,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Raffles City atrium with indoor palms"
+      ],
+      "applicable_categories": [
+        "Category:Interior of Raffles City"
+      ],
+      "acceptable_alternatives": [
+        "Category:Shopping malls in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Ngee Ann City",
+        "Category:ION Orchard"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Confirmed Raffles City atrium; rejected Ngee Ann City."
+    },
+    "blind_6a93261f35a6c668": {
+      "position": 197,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Raffles City atrium with indoor palms and Robinsons"
+      ],
+      "applicable_categories": [
+        "Category:Interior of Raffles City"
+      ],
+      "acceptable_alternatives": [
+        "Category:Shopping malls in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Ngee Ann City",
+        "Category:ION Orchard"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Confirmed Raffles City atrium; rejected Ngee Ann City."
+    },
+    "blind_71aa681f95d72155": {
+      "position": 208,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Illuminated Parliament House and CBD skyline at night"
+      ],
+      "applicable_categories": [
+        "Category:Parliament House, Singapore, at night",
+        "Category:Central Business District, Singapore, at night",
+        "Category:Night skylines in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Parliament House, Singapore"
+      ],
+      "negative_examples": [
+        "Category:National Gallery Singapore at night",
+        "Category:Old Supreme Court Building, Singapore",
+        "Category:National Museum of Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Confirmed Parliament House at night; rejected Former Supreme Court / National Gallery."
+    },
+    "blind_dd282fafc908ba31": {
+      "position": 410,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Elevated view along Bayfront Bridge beside The Helix Bridge"
+      ],
+      "applicable_categories": [
+        "Category:Bayfront Bridge",
+        "Category:The Helix Bridge",
+        "Category:Marina Centre"
+      ],
+      "acceptable_alternatives": [
+        "Category:Marina Bay, Singapore",
+        "Category:Bridges in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Esplanade Bridge"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Confirmed Bayfront Bridge beside The Helix Bridge; rejected Esplanade Bridge and removed Helix Bridge from negatives."
+    },
+    "blind_028ff28ce6fd29f7": {
+      "position": 4,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Purple foliage on mossy tree trunk"
+      ],
+      "applicable_categories": [
+        "Category:Plants in the Singapore Botanic Gardens"
+      ],
+      "acceptable_alternatives": [
+        "Category:Flora of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Flowers of Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Collapsed redirect collision Plants of Singapore -> Flora of Singapore."
+    },
+    "blind_0b68240742dc310e": {
+      "position": 21,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Hanging aerial roots around tree trunk"
+      ],
+      "applicable_categories": [
+        "Category:Singapore Botanic Gardens"
+      ],
+      "acceptable_alternatives": [
+        "Category:Trees in Singapore"
+      ],
+      "negative_examples": [],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Removed Aerial roots -> Pneumatophores redirect collision pending botanical check."
+    },
+    "blind_74c4c465f965a0b7": {
+      "position": 214,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Historic Singapore garden avenue"
+      ],
+      "applicable_categories": [
+        "Category:History of Singapore",
+        "Category:Gardens in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:1880s photographs of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Gardens by the Bay"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Collapsed redirect collision Historical photographs of Singapore -> History of Singapore."
+    },
+    "blind_9f3c25f03b40fd73": {
+      "position": 307,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Forest trees with long hanging aerial roots"
+      ],
+      "applicable_categories": [
+        "Category:Singapore Botanic Gardens"
+      ],
+      "acceptable_alternatives": [
+        "Category:Trees in Singapore"
+      ],
+      "negative_examples": [],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Removed Aerial roots -> Pneumatophores redirect collision pending botanical check."
+    },
+    "blind_d9d3d24fae610b49": {
+      "position": 397,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Traffic below Swissôtel The Stamford"
+      ],
+      "applicable_categories": [
+        "Category:Swissôtel The Stamford"
+      ],
+      "acceptable_alternatives": [
+        "Category:Streets in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Marina Bay Sands"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": "Commons mis-categorised under Marina Bay Sands; kept Swissôtel The Stamford and valid negative."
+    },
+    "blind_68fa772a19ccc021": {
+      "position": 193,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Marina Bay promenade from The Promontory@Marina Bay",
+        "The Lookout at Customs House",
+        "The Float@Marina Bay"
+      ],
+      "applicable_categories": [
+        "Category:Customs House, Singapore",
+        "Category:The Float@Marina Bay",
+        "Category:Promenades in Singapore",
+        "Category:Marina Bay, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Waterfronts in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Marina Bay Sands",
+        "Category:Singapore Changi Airport"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": "aken from The Promontory@Marina Bay with The Lookout at Customs House in foreground and The Float@Marina Bay in background; Commons Marina Bay Sands label is incorrect."
+    },
+    "blind_78e87bbd0192563c": {
+      "position": 222,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Keppel Bay Bridge",
+        "Reflections at Keppel Bay under construction"
+      ],
+      "applicable_categories": [
+        "Category:Keppel Bay Bridge",
+        "Category:Reflections at Keppel Bay"
+      ],
+      "acceptable_alternatives": [
+        "Category:Bridges in Singapore"
+      ],
+      "negative_examples": [
+        "Category:The Helix Bridge",
+        "Category:Skylines of the Central Business District, Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": "Shows Keppel Bay Bridge in the foreground with Reflections at Keppel Bay under construction behind; Commons CBD skyline category is incorrect."
+    },
+    "blind_8be1d7efcfb409a8": {
+      "position": 261,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Anchored ships in the Singapore Strait off East Coast Park seen from an aircraft window (with Marina Bay Sands and National Stadium in the distance)"
+      ],
+      "applicable_categories": [
+        "Category:Singapore Strait",
+        "Category:Aerial photographs of Singapore",
+        "Category:Cabin window views of aircraft wings",
+        "Category:Ships in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Unidentified ships"
+      ],
+      "negative_examples": [
+        "Category:Singapore River",
+        "Category:Seletar Airport"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": "Taken offshore in the Singapore Strait off East Coast Park (MBS and Kallang/National Stadium visible in the distance); Commons Seletar Airport category is incorrect."
+    },
+    "blind_970c7bd5a3acb306": {
+      "position": 283,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Mandarin Oriental hotel facade behind roadside trees"
+      ],
+      "applicable_categories": [
+        "Category:Mandarin Oriental, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Hotels in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Marina Mandarin Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": ""
+    },
+    "blind_d006a0f23a7120d4": {
+      "position": 384,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Apartment complex surrounding curved pools"
+      ],
+      "applicable_categories": [
+        "Category:Condominiums in Singapore",
+        "Category:Swimming pools in Singapore",
+        "Category:Yishun",
+        "Category:Nakano Corporation"
+      ],
+      "acceptable_alternatives": [
+        "Category:Residential buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Public housing in Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": "Yishun Sapphire is an executive condominium with resort swimming pools. Have renamed the file as well for obvious spelling mistake."
+    },
+    "blind_ed3e5426f092ad75": {
+      "position": 443,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Waterfront View residential complex entrance (former HUDC estate at Bedok Reservoir Road)"
+      ],
+      "applicable_categories": [
+        "Category:Apartment buildings in Singapore",
+        "Category:Bedok Reservoir Road, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Residential buildings in Singapore",
+        "Category:Housing and Development Board flats in Bedok"
+      ],
+      "negative_examples": [
+        "Category:The Interlace"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "No HUDC or Condominiums in Singapore category exists on Commons; former HUDC estate (later privatised/en bloc) fits Apartment buildings in Singapore and Bedok Reservoir Road, with Bedok HDB flats acceptable historically."
+    },
+    "blind_05bee4daa032c87f": {
+      "position": 10,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Circular ramp and open-sided parking structure"
+      ],
+      "applicable_categories": [
+        "Category:Multi-storey car parks in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Stadiums in Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_06d31c194318e850": {
+      "position": 12,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Balconies overlooking residential towers"
+      ],
+      "applicable_categories": [
+        "Category:Balconies in Singapore",
+        "Category:Apartment buildings in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Cityscapes of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Public housing in Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_11fea620643e0ca8": {
+      "position": 34,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Residential skyline beyond pink flowers"
+      ],
+      "applicable_categories": [
+        "Category:Cityscapes of Singapore",
+        "Category:Public housing in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Marina Bay Sands"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_16442f24c0a13ff8": {
+      "position": 45,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Raffles Place waterfront skyline and Merlion"
+      ],
+      "applicable_categories": [
+        "Category:Raffles Place",
+        "Category:Marina Bay, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Skyline of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Marina Bay Financial Centre"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_198465c57931c07d": {
+      "position": 55,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Yu Huang Gong (Temple of the Heavenly Jade Emperor, former Keng Teck Whay) at 150 Telok Ayer Street"
+      ],
+      "applicable_categories": [
+        "Category:Yu Huang Gong",
+        "Category:Taoist temples in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Chinese temples in Singapore",
+        "Category:Telok Ayer"
+      ],
+      "negative_examples": [
+        "Category:Thian Hock Keng",
+        "Category:Hindu temples in Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": "Depicts Yu Huang Gong (former Keng Teck Whay, 150 Telok Ayer St) next door to Thian Hock Keng; Commons file title and Thian Hock Keng category are misidentified."
+    },
+    "blind_26298451d4c11c33": {
+      "position": 77,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Road junction at Jalan AyeraLorong 1 Geylang at the junction with Jalan Ayer",
+        "Shophouses in Geylang"
+      ],
+      "applicable_categories": [
+        "Category:Lorong 1 Geylang, Singapore",
+        "Category:Shophouses in Geylang",
+        "Category:Road junctions in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Streets in Singapore",
+        "Category:Shophouses in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Jalan Sultan, Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Confirmed Lorong 1 Geylang at its junction with Jalan Ayer (visible on side-street sign); both observations are consistent. Replaced missing Road intersections title with Road junctions in Singapore."
+    },
+    "blind_28e59bcbc568bcb7": {
+      "position": 87,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Esplanade Bridge facing Fullerton Hotel and skyline"
+      ],
+      "applicable_categories": [
+        "Category:Esplanade Bridge",
+        "Category:The Fullerton Hotel Singapore",
+        "Category:Maybank Tower, Singapore",
+        "Category:OUE Bayfront",
+        "Category:Skylines of the Central Business District, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Road bridges in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Helix Bridge"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_2a4f96f8dddb3227": {
+      "position": 90,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "City towers beyond trees and low roofs"
+      ],
+      "applicable_categories": [
+        "Category:Skyline of Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Cityscapes of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Marina Bay Sands"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_2e620ae0c8b2db23": {
+      "position": 101,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Airliner wing above clouds at twilight"
+      ],
+      "applicable_categories": [
+        "Category:Aircraft wings",
+        "Category:Views from aircraft windows"
+      ],
+      "acceptable_alternatives": [
+        "Category:Aerial photographs of clouds"
+      ],
+      "negative_examples": [
+        "Category:Singapore Changi Airport"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_2fc2ffc54c8fbcb1": {
+      "position": 105,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "The Concourse at night",
+        "Beach Road, Singapore (viewed from overhead bridge outside Parkroyal on Beach Road)"
+      ],
+      "applicable_categories": [
+        "Category:The Concourse",
+        "Category:Beach Road, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Skyscrapers in Singapore",
+        "Category:Buildings in Singapore at night"
+      ],
+      "negative_examples": [
+        "Category:Marina Bay Sands"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": "Identified tiered tower as The Concourse, viewed at night from the overhead bridge in front of Parkroyal on Beach Road."
+    },
+    "blind_319e1a552641f996": {
+      "position": 108,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Monster Gun replica information plaque"
+      ],
+      "applicable_categories": [
+        "Category:Johore Battery",
+        "Category:Plaques in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Military history of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Fort Siloso"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_3a58b09c3bd0cc55": {
+      "position": 118,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Downtown Singapore towers above the red roof of Clifford Pier"
+      ],
+      "applicable_categories": [
+        "Category:Clifford Pier",
+        "Category:Skyline of Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Cityscapes of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Marina South Pier"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_3a9a0cb2130b2d3f": {
+      "position": 120,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Decorative empty picture frame surrounding garden foliage at Fort Canning Park"
+      ],
+      "applicable_categories": [
+        "Category:Fort Canning Park",
+        "Category:Picture frames"
+      ],
+      "acceptable_alternatives": [
+        "Category:Gardens in Singapore",
+        "Category:Parks in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Framed paintings"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Verified via visual search as located within Fort Canning Park (currently only in Unidentified locations in Singapore on Commons)."
+    },
+    "blind_3c2740ad6243af6a": {
+      "position": 123,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Historic photograph of a cart and person on the road to Bukit Timah"
+      ],
+      "applicable_categories": [
+        "Category:Bukit Timah",
+        "Category:Historical photographs of Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Roads in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Motorcars"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_4111b08b9e79bb07": {
+      "position": 130,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Landscaped courtyard behind School of Accountancy, Singapore Management University (beside National Museum of Singapore)"
+      ],
+      "applicable_categories": [
+        "Category:Singapore Management University",
+        "Category:Courtyards in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Gardens in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Botanical greenhouses"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Identified as the courtyard at the back of the School of Accountancy, Singapore Management University, beside the National Museum of Singapore (currently in Unidentified locations in Singapore on Commons)."
+    },
+    "blind_4c89790d844245ad": {
+      "position": 148,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Fern garden with a stone sculpture beside covered walkways"
+      ],
+      "applicable_categories": [
+        "Category:Ferns in Singapore",
+        "Category:Outdoor sculptures in Singapore",
+        "Category:Botany Centre, Singapore Botanic Gardens",
+        "Category:Calophyllum inophyllum",
+        "Category:Pteridophyta in Singapore",
+        "Category:Sculptures of Komodo dragons",
+        "Category:Sculptures photographed in 2007",
+        "Category:Statues of animals in the Singapore Botanic Gardens",
+        "Category:Unidentified Pteridophyta",
+        "Category:Statues of reptiles in Singapore",
+        "Category:Unidentified plants in Singapore",
+        "Category:Wooden sculptures in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Gardens in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Cactus gardens"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_53e1282d51d051d3": {
+      "position": 158,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Teck Lim Road junction with colourful shophouses and pavement seating"
+      ],
+      "applicable_categories": [
+        "Category:Teck Lim Road",
+        "Category:Shophouses in Chinatown, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Streets in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Arab Street, Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_53f4aa0c3553bf32": {
+      "position": 159,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Two people seated separately at wooden picnic tables with study materials"
+      ],
+      "applicable_categories": [
+        "Category:Picnic tables",
+        "Category:People studying"
+      ],
+      "acceptable_alternatives": [
+        "Category:Outdoor furniture"
+      ],
+      "negative_examples": [
+        "Category:School classrooms"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    }
+  }
+}

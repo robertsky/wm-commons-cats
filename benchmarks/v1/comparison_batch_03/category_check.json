@@ -1,0 +1,1110 @@
+{
+  "Category:Agriculture in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Agricultural science in Singapore",
+      "Category:Agriculture by country",
+      "Category:Agriculture in Asia by country",
+      "Category:Ecology in Singapore",
+      "Category:Economy of Singapore",
+      "Category:Industry in Singapore"
+    ],
+    "revision": 747055102
+  },
+  "Category:Airport gate signs": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Airport terminal interiors": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Airport terminals": {
+    "exists": true,
+    "parents": [
+      "Category:Airport buildings",
+      "Category:Transport terminals"
+    ],
+    "revision": 1202224412
+  },
+  "Category:Angullia Mosque": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Arab Street, Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Kampong Glam",
+      "Category:Streets in Singapore by name"
+    ],
+    "revision": 1026477171
+  },
+  "Category:ArtScience Museum": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Atria in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Bershka stores": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Bicycle lanes in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Bodies of water in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Bodies of water by country",
+      "Category:Bodies of water in Asia by country",
+      "Category:Geography of Singapore",
+      "Category:Water in Singapore"
+    ],
+    "revision": 1069088412
+  },
+  "Category:Botanical greenhouses": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Bridges in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Bridges by country",
+      "Category:Bridges in Asia by country",
+      "Category:Structures in Singapore by function",
+      "Category:Transport in Singapore"
+    ],
+    "revision": 915119276
+  },
+  "Category:Bubble tea shops": {
+    "exists": true,
+    "parents": [
+      "Category:Bubble tea",
+      "Category:Tea beverage shops",
+      "Category:Tea shops"
+    ],
+    "revision": 1189787297
+  },
+  "Category:Buddhist reliefs": {
+    "exists": true,
+    "parents": [
+      "Category:Buddhist sculptures",
+      "Category:Religious reliefs by religion"
+    ],
+    "revision": 338421562
+  },
+  "Category:Buddhist shrines in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Buddhism in Singapore",
+      "Category:Buddhist shrines by country",
+      "Category:Shrines in Singapore"
+    ],
+    "revision": 917140037
+  },
+  "Category:Building interiors in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Building interiors by country",
+      "Category:Building interiors in Asia by country",
+      "Category:Buildings in Singapore"
+    ],
+    "revision": 685085307
+  },
+  "Category:Buildings in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Buildings by country",
+      "Category:Buildings in Asia by country",
+      "Category:Structures in Singapore"
+    ],
+    "revision": 933589475
+  },
+  "Category:Bukit Timah": {
+    "exists": true,
+    "parents": [
+      "Category:Bukit Timah Planning Area",
+      "Category:Places in Singapore"
+    ],
+    "revision": 495580481
+  },
+  "Category:Bus interchanges in Singapore": {
+    "exists": true,
+    "parents": [],
+    "revision": 951309263,
+    "redirect_to": "Bus interchanges and stations in Singapore"
+  },
+  "Category:Bus lanes in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Bus lanes by country",
+      "Category:Bus-related regulatory road signs in Singapore",
+      "Category:Lane movement signs in Singapore",
+      "Category:Road markings in Singapore",
+      "Category:Roads in Singapore"
+    ],
+    "revision": 359842702
+  },
+  "Category:Bus stops in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Bus stops by country",
+      "Category:Buses in Singapore",
+      "Category:Public transport in Singapore",
+      "Category:Street furniture in Singapore"
+    ],
+    "revision": 1267680463
+  },
+  "Category:Cactus gardens": {
+    "exists": true,
+    "parents": [
+      "Category:Botanical gardens",
+      "Category:Cactus collections"
+    ],
+    "revision": 1171216404
+  },
+  "Category:Cantonment Link": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Cantonment Road": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Changi": {
+    "exists": true,
+    "parents": [
+      "Category:Changi Planning Area",
+      "Category:Places in Singapore"
+    ],
+    "revision": 305026311
+  },
+  "Category:Chinatown, Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Chinatowns by country",
+      "Category:Chinatowns in Asia",
+      "Category:Chinatowns in Asia by city",
+      "Category:Chinese culture in Singapore",
+      "Category:Outram",
+      "Category:Places in Singapore"
+    ],
+    "revision": 331832703
+  },
+  "Category:Cityscapes of Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Clifford Pier": {
+    "exists": true,
+    "parents": [
+      "Category:Built in Singapore in 1933",
+      "Category:Collyer Quay, Singapore",
+      "Category:Marina Bay, Singapore",
+      "Category:Piers in Singapore"
+    ],
+    "revision": 332377322
+  },
+  "Category:Clothing stores in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Cloud Forest (Gardens by the Bay)": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Coconut plantations": {
+    "exists": true,
+    "parents": [
+      "Category:Coconuts",
+      "Category:Cocos nucifera",
+      "Category:Monoculture",
+      "Category:Orchards by crop",
+      "Category:Plantations"
+    ],
+    "revision": 602049883
+  },
+  "Category:Cocos nucifera": {
+    "exists": true,
+    "parents": [
+      "Category:Cocos (Arecaceae)",
+      "Category:Fruit-bearing plants by species",
+      "Category:Species of Arecaceae"
+    ],
+    "revision": 1100630498
+  },
+  "Category:Cocos nucifera in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Concrete bridges in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Construction sites in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Construction in Singapore",
+      "Category:Construction sites by country"
+    ],
+    "revision": 919235785
+  },
+  "Category:Courtyards in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Architectural elements in Singapore",
+      "Category:Courtyards by country"
+    ],
+    "revision": 874634634
+  },
+  "Category:Dams in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Barriers in Singapore",
+      "Category:Dams by city",
+      "Category:Dams by country",
+      "Category:Dams in Asia by country",
+      "Category:Flood protection in Singapore",
+      "Category:Hydraulic structures in Singapore",
+      "Category:Reservoirs in Singapore",
+      "Category:Singapore by topic",
+      "Category:Water supply infrastructure in Singapore"
+    ],
+    "revision": 828337939
+  },
+  "Category:Demolition of buildings in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Detached houses in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Detached houses by country",
+      "Category:Houses in Singapore"
+    ],
+    "revision": 902457911
+  },
+  "Category:Directional road signs in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Directional road signs by country",
+      "Category:Directional signs in Singapore",
+      "Category:Road signs in Singapore"
+    ],
+    "revision": 919242758
+  },
+  "Category:Double-decker buses in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Buses in Singapore by type",
+      "Category:Double-decker buses by country"
+    ],
+    "revision": 79506188
+  },
+  "Category:Electronic Road Pricing in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Electronic toll collection",
+      "Category:Road transport infrastructure in Singapore"
+    ],
+    "revision": 306429258
+  },
+  "Category:Expressway toll gantries": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Expressways in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Fast food restaurants in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Fast food in Singapore",
+      "Category:Fast food restaurants by country",
+      "Category:Restaurants in Singapore by type"
+    ],
+    "revision": 703624621
+  },
+  "Category:Ferns in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Ferris wheels in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Ferris wheels by country",
+      "Category:Visitor attractions in Singapore"
+    ],
+    "revision": 615433868
+  },
+  "Category:Floating docks": {
+    "exists": true,
+    "parents": [
+      "Category:Floating structures",
+      "Category:Jetties",
+      "Category:Marinas"
+    ],
+    "revision": 582901612
+  },
+  "Category:Flower Dome": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Framed paintings": {
+    "exists": true,
+    "parents": [
+      "Category:Framed images",
+      "Category:Painting frames",
+      "Category:Paintings with borders"
+    ],
+    "revision": 1282238268
+  },
+  "Category:Gardens by the Bay": {
+    "exists": true,
+    "parents": [
+      "Category:Botanical gardens in Singapore",
+      "Category:Marina Bay, Singapore",
+      "Category:Marina South",
+      "Category:Solarpunk"
+    ],
+    "revision": 1226685385
+  },
+  "Category:Gardens in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Gardens and parks in Singapore",
+      "Category:Gardens by city",
+      "Category:Gardens by country",
+      "Category:Gardens in Asia by country"
+    ],
+    "revision": 660568301
+  },
+  "Category:Gopeng Street": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Hindu goddesses": {
+    "exists": true,
+    "parents": [
+      "Category:Hindu deities",
+      "Category:Hinduism and women",
+      "Category:Indian goddesses",
+      "Category:Shaktism",
+      "Category:Women in Hindu mythology"
+    ],
+    "revision": 1077175693
+  },
+  "Category:Hindu reliefs": {
+    "exists": true,
+    "parents": [
+      "Category:Hindu sculptures",
+      "Category:Religious reliefs by religion"
+    ],
+    "revision": 393561688
+  },
+  "Category:Hindu sculptures in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Hindu art in Singapore",
+      "Category:Hindu sculptures by country",
+      "Category:Religious sculptures in Singapore"
+    ],
+    "revision": 393558998
+  },
+  "Category:Hindu shrines in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Hindu temples in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Hindu buildings in Singapore",
+      "Category:Hindu temples by country",
+      "Category:Kovils",
+      "Category:Temples in Singapore"
+    ],
+    "revision": 826791832
+  },
+  "Category:Historical markers in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Historical photographs of Singapore": {
+    "exists": true,
+    "parents": [],
+    "revision": 907954342,
+    "redirect_to": "History of Singapore"
+  },
+  "Category:Industrial estates in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Kampong Glam": {
+    "exists": true,
+    "parents": [
+      "Category:Kallang",
+      "Category:Malay culture in Singapore",
+      "Category:Rochor"
+    ],
+    "revision": 331959821
+  },
+  "Category:Lakes in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Litter bins in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Marina Bay": {
+    "exists": true,
+    "parents": [],
+    "revision": 951309002,
+    "redirect_to": "Marina Bay, Singapore"
+  },
+  "Category:Marina Bay Sands": {
+    "exists": true,
+    "parents": [
+      "Category:Built in Singapore in 2010",
+      "Category:Marina Bay, Singapore",
+      "Category:Moshe Safdie",
+      "Category:Resorts in Singapore",
+      "Category:Sheldon Adelson"
+    ],
+    "revision": 1001005947
+  },
+  "Category:Marina Bay Sands at night": {
+    "exists": true,
+    "parents": [
+      "Category:Marina Bay Sands",
+      "Category:Marina Bay, Singapore, at night",
+      "Category:Resorts in Singapore at night"
+    ],
+    "revision": 116965977
+  },
+  "Category:Marina Bay at night": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Marina South Pier": {
+    "exists": true,
+    "parents": [
+      "Category:Marina South",
+      "Category:Piers in Singapore"
+    ],
+    "revision": 336843695
+  },
+  "Category:Marinas in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Marinas by country",
+      "Category:Ports and harbours in Singapore"
+    ],
+    "revision": 902474205
+  },
+  "Category:Memorial plaques in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Mosques in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Islamic buildings in Singapore",
+      "Category:Mosques by country",
+      "Category:Mosques in Asia by country"
+    ],
+    "revision": 902042246
+  },
+  "Category:Motorcars": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Moving walkways in airports": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:No dogs signs": {
+    "exists": true,
+    "parents": [
+      "Category:Animal prohibition signs",
+      "Category:Dog-related signs",
+      "Category:No pets signs",
+      "Category:Side views of animals in art"
+    ],
+    "revision": 874087938
+  },
+  "Category:No smoking signs in Singapore": {
+    "exists": true,
+    "parents": [],
+    "revision": 789751917,
+    "redirect_to": "Smoking prohibition signs in Singapore"
+  },
+  "Category:Office buildings in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Commerce buildings in Singapore",
+      "Category:Office buildings by country",
+      "Category:Office buildings in Asia by country",
+      "Category:Offices in Singapore"
+    ],
+    "revision": 731481938
+  },
+  "Category:Office towers in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Open-air courtyards": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Outdoor furniture": {
+    "exists": true,
+    "parents": [
+      "Category:Furniture",
+      "Category:Outside"
+    ],
+    "revision": 809639819
+  },
+  "Category:Outdoor markets in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Outdoor sculptures in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Outdoor sculptures by country",
+      "Category:Public art in Singapore",
+      "Category:Sculptures in Singapore"
+    ],
+    "revision": 770515611
+  },
+  "Category:Parking signs in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Informational road signs in Singapore",
+      "Category:Parking in Singapore",
+      "Category:Parking signs by country",
+      "Category:Regulatory road signs in Singapore"
+    ],
+    "revision": 899895649
+  },
+  "Category:Parks in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Gardens and parks in Singapore",
+      "Category:Parks by city",
+      "Category:Parks by country",
+      "Category:Parks in Asia by country"
+    ],
+    "revision": 828117790
+  },
+  "Category:Pavilions in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Architectural elements in Singapore",
+      "Category:Pavilions by city",
+      "Category:Pavilions by country"
+    ],
+    "revision": 915130240
+  },
+  "Category:Payphones in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Pedestrian streets in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Pedestrian zones in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:People studying": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Picnic tables": {
+    "exists": true,
+    "parents": [
+      "Category:Benches with tables",
+      "Category:Furniture by type",
+      "Category:Garden furniture",
+      "Category:Multiple-seating furniture",
+      "Category:Outdoor tables",
+      "Category:Picnic places",
+      "Category:Picnics",
+      "Category:Tables by function"
+    ],
+    "revision": 828293668
+  },
+  "Category:Picture frames": {
+    "exists": true,
+    "parents": [
+      "Category:Decorative frames",
+      "Category:Photography accessories",
+      "Category:Picture framing"
+    ],
+    "revision": 853010148
+  },
+  "Category:Plaques in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Monuments and memorials in Singapore",
+      "Category:Plaques by country",
+      "Category:Signs in Singapore"
+    ],
+    "revision": 795493968
+  },
+  "Category:Public housing in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Public housing by country",
+      "Category:Public services of Singapore",
+      "Category:Residential buildings in Singapore"
+    ],
+    "revision": 915123498
+  },
+  "Category:Railway station platforms": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Ravenala madagascariensis": {
+    "exists": true,
+    "parents": [
+      "Category:Plant species named after Madagascar",
+      "Category:Ravenala",
+      "Category:Species of Strelitziaceae",
+      "Category:Trees in Madagascar"
+    ],
+    "revision": 1118850636
+  },
+  "Category:Reflections of trees in water": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Religious architecture in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Religious art in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Art in Singapore",
+      "Category:Religious art by country of location",
+      "Category:Religious art of Singapore"
+    ],
+    "revision": 625555112
+  },
+  "Category:Religious sculptures in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Religious art in Singapore",
+      "Category:Religious sculptures by country of location",
+      "Category:Sculptures in Singapore by subject"
+    ],
+    "revision": 624902331
+  },
+  "Category:Residential buildings in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Accommodation buildings in Singapore",
+      "Category:Residential buildings by country",
+      "Category:Residential buildings in Asia by country"
+    ],
+    "revision": 917137094
+  },
+  "Category:Residential high-rises in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Restaurants in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Eating establishments in Singapore",
+      "Category:Restaurants by country",
+      "Category:Restaurants in Asia by country"
+    ],
+    "revision": 877080721
+  },
+  "Category:Road junctions in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Road junctions by country",
+      "Category:Roads in Singapore"
+    ],
+    "revision": 837875951
+  },
+  "Category:Road signs in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Road signs by city",
+      "Category:Road signs by country",
+      "Category:Road transport infrastructure in Singapore",
+      "Category:Signs in Singapore",
+      "Category:Street furniture in Singapore"
+    ],
+    "revision": 683677002
+  },
+  "Category:Road transport in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Land transport in Singapore",
+      "Category:Road transport by country",
+      "Category:Road transport in Asia"
+    ],
+    "revision": 919322304
+  },
+  "Category:Roads in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Road transport infrastructure in Singapore",
+      "Category:Roads by country",
+      "Category:Roads in Asia by country"
+    ],
+    "revision": 347732704
+  },
+  "Category:Rubber plantations": {
+    "exists": true,
+    "parents": [
+      "Category:Hevea brasiliensis (cultivation)",
+      "Category:Latex",
+      "Category:Monoculture",
+      "Category:Natural rubber",
+      "Category:Non-timber forest products",
+      "Category:Plant sap",
+      "Category:Plantations"
+    ],
+    "revision": 803391041
+  },
+  "Category:School classrooms": {
+    "exists": true,
+    "parents": [
+      "Category:Classrooms by type",
+      "Category:School rooms"
+    ],
+    "revision": 375939463
+  },
+  "Category:Seaports in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Sentosa": {
+    "exists": true,
+    "parents": [
+      "Category:Southern Islands, Singapore"
+    ],
+    "revision": 307856299
+  },
+  "Category:Shihlin Taiwan Street Snacks": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Shophouses in Chinatown, Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Chinatown, Singapore",
+      "Category:Shophouses in Singapore"
+    ],
+    "revision": 110067735
+  },
+  "Category:Shophouses in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Retail buildings in Singapore",
+      "Category:Shophouses"
+    ],
+    "revision": 559698456
+  },
+  "Category:Shopping mall interiors in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Shops in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Retail buildings in Singapore",
+      "Category:Shops by country",
+      "Category:Shops in Asia by country"
+    ],
+    "revision": 907242846
+  },
+  "Category:Signs in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Communication in Singapore",
+      "Category:Objects in Singapore",
+      "Category:Signs by country",
+      "Category:Signs in Asia",
+      "Category:Symbols of Singapore"
+    ],
+    "revision": 829125789
+  },
+  "Category:Singapore Flyer": {
+    "exists": true,
+    "parents": [
+      "Category:Buildings by Kisho Kurokawa",
+      "Category:Built in Singapore in 2008",
+      "Category:Ferris wheels in Singapore",
+      "Category:Ferris wheels in racing circuits",
+      "Category:Marina Bay, Singapore"
+    ],
+    "revision": 1014782005
+  },
+  "Category:Singapore Sports Hub": {
+    "exists": true,
+    "parents": [
+      "Category:Built in Singapore in 2014",
+      "Category:Kallang",
+      "Category:Sports venues in Singapore"
+    ],
+    "revision": 306946320
+  },
+  "Category:Singapore Strait": {
+    "exists": true,
+    "parents": [
+      "Category:Straits of Singapore"
+    ],
+    "revision": 652852629
+  },
+  "Category:Skyline of Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Sri Mariamman Temple, Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Built in Singapore in 1843",
+      "Category:Devi temples in Singapore",
+      "Category:Mariamman temples",
+      "Category:National monuments of Singapore",
+      "Category:South Bridge Road, Singapore",
+      "Category:Swan & Maclaren"
+    ],
+    "revision": 1084441472
+  },
+  "Category:Sri Veeramakaliamman Temple": {
+    "exists": true,
+    "parents": [
+      "Category:Devi temples in Singapore",
+      "Category:Serangoon Road, Singapore"
+    ],
+    "revision": 823724413
+  },
+  "Category:Staircases in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Staircases by country",
+      "Category:Stairs in Singapore"
+    ],
+    "revision": 908833180
+  },
+  "Category:Statues of Durga": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Statues of Ganesha": {
+    "exists": true,
+    "parents": [
+      "Category:Sculptures of Ganesha",
+      "Category:Statues of Hindu deities"
+    ],
+    "revision": 676861777
+  },
+  "Category:Statues of Nataraja": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Statues of Vishnu": {
+    "exists": true,
+    "parents": [
+      "Category:Sculptures of Vishnu",
+      "Category:Statues of Hindu deities"
+    ],
+    "revision": 803881227
+  },
+  "Category:Street furniture in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Street furniture by country",
+      "Category:Streets in Singapore",
+      "Category:Structures in Singapore by function"
+    ],
+    "revision": 1026477615
+  },
+  "Category:Street name signs in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Streets in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Roads in Singapore",
+      "Category:Streets by country",
+      "Category:Streets in Asia"
+    ],
+    "revision": 1223863075
+  },
+  "Category:Sultan Mosque": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Suspension bridges": {
+    "exists": true,
+    "parents": [
+      "Category:Bridges by type",
+      "Category:Hanging objects",
+      "Category:Tensile structures"
+    ],
+    "revision": 721373106
+  },
+  "Category:Teck Lim Road": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Telecommunications in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Communication in Singapore",
+      "Category:Electronics in Singapore",
+      "Category:Singapore by topic",
+      "Category:Technology in Singapore",
+      "Category:Telecommunications by city",
+      "Category:Telecommunications by country"
+    ],
+    "revision": 1125936463
+  },
+  "Category:Telephone booths": {
+    "exists": true,
+    "parents": [
+      "Category:Booths",
+      "Category:Communication buildings",
+      "Category:Pay phones",
+      "Category:Street furniture",
+      "Category:Telephones"
+    ],
+    "revision": 528386908
+  },
+  "Category:Terraced public housing in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Toll booths": {
+    "exists": true,
+    "parents": [],
+    "revision": 74165271,
+    "redirect_to": "Tollbooths"
+  },
+  "Category:Trees in Singapore": {
+    "exists": true,
+    "parents": [
+      "Category:Flora of Singapore",
+      "Category:Trees by country",
+      "Category:Trees in Asia by country"
+    ],
+    "revision": 1063359494
+  },
+  "Category:Undersides of bridges": {
+    "exists": true,
+    "parents": [
+      "Category:Bridge elements",
+      "Category:Views under bridges",
+      "Category:Worm's-eye view"
+    ],
+    "revision": 658304062
+  },
+  "Category:Victoria Theatre and Concert Hall": {
+    "exists": true,
+    "parents": [
+      "Category:Buildings by Regent Alfred John Bidwell",
+      "Category:Buildings named after Victoria of the United Kingdom",
+      "Category:Built in Singapore in 1862",
+      "Category:Built in Singapore in 1905",
+      "Category:Civic District, Singapore",
+      "Category:Concert halls in Singapore",
+      "Category:National monuments of Singapore",
+      "Category:Theaters in Singapore",
+      "Category:Visitor attractions in Singapore"
+    ],
+    "revision": 1041936308
+  },
+  "Category:Warning signs about monkeys": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Water infrastructure in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:World War I memorials in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:World War II memorials in Singapore": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  },
+  "Category:Zara stores": {
+    "exists": false,
+    "parents": [],
+    "revision": null
+  }
+}

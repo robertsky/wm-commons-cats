@@ -1,0 +1,2721 @@
+{
+  "batch": 7,
+  "retrieved_utc": "2026-12-27T04:03:47.753696+00:00",
+  "baseline_sha256": "d89dd3d33971b01c2784003454880eb29c40f278b930428c89fe31e07e6ceb86",
+  "sources_sha256": "c8f63e36f3950640a5717b05c5b307fe4727436d1879df110c4dcbe470c6713b",
+  "summary": {
+    "files": 54,
+    "applicable": 93,
+    "exact": 18,
+    "files_with_exact": 17,
+    "missing_applicable": 28,
+    "findings": {
+      "context": 36,
+      "match": 1,
+      "candidate": 4,
+      "review": 4,
+      "vocabulary": 6,
+      "alias": 3
+    }
+  },
+  "records": [
+    {
+      "position": 325,
+      "example_id": "blind_a9a2e6c771ebf13c",
+      "page_id": 171991145,
+      "file_title": "File:MacRitchie Reservoir 08-08-2025(14).jpg",
+      "revision": 1319909312,
+      "source_category": "MacRitchie Reservoir",
+      "sampling_class": "parks_natural_features",
+      "blind_subjects": [
+        "Tree-lined path beside wire fence"
+      ],
+      "uncertainty": "Site unclear",
+      "applicable_categories": [
+        "Category:Footpaths in Singapore",
+        "Category:Fences in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Trees in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Boardwalks in Singapore"
+      ],
+      "commons_visible": [
+        "Category:MacRitchie Reservoir"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Fences in Singapore",
+        "Category:Footpaths in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:MacRitchie Reservoir"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Footpaths in Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The source identifies MacRitchie Reservoir. Footpaths in Singapore lacks an exact page; Fences in Singapore is secondary."
+    },
+    {
+      "position": 326,
+      "example_id": "blind_aa016cbef1c53b1d",
+      "page_id": 22582369,
+      "file_title": "File:Armenian Church, Singapore - 20100815-06.jpg",
+      "revision": 1151831326,
+      "source_category": "Armenian Church, Singapore",
+      "sampling_class": "religious_buildings",
+      "blind_subjects": [
+        "White columned church with steeple"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Armenian Church, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Churches in Singapore"
+      ],
+      "negative_examples": [
+        "Category:St Andrew's Cathedral, Singapore"
+      ],
+      "commons_visible": [
+        "Category:Armenian Church, Singapore"
+      ],
+      "exact_matches": [
+        "Category:Armenian Church, Singapore"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [],
+      "commons_only_after_redirects": [],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:St Andrew's Cathedral, Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "match",
+      "note": "Armenian Church, Singapore agrees with the file and its sole visible category."
+    },
+    {
+      "position": 327,
+      "example_id": "blind_aab51645a6a2ba64",
+      "page_id": 102414440,
+      "file_title": "File:ION Orchard L4 2014.jpg",
+      "revision": 1308010583,
+      "source_category": "Interior of ION Orchard",
+      "sampling_class": "interiors",
+      "blind_subjects": [
+        "Crate and Barrel mall storefront"
+      ],
+      "uncertainty": "Mall name unclear",
+      "applicable_categories": [
+        "Category:Crate & Barrel",
+        "Category:Shopping mall interiors in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Shopping malls in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Outdoor markets in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Interior of ION Orchard"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Crate & Barrel",
+        "Category:Shopping mall interiors in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Interior of ION Orchard"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Shopping mall interiors in Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Outdoor markets in Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The source identifies Interior of ION Orchard. Shopping mall interiors in Singapore lacks an exact page; Crate & Barrel is a possible storefront addition."
+    },
+    {
+      "position": 328,
+      "example_id": "blind_aaca8b1bc837fcc4",
+      "page_id": 830623,
+      "file_title": "File:Esplanade concert hall reception.jpg",
+      "revision": 896843038,
+      "source_category": "Interior of the Esplanade - Theatres on the Bay",
+      "sampling_class": "interiors",
+      "blind_subjects": [
+        "Staircase behind spiked glass facade"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Esplanade – Theatres on the Bay",
+        "Category:Stairs in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Building interiors in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Singapore Indoor Stadium"
+      ],
+      "commons_visible": [
+        "Category:Interior of the Esplanade - Theatres on the Bay"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Esplanade - Theatres on the Bay",
+        "Category:Stairs in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Interior of the Esplanade - Theatres on the Bay"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {
+        "Category:Esplanade – Theatres on the Bay": "Category:Esplanade - Theatres on the Bay"
+      },
+      "finding": "context",
+      "note": "Esplanade – Theatres on the Bay redirects to Esplanade - Theatres on the Bay; Commons uses the more specific Interior of the Esplanade - Theatres on the Bay."
+    },
+    {
+      "position": 329,
+      "example_id": "blind_aacf252b9d72a26b",
+      "page_id": 1295831,
+      "file_title": "File:SG haze-esplanadebridge.JPG",
+      "revision": 1141886412,
+      "source_category": "Esplanade Bridge",
+      "sampling_class": "roads_infrastructure",
+      "blind_subjects": [
+        "Umbrella cart beneath waterfront bridge"
+      ],
+      "uncertainty": "Bridge name unclear",
+      "applicable_categories": [
+        "Category:Bridges in Singapore",
+        "Category:Street vendors in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Waterfronts in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Suspension bridges in Singapore"
+      ],
+      "commons_visible": [
+        "Category:2006 haze in Singapore",
+        "Category:Esplanade Bridge"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Bridges in Singapore",
+        "Category:Street vendors in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:2006 haze in Singapore",
+        "Category:Esplanade Bridge"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [
+          "Category:Waterfronts in Singapore"
+        ],
+        "negative_examples": [
+          "Category:Suspension bridges in Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Commons identifies Esplanade Bridge and 2006 haze in Singapore. Street vendors in Singapore is a possible secondary addition."
+    },
+    {
+      "position": 330,
+      "example_id": "blind_ab2daf713d76bf62",
+      "page_id": 171789403,
+      "file_title": "File:Kallang 06-08-2025(2).jpg",
+      "revision": 1323001946,
+      "source_category": "Road signs in Singapore",
+      "sampling_class": "signs_plaques_inscriptions",
+      "blind_subjects": [
+        "Directional sign for Geylang and Kallang"
+      ],
+      "uncertainty": "Destinations do not establish location",
+      "applicable_categories": [
+        "Category:Direction signs in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Road signs in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Street name signs in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Kallang",
+        "Category:Road signs in Singapore"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [
+        "Category:Road signs in Singapore"
+      ],
+      "blind_only_after_redirects": [
+        "Category:Direction signs in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Kallang",
+        "Category:Road signs in Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Direction signs in Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Street name signs in Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The alternative Road signs in Singapore matches and Commons adds Kallang. Direction signs in Singapore lacks an exact page."
+    },
+    {
+      "position": 331,
+      "example_id": "blind_ace7cdf0f256109d",
+      "page_id": 30075591,
+      "file_title": "File:Interior of Sim Lim Square, Singapore - 20070127-04.jpg",
+      "revision": 1285845368,
+      "source_category": "Interior of Sim Lim Square",
+      "sampling_class": "interiors",
+      "blind_subjects": [
+        "Computer shops in indoor arcade"
+      ],
+      "uncertainty": "Likely Sim Lim Square",
+      "applicable_categories": [
+        "Category:Computer stores in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Shopping malls in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Food courts in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Interior of Sim Lim Square"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Computer stores in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Interior of Sim Lim Square"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Computer stores in Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The source identifies Interior of Sim Lim Square. Computer stores in Singapore lacks an exact page."
+    },
+    {
+      "position": 332,
+      "example_id": "blind_acf4849e70e9e088",
+      "page_id": 171888703,
+      "file_title": "File:Punggol Way 07-08-2025(3).jpg",
+      "revision": 1237408100,
+      "source_category": "Pedestrian crossings in Singapore",
+      "sampling_class": "roads_infrastructure",
+      "blind_subjects": [
+        "Zebra crossing near apartment towers"
+      ],
+      "uncertainty": "Street name uncertain",
+      "applicable_categories": [
+        "Category:Pedestrian crossings in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Roads in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Pedestrian bridges in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Pedestrian crossings in Singapore",
+        "Category:Punggol Way, Singapore"
+      ],
+      "exact_matches": [
+        "Category:Pedestrian crossings in Singapore"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [],
+      "commons_only_after_redirects": [
+        "Category:Punggol Way, Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Pedestrian bridges in Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Pedestrian crossings in Singapore matches. The source adds Punggol Way, Singapore."
+    },
+    {
+      "position": 333,
+      "example_id": "blind_ad08e3b3bcc1b8ad",
+      "page_id": 128857572,
+      "file_title": "File:Info Board Rain Tree Bukit Timah Singapore Feb23 D72 25193.jpg",
+      "revision": 1112989926,
+      "source_category": "Information boards in Singapore",
+      "sampling_class": "signs_plaques_inscriptions",
+      "blind_subjects": [
+        "Rain tree heritage marker"
+      ],
+      "uncertainty": "Sign depicts species",
+      "applicable_categories": [
+        "Category:Heritage Trees in Singapore",
+        "Category:Samanea saman"
+      ],
+      "acceptable_alternatives": [
+        "Category:Information signs in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Ficus benjamina"
+      ],
+      "commons_visible": [
+        "Category:Bukit Timah",
+        "Category:Information boards about trees",
+        "Category:Information boards in Singapore",
+        "Category:Samanea saman"
+      ],
+      "exact_matches": [
+        "Category:Samanea saman"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Heritage Trees in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Bukit Timah",
+        "Category:Information boards about trees",
+        "Category:Information boards in Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Heritage Trees in Singapore"
+        ],
+        "acceptable_alternatives": [
+          "Category:Information signs in Singapore"
+        ],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Samanea saman matches and Commons adds Bukit Timah and Information boards about trees / in Singapore. Heritage Trees in Singapore lacks an exact page."
+    },
+    {
+      "position": 334,
+      "example_id": "blind_ad6849a3ec77aa7d",
+      "page_id": 1043253,
+      "file_title": "File:The Fullerton Hotel, Feb 06.JPG",
+      "revision": 910612922,
+      "source_category": "The Fullerton Hotel Singapore",
+      "sampling_class": "landmarks",
+      "blind_subjects": [
+        "Illuminated Fullerton Hotel riverside facade"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:The Fullerton Hotel Singapore",
+        "Category:Singapore River"
+      ],
+      "acceptable_alternatives": [
+        "Category:Hotels in Singapore"
+      ],
+      "negative_examples": [
+        "Category:The Fullerton Bay Hotel Singapore"
+      ],
+      "commons_visible": [
+        "Category:The Fullerton Hotel Singapore"
+      ],
+      "exact_matches": [
+        "Category:The Fullerton Hotel Singapore"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Singapore River"
+      ],
+      "commons_only_after_redirects": [],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:The Fullerton Bay Hotel Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "candidate",
+      "note": "The Fullerton Hotel Singapore matches. Singapore River exists and is a plausible addition for the riverside frontage."
+    },
+    {
+      "position": 335,
+      "example_id": "blind_ad9a5df18d1cd6b8",
+      "page_id": 59265030,
+      "file_title": "File:Singapore South Bridge Road 3.jpg",
+      "revision": 1131147871,
+      "source_category": "Sri Mariamman Temple, Singapore",
+      "sampling_class": "religious_buildings",
+      "blind_subjects": [
+        "Hindu temple tower beside Chinatown shophouses"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Sri Mariamman Temple, Singapore",
+        "Category:Gopurams in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Hindu temples in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Sri Veeramakaliamman Temple"
+      ],
+      "commons_visible": [
+        "Category:South Bridge Road, Singapore",
+        "Category:Sri Mariamman Temple, Singapore"
+      ],
+      "exact_matches": [
+        "Category:Sri Mariamman Temple, Singapore"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Gopurams in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:South Bridge Road, Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Sri Mariamman Temple, Singapore matches and Commons adds South Bridge Road, Singapore. Gopurams in Singapore is a plausible addition."
+    },
+    {
+      "position": 336,
+      "example_id": "blind_ad9ac98e86a03d51",
+      "page_id": 1330137,
+      "file_title": "File:Aliwal Street.JPG",
+      "revision": 1055940332,
+      "source_category": "Shophouses in Kampong Glam",
+      "sampling_class": "shophouses",
+      "blind_subjects": [
+        "Two-storey corner shophouses"
+      ],
+      "uncertainty": "Street unclear",
+      "applicable_categories": [
+        "Category:Shophouses in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Commercial buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Public housing in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Aliwal Street, Singapore",
+        "Category:Shophouses in Kampong Glam"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Shophouses in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Aliwal Street, Singapore",
+        "Category:Shophouses in Kampong Glam"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [
+          "Category:Commercial buildings in Singapore"
+        ],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The source identifies Aliwal Street and Shophouses in Kampong Glam."
+    },
+    {
+      "position": 337,
+      "example_id": "blind_ada1c0ec1c2daf9b",
+      "page_id": 730556,
+      "file_title": "File:Merlion Park 3.JPG",
+      "revision": 1204744817,
+      "source_category": "Merlion Park",
+      "sampling_class": "landmarks",
+      "blind_subjects": [
+        "Crowded waterfront viewing platform"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Merlion Park",
+        "Category:Marina Bay, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Waterfronts in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Clarke Quay"
+      ],
+      "commons_visible": [
+        "Category:Merlion Park"
+      ],
+      "exact_matches": [
+        "Category:Merlion Park"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Marina Bay, Singapore"
+      ],
+      "commons_only_after_redirects": [],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [
+          "Category:Waterfronts in Singapore"
+        ],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Merlion Park matches. Marina Bay, Singapore is broader geographic context."
+    },
+    {
+      "position": 338,
+      "example_id": "blind_ae37e90a614320ff",
+      "page_id": 160744445,
+      "file_title": "File:Sign to shrine of Muhammad Salih Waliullah.jpg",
+      "revision": 1212099410,
+      "source_category": "Plaques in Singapore",
+      "sampling_class": "signs_plaques_inscriptions",
+      "blind_subjects": [
+        "Muhammad Salih Valiullah shrine entrance"
+      ],
+      "uncertainty": "Building name uncertain",
+      "applicable_categories": [
+        "Category:Shrines in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Religious buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Sultan Mosque, Singapore"
+      ],
+      "commons_visible": [
+        "Category:Masjid Jamae",
+        "Category:Plaques in Singapore"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Shrines in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Masjid Jamae",
+        "Category:Plaques in Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {
+        "Category:Sultan Mosque, Singapore": "Category:Masjid Sultan"
+      },
+      "finding": "context",
+      "note": "The source identifies the shrine sign inside Masjid Jamae and Plaques in Singapore. Sultan Mosque, Singapore (negative) redirects to Masjid Sultan."
+    },
+    {
+      "position": 339,
+      "example_id": "blind_af490dbf14a81670",
+      "page_id": 1332942,
+      "file_title": "File:Raffles Hotel 10.JPG",
+      "revision": 1298203724,
+      "source_category": "Raffles Hotel",
+      "sampling_class": "landmarks",
+      "blind_subjects": [
+        "White vaulted arcade and chandeliers"
+      ],
+      "uncertainty": "Building uncertain",
+      "applicable_categories": [
+        "Category:Arcades in Singapore",
+        "Category:Chandeliers in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Building interiors in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Outdoor markets in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Raffles Hotel",
+        "Category:Verandas in Singapore"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Arcades in Singapore",
+        "Category:Chandeliers in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Raffles Hotel",
+        "Category:Verandas in Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Outdoor markets in Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Commons identifies Raffles Hotel and Verandas in Singapore."
+    },
+    {
+      "position": 340,
+      "example_id": "blind_afb21c576d699e0c",
+      "page_id": 125055971,
+      "file_title": "File:Blocks 360, 359, and 398 Yishun Ring Road.jpg",
+      "revision": 1089746637,
+      "source_category": "Housing and Development Board flats in Yishun",
+      "sampling_class": "ordinary_buildings_hdb",
+      "blind_subjects": [
+        "Residential street between housing blocks"
+      ],
+      "uncertainty": "Estate unclear",
+      "applicable_categories": [
+        "Category:Public housing in Singapore",
+        "Category:Streets in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Residential buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Expressways in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Housing and Development Board flats in Yishun",
+        "Category:Yishun East Subzone"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Public housing in Singapore",
+        "Category:Streets in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Housing and Development Board flats in Yishun",
+        "Category:Yishun East Subzone"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Expressways in Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The source identifies Yishun Ring Road HDB blocks in Yishun East Subzone."
+    },
+    {
+      "position": 341,
+      "example_id": "blind_aff54799bfbfc8a3",
+      "page_id": 204007685,
+      "file_title": "File:Singapore (2026) - 540.jpg",
+      "revision": 1312240690,
+      "source_category": "Plaques in Singapore",
+      "sampling_class": "signs_plaques_inscriptions",
+      "blind_subjects": [
+        "Salvador Dalí Snail Queen plaque"
+      ],
+      "uncertainty": "Artwork itself outside frame",
+      "applicable_categories": [
+        "Category:Salvador Dalí",
+        "Category:Plaques in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Signs in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Sculptures by Fernando Botero"
+      ],
+      "commons_visible": [
+        "Category:November 2026 in Singapore",
+        "Category:Plaques in Singapore",
+        "Category:Snail Queen by Salvador Dalí, Singapore"
+      ],
+      "exact_matches": [
+        "Category:Plaques in Singapore"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Salvador Dalí"
+      ],
+      "commons_only_after_redirects": [
+        "Category:November 2026 in Singapore",
+        "Category:Snail Queen by Salvador Dalí, Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Plaques in Singapore matches. Commons uses the more specific Snail Queen by Salvador Dalí, Singapore and November 2026 in Singapore."
+    },
+    {
+      "position": 342,
+      "example_id": "blind_b0598a6e698dae03",
+      "page_id": 156391813,
+      "file_title": "File:Near Rochor Station Exit A to bus stop signage 01-12-2024.jpg",
+      "revision": 1135335897,
+      "source_category": "Road signs in Singapore",
+      "sampling_class": "signs_plaques_inscriptions",
+      "blind_subjects": [
+        "Temporary bus stop direction sign and hydrant"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Road signs in Singapore",
+        "Category:Fire hydrants in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Street furniture in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Bus stop shelters in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Road signs in Singapore"
+      ],
+      "exact_matches": [
+        "Category:Road signs in Singapore"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Fire hydrants in Singapore"
+      ],
+      "commons_only_after_redirects": [],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Bus stop shelters in Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Road signs in Singapore matches. Fire hydrants in Singapore is a possible secondary addition."
+    },
+    {
+      "position": 343,
+      "example_id": "blind_b0bab510bec1f496",
+      "page_id": 55716382,
+      "file_title": "File:2016 Singapur, Ogrody botaniczne (133).jpg",
+      "revision": 959021019,
+      "source_category": "Singapore Botanic Gardens",
+      "sampling_class": "parks_natural_features",
+      "blind_subjects": [
+        "Frangipani Garden marker"
+      ],
+      "uncertainty": "Parent garden uncertain",
+      "applicable_categories": [
+        "Category:Garden signs in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Gardens in Singapore"
+      ],
+      "negative_examples": [
+        "Category:National Orchid Garden"
+      ],
+      "commons_visible": [
+        "Category:Singapore Botanic Gardens"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Garden signs in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Singapore Botanic Gardens"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Garden signs in Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The source identifies the Fragrant Garden at Singapore Botanic Gardens. Garden signs in Singapore lacks an exact page."
+    },
+    {
+      "position": 344,
+      "example_id": "blind_b15e3a69cef5821e",
+      "page_id": 85186451,
+      "file_title": "File:Deel van de scheepswerf van de Tanjong Pagar Dock Co. Ltd. in Singapore View shewing section of wharf (titel op object), RP-F-F01140-P.jpg",
+      "revision": 1198974667,
+      "source_category": "Unidentified locations in Singapore",
+      "sampling_class": "ambiguous_metadata",
+      "blind_subjects": [
+        "Historical photograph of ships alongside wharf"
+      ],
+      "uncertainty": "Date and wharf unclear",
+      "applicable_categories": [
+        "Category:Historical photographs of Singapore",
+        "Category:Port of Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Ships in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Marina Bay Cruise Centre Singapore"
+      ],
+      "commons_visible": [
+        "Category:Albumen prints in the Rijksmuseum Amsterdam",
+        "Category:Fotoalbum van de Tanjong Pagar Dock Co. Ltd. in Singapore",
+        "Category:Photographs by G. R. Lambert & Co.",
+        "Category:Photographs of Singapore in the Rijksmuseum Amsterdam",
+        "Category:Ships named Hankou",
+        "Category:Unidentified locations in Singapore"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:History of Singapore",
+        "Category:Port of Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Albumen prints in the Rijksmuseum Amsterdam",
+        "Category:Fotoalbum van de Tanjong Pagar Dock Co. Ltd. in Singapore",
+        "Category:Photographs by G. R. Lambert & Co.",
+        "Category:Photographs of Singapore in the Rijksmuseum Amsterdam",
+        "Category:Ships named Hankou",
+        "Category:Unidentified locations in Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Port of Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {
+        "Category:Historical photographs of Singapore": "Category:History of Singapore"
+      },
+      "finding": "context",
+      "note": "Historical photographs of Singapore redirects to History of Singapore. Commons indexes the G. R. Lambert & Co. Rijksmuseum albumen print and Ships named Hankou; Port of Singapore lacks an exact page."
+    },
+    {
+      "position": 345,
+      "example_id": "blind_b174ea8d05af1ade",
+      "page_id": 163664519,
+      "file_title": "File:2023 Singapur 14.jpg",
+      "revision": 1139514465,
+      "source_category": "Unidentified locations in Singapore",
+      "sampling_class": "ambiguous_metadata",
+      "blind_subjects": [
+        "Red traffic signal amid office towers"
+      ],
+      "uncertainty": "Road unclear",
+      "applicable_categories": [
+        "Category:Traffic lights in Singapore",
+        "Category:Skyscrapers in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Streets in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Residential buildings in Singapore"
+      ],
+      "commons_visible": [
+        "Category:2023 in Singapore",
+        "Category:Unidentified locations in Singapore"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Skyscrapers in Singapore",
+        "Category:Traffic lights in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:2023 in Singapore",
+        "Category:Unidentified locations in Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Traffic lights in Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "review",
+      "note": "The street remains unidentified on Commons (2023 in Singapore). Traffic lights in Singapore lacks an exact page; Skyscrapers in Singapore is a possible addition."
+    },
+    {
+      "position": 346,
+      "example_id": "blind_b22b46936babf22c",
+      "page_id": 59265015,
+      "file_title": "File:Singapore Central Business District 04.jpg",
+      "revision": 955892982,
+      "source_category": "Skylines of the Central Business District, Singapore",
+      "sampling_class": "skylines_distant",
+      "blind_subjects": [
+        "Downtown skyline across tree-lined road"
+      ],
+      "uncertainty": "Viewpoint uncertain",
+      "applicable_categories": [
+        "Category:Skyline of Singapore",
+        "Category:Downtown Core, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Skyscrapers in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Skyline of Johor Bahru"
+      ],
+      "commons_visible": [
+        "Category:Skylines of the Central Business District, Singapore",
+        "Category:UOB Plaza"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Downtown Core, Singapore",
+        "Category:Skyline of Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Skylines of the Central Business District, Singapore",
+        "Category:UOB Plaza"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Skyline of Singapore",
+          "Category:Downtown Core, Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Skyline of Johor Bahru"
+        ]
+      },
+      "redirects": {},
+      "finding": "vocabulary",
+      "note": "Commons uses Skylines of the Central Business District, Singapore and UOB Plaza. Both proposed applicable titles lack exact pages."
+    },
+    {
+      "position": 347,
+      "example_id": "blind_b27da9fd96d48c89",
+      "page_id": 148559432,
+      "file_title": "File:Gardens by the Bay 16-05-2024(159).jpg",
+      "revision": 1267495243,
+      "source_category": "Gardens by the Bay",
+      "sampling_class": "parks_natural_features",
+      "blind_subjects": [
+        "Indoor garden stairs and floral display"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Flower Dome",
+        "Category:Gardens by the Bay"
+      ],
+      "acceptable_alternatives": [
+        "Category:Greenhouses in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Cloud Forest, Singapore"
+      ],
+      "commons_visible": [
+        "Category:Gardens by the Bay"
+      ],
+      "exact_matches": [
+        "Category:Gardens by the Bay"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Flower Dome"
+      ],
+      "commons_only_after_redirects": [],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Flower Dome"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Cloud Forest, Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "candidate",
+      "note": "Gardens by the Bay matches. The image clearly shows the Flower Dome conservatory interior; verify the exact Flower Dome category title before adding."
+    },
+    {
+      "position": 348,
+      "example_id": "blind_b41367f15deed8c1",
+      "page_id": 1195043,
+      "file_title": "File:Bedok HDB.JPG",
+      "revision": 1083384711,
+      "source_category": "Housing and Development Board flats in Bedok",
+      "sampling_class": "ordinary_buildings_hdb",
+      "blind_subjects": [
+        "High-rise flats above a covered walkway"
+      ],
+      "uncertainty": "Block unclear",
+      "applicable_categories": [
+        "Category:Public housing in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Residential buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Office buildings in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Housing and Development Board flats in Bedok"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Public housing in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Housing and Development Board flats in Bedok"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The title identifies Bedok HDB flats, which is more specific than public housing."
+    },
+    {
+      "position": 349,
+      "example_id": "blind_b5728b00b9cf0f76",
+      "page_id": 1053329,
+      "file_title": "File:Race Course Road, Aug 06.JPG",
+      "revision": 1220813743,
+      "source_category": "Shophouses in Little India, Singapore",
+      "sampling_class": "shophouses",
+      "blind_subjects": [
+        "Extra 1 Eating House in corner building"
+      ],
+      "uncertainty": "Address unclear",
+      "applicable_categories": [
+        "Category:Coffee shops in Singapore",
+        "Category:Shophouses in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Restaurants in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Shopping malls in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Farrer Park",
+        "Category:Kopi tiams in Singapore",
+        "Category:Roads in Singapore",
+        "Category:Shophouses in Little India, Singapore"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Coffee shops in Singapore",
+        "Category:Shophouses in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Farrer Park",
+        "Category:Kopi tiams in Singapore",
+        "Category:Roads in Singapore",
+        "Category:Shophouses in Little India, Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Coffee shops in Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "vocabulary",
+      "note": "Commons uses Kopi tiams in Singapore instead of the missing Coffee shops in Singapore title, plus Shophouses in Little India, Singapore and Farrer Park."
+    },
+    {
+      "position": 350,
+      "example_id": "blind_b5ac84ffd1206862",
+      "page_id": 204006373,
+      "file_title": "File:Singapore (2026) - 133.jpg",
+      "revision": 1311373954,
+      "source_category": "National Gallery Singapore",
+      "sampling_class": "landmarks",
+      "blind_subjects": [
+        "National Gallery colonnade with sculpture"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:National Gallery Singapore",
+        "Category:City Hall, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Museums in Singapore"
+      ],
+      "negative_examples": [
+        "Category:National Museum of Singapore"
+      ],
+      "commons_visible": [
+        "Category:National Gallery Singapore",
+        "Category:November 2026 in Singapore",
+        "Category:Outdoor sculptures in Singapore",
+        "Category:Sculptures in Singapore by Ng Eng Teng"
+      ],
+      "exact_matches": [
+        "Category:National Gallery Singapore"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:City Hall, Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:November 2026 in Singapore",
+        "Category:Outdoor sculptures in Singapore",
+        "Category:Sculptures in Singapore by Ng Eng Teng"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "National Gallery Singapore matches. Commons adds Outdoor sculptures in Singapore and Sculptures in Singapore by Ng Eng Teng."
+    },
+    {
+      "position": 351,
+      "example_id": "blind_b6282eb127f4a630",
+      "page_id": 19412127,
+      "file_title": "File:1 bishan park panorama 2012.jpg",
+      "revision": 1167002594,
+      "source_category": "Housing and Development Board flats in Bishan",
+      "sampling_class": "ordinary_buildings_hdb",
+      "blind_subjects": [
+        "Night panorama of apartment towers"
+      ],
+      "uncertainty": "District unclear",
+      "applicable_categories": [
+        "Category:Singapore at night",
+        "Category:Residential buildings in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Cityscapes of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Marina Bay Sands"
+      ],
+      "commons_visible": [
+        "Category:Bishan at night",
+        "Category:Bishan-Ang Mo Kio Park",
+        "Category:Housing and Development Board flats in Bishan",
+        "Category:Panoramics of Bishan"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Residential buildings in Singapore",
+        "Category:Singapore at night"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Bishan at night",
+        "Category:Bishan-Ang Mo Kio Park",
+        "Category:Housing and Development Board flats in Bishan",
+        "Category:Panoramics of Bishan"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Singapore at night"
+        ],
+        "acceptable_alternatives": [
+          "Category:Cityscapes of Singapore"
+        ],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Commons identifies Bishan at night, Bishan-Ang Mo Kio Park, Panoramics of Bishan and Bishan HDB flats. Singapore at night lacks an exact page."
+    },
+    {
+      "position": 352,
+      "example_id": "blind_b678ebb00ddfc907",
+      "page_id": 148494669,
+      "file_title": "File:Esplanade 12-05-2024(2).jpg",
+      "revision": 1233081342,
+      "source_category": "Esplanade - Theatres on the Bay",
+      "sampling_class": "landmarks",
+      "blind_subjects": [
+        "Esplanade across Marina Bay at dusk"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Esplanade – Theatres on the Bay",
+        "Category:Marina Bay, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Waterfronts in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Marina Bay Sands"
+      ],
+      "commons_visible": [
+        "Category:Esplanade - Theatres on the Bay"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Marina Bay, Singapore"
+      ],
+      "commons_only_after_redirects": [],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [
+          "Category:Waterfronts in Singapore"
+        ],
+        "negative_examples": []
+      },
+      "redirects": {
+        "Category:Esplanade – Theatres on the Bay": "Category:Esplanade - Theatres on the Bay"
+      },
+      "finding": "alias",
+      "note": "Esplanade – Theatres on the Bay redirects to Esplanade - Theatres on the Bay. Marina Bay, Singapore is broader geographic context."
+    },
+    {
+      "position": 353,
+      "example_id": "blind_b934c07decd446d3",
+      "page_id": 1358920,
+      "file_title": "File:Ang Mo Kio Street 53, Nov 06.JPG",
+      "revision": 1056169177,
+      "source_category": "Housing and Development Board flats in Ang Mo Kio",
+      "sampling_class": "ordinary_buildings_hdb",
+      "blind_subjects": [
+        "Red and cream apartment blocks beside field"
+      ],
+      "uncertainty": "Estate unclear",
+      "applicable_categories": [
+        "Category:Public housing in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Residential buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Hotels in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Housing and Development Board flats in Ang Mo Kio"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Public housing in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Housing and Development Board flats in Ang Mo Kio"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The title identifies Ang Mo Kio HDB flats, which is more specific than public housing."
+    },
+    {
+      "position": 354,
+      "example_id": "blind_bbb4b08eb0e84bf2",
+      "page_id": 1974139,
+      "file_title": "File:Bedok HDB 2.JPG",
+      "revision": 1058780974,
+      "source_category": "Housing and Development Board flats in Bedok",
+      "sampling_class": "ordinary_buildings_hdb",
+      "blind_subjects": [
+        "Two apartment towers above greenery"
+      ],
+      "uncertainty": "Development unclear",
+      "applicable_categories": [
+        "Category:High-rise residential buildings in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Residential buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Office buildings in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Housing and Development Board flats in Bedok"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:High-rise residential buildings in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Housing and Development Board flats in Bedok"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:High-rise residential buildings in Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The title identifies Bedok HDB flats. High-rise residential buildings in Singapore lacks an exact page."
+    },
+    {
+      "position": 355,
+      "example_id": "blind_bc075c2c0ca6d345",
+      "page_id": 54915324,
+      "file_title": "File:2016 Singapur, Chinatown, Ulica Telok Ayer, Meczet Al-Abrar (01).jpg",
+      "revision": 1164024205,
+      "source_category": "Information boards in Singapore",
+      "sampling_class": "signs_plaques_inscriptions",
+      "blind_subjects": [
+        "Al-Abrar Mosque information panel"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Al-Abrar Mosque",
+        "Category:Information signs in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Mosques in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Masjid Jamae, Singapore"
+      ],
+      "commons_visible": [
+        "Category:Information boards in Singapore",
+        "Category:Masjid Al-Abrar",
+        "Category:Mosques in Singapore photographed in 2016"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Information signs in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Information boards in Singapore",
+        "Category:Mosques in Singapore photographed in 2016"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Information signs in Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Masjid Jamae, Singapore"
+        ]
+      },
+      "redirects": {
+        "Category:Al-Abrar Mosque": "Category:Masjid Al-Abrar"
+      },
+      "finding": "alias",
+      "note": "Al-Abrar Mosque redirects to Masjid Al-Abrar. Commons uses Information boards in Singapore instead of the missing Information signs in Singapore title."
+    },
+    {
+      "position": 356,
+      "example_id": "blind_bcc3bd96bc102945",
+      "page_id": 136427436,
+      "file_title": "File:Fort Canning, Singapur, 2033 10.jpg",
+      "revision": 1286172452,
+      "source_category": "Fort Canning Park",
+      "sampling_class": "parks_natural_features",
+      "blind_subjects": [
+        "Large split leaves beside stone wall"
+      ],
+      "uncertainty": "Species uncertain",
+      "applicable_categories": [
+        "Category:Araceae in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Plants in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Palms in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Fort Canning Park"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Araceae in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Fort Canning Park"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Araceae in Singapore"
+        ],
+        "acceptable_alternatives": [
+          "Category:Plants in Singapore"
+        ],
+        "negative_examples": []
+      },
+      "redirects": {
+        "Category:Palms in Singapore": "Category:Arecaceae in Singapore"
+      },
+      "finding": "context",
+      "note": "The source identifies Fort Canning Park. Araceae in Singapore lacks an exact page; Palms in Singapore (negative) redirects to Arecaceae in Singapore."
+    },
+    {
+      "position": 357,
+      "example_id": "blind_bd98cfedf685ac29",
+      "page_id": 155931679,
+      "file_title": "File:Aljunied.jpg",
+      "revision": 1046071812,
+      "source_category": "Unidentified locations in Singapore",
+      "sampling_class": "ambiguous_metadata",
+      "blind_subjects": [
+        "Shopfront pavement with umbrella stand"
+      ],
+      "uncertainty": "Street unclear",
+      "applicable_categories": [
+        "Category:Sidewalks in Singapore",
+        "Category:Shops in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Streets in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Pedestrian malls in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Unidentified locations in Singapore"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Shops in Singapore",
+        "Category:Sidewalks in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Unidentified locations in Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Pedestrian malls in Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "review",
+      "note": "The filename suggests Aljunied while Commons only lists Unidentified locations in Singapore. Review Sidewalks in Singapore and Shops in Singapore as descriptive additions."
+    },
+    {
+      "position": 358,
+      "example_id": "blind_bf107701f80a0bb2",
+      "page_id": 89062849,
+      "file_title": "File:Singapore Downtown - Telok Ayer Street 158 - Thian Hock Keng Temple IMG 9985.jpg",
+      "revision": 1064126230,
+      "source_category": "Thian Hock Keng",
+      "sampling_class": "religious_buildings",
+      "blind_subjects": [
+        "Carved Chinese inscription with gilded border"
+      ],
+      "uncertainty": "Temple uncertain",
+      "applicable_categories": [
+        "Category:Chinese inscriptions in Singapore",
+        "Category:Stone tablets"
+      ],
+      "acceptable_alternatives": [
+        "Category:Inscriptions in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Islamic calligraphy"
+      ],
+      "commons_visible": [
+        "Category:Thian Hock Keng"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Chinese inscriptions in Singapore",
+        "Category:Stone tablets"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Thian Hock Keng"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Chinese inscriptions in Singapore",
+          "Category:Stone tablets"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The source identifies an inscription at Thian Hock Keng. Both proposed titles lack exact pages."
+    },
+    {
+      "position": 359,
+      "example_id": "blind_bf1820eb1196066a",
+      "page_id": 113434142,
+      "file_title": "File:View from Pedestrian Bridge looking north on Punggol Way, near Matilda Portico.jpg",
+      "revision": 978777252,
+      "source_category": "Housing and Development Board flats in Punggol",
+      "sampling_class": "ordinary_buildings_hdb",
+      "blind_subjects": [
+        "Divided urban road with footbridge and flats"
+      ],
+      "uncertainty": "Road unclear",
+      "applicable_categories": [
+        "Category:Roads in Singapore",
+        "Category:Pedestrian bridges in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Transport in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Tunnels in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Housing and Development Board flats in Punggol",
+        "Category:Matilda (Singapore)",
+        "Category:Punggol"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Pedestrian bridges in Singapore",
+        "Category:Roads in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Housing and Development Board flats in Punggol",
+        "Category:Matilda (Singapore)",
+        "Category:Punggol"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Pedestrian bridges in Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The source identifies Punggol Way HDB flats near Matilda Portico. Pedestrian bridges in Singapore lacks an exact page (Commons uses Footbridges in Singapore)."
+    },
+    {
+      "position": 360,
+      "example_id": "blind_bf3298389ce933e2",
+      "page_id": 56803533,
+      "file_title": "File:2016 Singapur, Little India, Świątynia Sri Veeramakaliamman (29).jpg",
+      "revision": 792825984,
+      "source_category": "Sri Veeramakaliamman Temple",
+      "sampling_class": "religious_buildings",
+      "blind_subjects": [
+        "Ornate temple gateway beside Belilios Road"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Sri Veeramakaliamman Temple",
+        "Category:Belilios Road"
+      ],
+      "acceptable_alternatives": [
+        "Category:Hindu temples in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Sri Mariamman Temple, Singapore"
+      ],
+      "commons_visible": [
+        "Category:Sri Veeramakaliamman Temple"
+      ],
+      "exact_matches": [
+        "Category:Sri Veeramakaliamman Temple"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Belilios Road"
+      ],
+      "commons_only_after_redirects": [],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Belilios Road"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "vocabulary",
+      "note": "Sri Veeramakaliamman Temple matches. Belilios Road lacks an exact page."
+    },
+    {
+      "position": 361,
+      "example_id": "blind_c0161be186a084b4",
+      "page_id": 1036487,
+      "file_title": "File:Esplanade - Theatres on the Bay 26.JPG",
+      "revision": 1233080778,
+      "source_category": "Esplanade - Theatres on the Bay",
+      "sampling_class": "landmarks",
+      "blind_subjects": [
+        "Esplanade dome with city skyline"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Esplanade – Theatres on the Bay"
+      ],
+      "acceptable_alternatives": [
+        "Category:Performing arts centres in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Singapore National Stadium"
+      ],
+      "commons_visible": [
+        "Category:Esplanade - Theatres on the Bay"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [],
+      "commons_only_after_redirects": [],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [
+          "Category:Performing arts centres in Singapore"
+        ],
+        "negative_examples": [
+          "Category:Singapore National Stadium"
+        ]
+      },
+      "redirects": {
+        "Category:Esplanade – Theatres on the Bay": "Category:Esplanade - Theatres on the Bay"
+      },
+      "finding": "alias",
+      "note": "Esplanade – Theatres on the Bay redirects to Esplanade - Theatres on the Bay, matching the sole visible category."
+    },
+    {
+      "position": 362,
+      "example_id": "blind_c07056bea7a2e421",
+      "page_id": 12731979,
+      "file_title": "File:Singapore from Chinatown.jpg",
+      "revision": 1304861748,
+      "source_category": "Skylines of Singapore",
+      "sampling_class": "skylines_distant",
+      "blind_subjects": [
+        "Shophouse roofs and towers framed by flowers"
+      ],
+      "uncertainty": "District uncertain",
+      "applicable_categories": [
+        "Category:Shophouses in Singapore",
+        "Category:Skyline of Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Cityscapes of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Public housing in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Chinatown, Singapore",
+        "Category:Skylines of Singapore"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Shophouses in Singapore",
+        "Category:Skyline of Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Chinatown, Singapore",
+        "Category:Skylines of Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Skyline of Singapore"
+        ],
+        "acceptable_alternatives": [
+          "Category:Cityscapes of Singapore"
+        ],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "vocabulary",
+      "note": "Commons uses Skylines of Singapore and Chinatown, Singapore instead of the missing singular Skyline of Singapore title."
+    },
+    {
+      "position": 363,
+      "example_id": "blind_c1381b52d4185a33",
+      "page_id": 1236625,
+      "file_title": "File:Geylang Lorong 1 back alley.JPG",
+      "revision": 1176883416,
+      "source_category": "Shophouses in Geylang",
+      "sampling_class": "shophouses",
+      "blind_subjects": [
+        "Narrow service lane with outdoor tables"
+      ],
+      "uncertainty": "Lane unclear",
+      "applicable_categories": [
+        "Category:Alleys in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Streets in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Expressways in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Alleys in Singapore",
+        "Category:Lorong 1 Geylang, Singapore",
+        "Category:Shophouses in Geylang"
+      ],
+      "exact_matches": [
+        "Category:Alleys in Singapore"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [],
+      "commons_only_after_redirects": [
+        "Category:Lorong 1 Geylang, Singapore",
+        "Category:Shophouses in Geylang"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Expressways in Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Alleys in Singapore matches. The source adds Lorong 1 Geylang, Singapore and Shophouses in Geylang."
+    },
+    {
+      "position": 364,
+      "example_id": "blind_c197d74c3e88b10f",
+      "page_id": 85436958,
+      "file_title": "File:Singapore (SG), Marina Bay Street Circuit -- 2019 -- 4488.jpg",
+      "revision": 1321839263,
+      "source_category": "Road markings in Singapore",
+      "sampling_class": "roads_infrastructure",
+      "blind_subjects": [
+        "Painted red and white racing kerb"
+      ],
+      "uncertainty": "Race year unknown",
+      "applicable_categories": [
+        "Category:Marina Bay Street Circuit"
+      ],
+      "acceptable_alternatives": [
+        "Category:Motorsport in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Sepang International Circuit"
+      ],
+      "commons_visible": [
+        "Category:Marina Bay Street Circuit",
+        "Category:Painted racetrack curbs",
+        "Category:Road markings in Singapore",
+        "Category:Singapore (text)",
+        "Category:Straight roads in Singapore",
+        "Category:Vanishing point",
+        "Category:Views from roads in Singapore"
+      ],
+      "exact_matches": [
+        "Category:Marina Bay Street Circuit"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [],
+      "commons_only_after_redirects": [
+        "Category:Painted racetrack curbs",
+        "Category:Road markings in Singapore",
+        "Category:Singapore (text)",
+        "Category:Straight roads in Singapore",
+        "Category:Vanishing point",
+        "Category:Views from roads in Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [
+          "Category:Motorsport in Singapore"
+        ],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Marina Bay Street Circuit matches. Commons adds Painted racetrack curbs, Road markings in Singapore and straight-road context."
+    },
+    {
+      "position": 365,
+      "example_id": "blind_c23181235d2d0427",
+      "page_id": 24777088,
+      "file_title": "File:Chinatown shophouses (8026615269).jpg",
+      "revision": 920938151,
+      "source_category": "Shophouses in Chinatown, Singapore",
+      "sampling_class": "shophouses",
+      "blind_subjects": [
+        "Weathered ornate facade at night"
+      ],
+      "uncertainty": "Address unclear",
+      "applicable_categories": [
+        "Category:Shophouses in Singapore",
+        "Category:Singapore at night"
+      ],
+      "acceptable_alternatives": [
+        "Category:Buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Skyscrapers in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Chinatown, Singapore, at night",
+        "Category:Shophouses in Chinatown, Singapore"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Shophouses in Singapore",
+        "Category:Singapore at night"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Chinatown, Singapore, at night",
+        "Category:Shophouses in Chinatown, Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Singapore at night"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Commons identifies Shophouses in Chinatown, Singapore and Chinatown, Singapore, at night. Singapore at night lacks an exact page."
+    },
+    {
+      "position": 366,
+      "example_id": "blind_c315f352d9b71c87",
+      "page_id": 140773558,
+      "file_title": "File:Fort Canning Park 09-11-2023(6).jpg",
+      "revision": 1257931509,
+      "source_category": "Fort Canning Park",
+      "sampling_class": "parks_natural_features",
+      "blind_subjects": [
+        "Tree-lined sloping brick path"
+      ],
+      "uncertainty": "Park uncertain",
+      "applicable_categories": [
+        "Category:Footpaths in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Parks in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Boardwalks in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Fort Canning Park"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Footpaths in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Fort Canning Park"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Footpaths in Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The source identifies Fort Canning Park. Footpaths in Singapore lacks an exact page."
+    },
+    {
+      "position": 367,
+      "example_id": "blind_c3a7bd480cbab839",
+      "page_id": 134396698,
+      "file_title": "File:Walk in Nature.jpg",
+      "revision": 1207240846,
+      "source_category": "Unidentified locations in Singapore",
+      "sampling_class": "ambiguous_metadata",
+      "blind_subjects": [
+        "Monochrome waterside boardwalk reflection"
+      ],
+      "uncertainty": "Reservoir unclear",
+      "applicable_categories": [
+        "Category:Boardwalks in Singapore",
+        "Category:Black and white photographs of Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Water bodies in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Road bridges in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Unidentified locations in Singapore"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Black and white photographs of Singapore",
+        "Category:Boardwalks in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Unidentified locations in Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [
+          "Category:Water bodies in Singapore"
+        ],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "review",
+      "note": "The location remains unidentified on Commons. Boardwalks in Singapore and Black and white photographs of Singapore both exist as plausible descriptive additions."
+    },
+    {
+      "position": 368,
+      "example_id": "blind_c4a5e226993c9a74",
+      "page_id": 61898729,
+      "file_title": "File:Peranakan Place Complex.jpg",
+      "revision": 915755476,
+      "source_category": "Orchard Road, Singapore",
+      "sampling_class": "roads_infrastructure",
+      "blind_subjects": [
+        "Yellow corner shops beside Centrepoint"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:The Centrepoint, Singapore",
+        "Category:Orchard Road"
+      ],
+      "acceptable_alternatives": [
+        "Category:Shopping malls in Singapore"
+      ],
+      "negative_examples": [
+        "Category:ION Orchard"
+      ],
+      "commons_visible": [
+        "Category:Orchard Road, Singapore",
+        "Category:Peranakan Place in Singapore",
+        "Category:Shopping"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Orchard Road",
+        "Category:The Centrepoint, Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Orchard Road, Singapore",
+        "Category:Peranakan Place in Singapore",
+        "Category:Shopping"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:The Centrepoint, Singapore",
+          "Category:Orchard Road"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:ION Orchard"
+        ]
+      },
+      "redirects": {},
+      "finding": "vocabulary",
+      "note": "Use Orchard Road, Singapore instead of the missing unqualified title. Commons also identifies Peranakan Place in Singapore; The Centrepoint, Singapore lacks an exact page."
+    },
+    {
+      "position": 369,
+      "example_id": "blind_c5232f31b695e229",
+      "page_id": 143420853,
+      "file_title": "File:Campbell Lane, Singapore, 2023 (04).jpg",
+      "revision": 1286172099,
+      "source_category": "Shophouses in Little India, Singapore",
+      "sampling_class": "shophouses",
+      "blind_subjects": [
+        "Colourful shophouses with produce stalls"
+      ],
+      "uncertainty": "Street unclear",
+      "applicable_categories": [
+        "Category:Shophouses in Singapore",
+        "Category:Fruit shops in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Streets in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Shopping mall interiors in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Campbell Lane, Singapore",
+        "Category:Shophouses in Little India, Singapore",
+        "Category:Shops in Singapore photographed in 2023"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Fruit shops in Singapore",
+        "Category:Shophouses in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Campbell Lane, Singapore",
+        "Category:Shophouses in Little India, Singapore",
+        "Category:Shops in Singapore photographed in 2023"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Shopping mall interiors in Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The source identifies Campbell Lane and Shophouses in Little India, Singapore. Fruit shops in Singapore is a possible storefront addition."
+    },
+    {
+      "position": 370,
+      "example_id": "blind_c54bc886616da084",
+      "page_id": 71347169,
+      "file_title": "File:Esplanade Bridge 2016 4.jpg",
+      "revision": 1162328012,
+      "source_category": "Esplanade Bridge",
+      "sampling_class": "roads_infrastructure",
+      "blind_subjects": [
+        "Flower-lined bridge beside Esplanade"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Esplanade Bridge",
+        "Category:Esplanade – Theatres on the Bay"
+      ],
+      "acceptable_alternatives": [
+        "Category:Bridges in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Helix Bridge"
+      ],
+      "commons_visible": [
+        "Category:Esplanade Bridge"
+      ],
+      "exact_matches": [
+        "Category:Esplanade Bridge"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Esplanade - Theatres on the Bay"
+      ],
+      "commons_only_after_redirects": [],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {
+        "Category:Esplanade – Theatres on the Bay": "Category:Esplanade - Theatres on the Bay",
+        "Category:Helix Bridge": "Category:The Helix Bridge"
+      },
+      "finding": "candidate",
+      "note": "Esplanade Bridge matches. The Esplanade dome is prominent on the right; resolve the dash redirect to add Esplanade - Theatres on the Bay."
+    },
+    {
+      "position": 371,
+      "example_id": "blind_c63d512915968e49",
+      "page_id": 35638678,
+      "file_title": "File:Мерлайон саябағы.jpg",
+      "revision": 1163423731,
+      "source_category": "Merlion Park",
+      "sampling_class": "landmarks",
+      "blind_subjects": [
+        "Merlion fountain against downtown towers"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Merlion Park",
+        "Category:Merlion"
+      ],
+      "acceptable_alternatives": [
+        "Category:Fountains in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Sentosa Merlion"
+      ],
+      "commons_visible": [
+        "Category:Merlion Park"
+      ],
+      "exact_matches": [
+        "Category:Merlion Park"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Merlion"
+      ],
+      "commons_only_after_redirects": [],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Sentosa Merlion"
+        ]
+      },
+      "redirects": {},
+      "finding": "candidate",
+      "note": "Merlion Park matches. The Merlion fountain is the focal subject and Merlion exists as a strong category addition."
+    },
+    {
+      "position": 372,
+      "example_id": "blind_c72589d9f85826d3",
+      "page_id": 133969481,
+      "file_title": "File:Bugis Street and Bugis Village.jpg",
+      "revision": 836885609,
+      "source_category": "Shophouses in Singapore",
+      "sampling_class": "shophouses",
+      "blind_subjects": [
+        "Illuminated corner building and traffic at dusk"
+      ],
+      "uncertainty": "Building unclear",
+      "applicable_categories": [
+        "Category:Streets in Singapore",
+        "Category:Commercial buildings in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Residential skyscrapers in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Shophouses in Singapore",
+        "Category:Singapore in the 2010s",
+        "Category:Wiki Loves Living Heritage in Singapore 2023"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Commercial buildings in Singapore",
+        "Category:Streets in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Shophouses in Singapore",
+        "Category:Singapore in the 2010s",
+        "Category:Wiki Loves Living Heritage in Singapore 2023"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Commercial buildings in Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": [
+          "Category:Residential skyscrapers in Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "The source identifies Bugis shophouses (Shophouses in Singapore). Commercial buildings in Singapore lacks an exact page."
+    },
+    {
+      "position": 373,
+      "example_id": "blind_c76b8e5f08925dcb",
+      "page_id": 4008098,
+      "file_title": "File:Sing-Avenue-Street-Sign-Singapore-2008.jpg",
+      "revision": 645393860,
+      "source_category": "Street signs in Singapore",
+      "sampling_class": "signs_plaques_inscriptions",
+      "blind_subjects": [
+        "Sing Avenue one-way sign"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Sing Avenue",
+        "Category:One-way street signs in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Road signs in Singapore"
+      ],
+      "negative_examples": [
+        "Category:No entry signs in Singapore"
+      ],
+      "commons_visible": [
+        "Category:One-way traffic road signs",
+        "Category:One-way traffic road signs with text \"ONE WAY\"",
+        "Category:Road signs in Singapore",
+        "Category:Street signs in Singapore"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [
+        "Category:Road signs in Singapore"
+      ],
+      "blind_only_after_redirects": [
+        "Category:One-way street signs in Singapore",
+        "Category:Sing Avenue"
+      ],
+      "commons_only_after_redirects": [
+        "Category:One-way traffic road signs",
+        "Category:One-way traffic road signs with text \"ONE WAY\"",
+        "Category:Road signs in Singapore",
+        "Category:Street signs in Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [
+          "Category:Sing Avenue",
+          "Category:One-way street signs in Singapore"
+        ],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "vocabulary",
+      "note": "The alternative Road signs in Singapore matches. Commons uses Street signs in Singapore and One-way traffic road signs instead of the two missing proposed titles."
+    },
+    {
+      "position": 374,
+      "example_id": "blind_c8c562db319efb92",
+      "page_id": 74549529,
+      "file_title": "File:Escalator and staircase in the National Gallery Singapore.jpg",
+      "revision": 1232541956,
+      "source_category": "Interior of the National Gallery Singapore",
+      "sampling_class": "interiors",
+      "blind_subjects": [
+        "National Gallery staircase and escalators"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:National Gallery Singapore",
+        "Category:Escalators in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Museums in Singapore"
+      ],
+      "negative_examples": [
+        "Category:National Museum of Singapore"
+      ],
+      "commons_visible": [
+        "Category:Escalators in Singapore",
+        "Category:Interior of the National Gallery Singapore",
+        "Category:Staircases in Singapore",
+        "Category:Wooden walls"
+      ],
+      "exact_matches": [
+        "Category:Escalators in Singapore"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:National Gallery Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Interior of the National Gallery Singapore",
+        "Category:Staircases in Singapore",
+        "Category:Wooden walls"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Escalators in Singapore matches. Commons uses the more specific Interior of the National Gallery Singapore plus Staircases in Singapore and Wooden walls."
+    },
+    {
+      "position": 375,
+      "example_id": "blind_c8cc9256981bf3f5",
+      "page_id": 1248042,
+      "file_title": "File:Blk 177, Toa Payoh Central.JPG",
+      "revision": 1055457360,
+      "source_category": "Housing and Development Board flats in Toa Payoh",
+      "sampling_class": "ordinary_buildings_hdb",
+      "blind_subjects": [
+        "Shop row with coloured shutters and tiled awnings"
+      ],
+      "uncertainty": "Complex uncertain",
+      "applicable_categories": [
+        "Category:Shops in Singapore",
+        "Category:Shophouses in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Commercial buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Office skyscrapers in Singapore"
+      ],
+      "commons_visible": [
+        "Category:Housing and Development Board flats in Toa Payoh"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Shophouses in Singapore",
+        "Category:Shops in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Housing and Development Board flats in Toa Payoh"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [
+          "Category:Commercial buildings in Singapore"
+        ],
+        "negative_examples": [
+          "Category:Office skyscrapers in Singapore"
+        ]
+      },
+      "redirects": {},
+      "finding": "review",
+      "note": "The source identifies Block 177 Toa Payoh Central (an HDB commercial-residential block). Review whether Shophouses in Singapore applies to HDB blocks with ground-floor shops."
+    },
+    {
+      "position": 376,
+      "example_id": "blind_c986017859ff63a2",
+      "page_id": 174106447,
+      "file_title": "File:Memorial plaque of Rev. Francisco da Silva Pinto e Maia – Saint Joseph’s Church, Singapore.jpg",
+      "revision": 1218119533,
+      "source_category": "Plaques in Singapore",
+      "sampling_class": "signs_plaques_inscriptions",
+      "blind_subjects": [
+        "Portuguese memorial to Francisco da Silva Pinto e Maia"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Saint Joseph's Church, Singapore",
+        "Category:Portuguese inscriptions"
+      ],
+      "acceptable_alternatives": [
+        "Category:Memorial plaques in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Cathedral of the Good Shepherd, Singapore"
+      ],
+      "commons_visible": [
+        "Category:Plaques in Singapore",
+        "Category:Portuguese inscriptions",
+        "Category:Saint Joseph's Church, Singapore"
+      ],
+      "exact_matches": [
+        "Category:Portuguese inscriptions",
+        "Category:Saint Joseph's Church, Singapore"
+      ],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [],
+      "commons_only_after_redirects": [
+        "Category:Plaques in Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [
+          "Category:Memorial plaques in Singapore"
+        ],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Both Saint Joseph's Church, Singapore and Portuguese inscriptions match. Commons also includes Plaques in Singapore."
+    },
+    {
+      "position": 377,
+      "example_id": "blind_c98fc042f7c83b87",
+      "page_id": 56359170,
+      "file_title": "File:2016 Singapur, Downtown Core, Wieczorny widok na Central Business District od strony promenady Esplanade (03).jpg",
+      "revision": 959018899,
+      "source_category": "Evening skylines in Singapore",
+      "sampling_class": "skylines_distant",
+      "blind_subjects": [
+        "Downtown waterfront from curved pedestrian bridge"
+      ],
+      "uncertainty": null,
+      "applicable_categories": [
+        "Category:Jubilee Bridge, Singapore",
+        "Category:Marina Bay, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Skyline of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Helix Bridge"
+      ],
+      "commons_visible": [
+        "Category:Buildings during blue hour in Singapore",
+        "Category:Central Business District, Singapore, in the evening",
+        "Category:Dusk blue hour in Singapore",
+        "Category:Evening skylines in Singapore"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Jubilee Bridge, Singapore",
+        "Category:Marina Bay, Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Buildings during blue hour in Singapore",
+        "Category:Central Business District, Singapore, in the evening",
+        "Category:Dusk blue hour in Singapore",
+        "Category:Evening skylines in Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [
+          "Category:Skyline of Singapore"
+        ],
+        "negative_examples": []
+      },
+      "redirects": {
+        "Category:Helix Bridge": "Category:The Helix Bridge"
+      },
+      "finding": "context",
+      "note": "Commons identifies the evening CBD skyline and blue hour. Verify Jubilee Bridge, Singapore before adding."
+    },
+    {
+      "position": 378,
+      "example_id": "blind_c9d3129d3dbffd30",
+      "page_id": 1317122,
+      "file_title": "File:Mid-Autumn Festival, Chinatown 2, 102006.JPG",
+      "revision": 1239627913,
+      "source_category": "Shophouses in Chinatown, Singapore",
+      "sampling_class": "shophouses",
+      "blind_subjects": [
+        "Lanterns over Chinatown street at night"
+      ],
+      "uncertainty": "Street uncertain",
+      "applicable_categories": [
+        "Category:Chinatown, Singapore",
+        "Category:Lanterns in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Singapore at night"
+      ],
+      "negative_examples": [
+        "Category:Little India, Singapore"
+      ],
+      "commons_visible": [
+        "Category:Mid-Autumn Festival decorations in Chinatown, Singapore",
+        "Category:Shophouses in Chinatown, Singapore"
+      ],
+      "exact_matches": [],
+      "alternative_matches": [],
+      "blind_only_after_redirects": [
+        "Category:Chinatown, Singapore",
+        "Category:Lanterns in Singapore"
+      ],
+      "commons_only_after_redirects": [
+        "Category:Mid-Autumn Festival decorations in Chinatown, Singapore",
+        "Category:Shophouses in Chinatown, Singapore"
+      ],
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "missing_titles": {
+        "applicable_categories": [],
+        "acceptable_alternatives": [
+          "Category:Singapore at night"
+        ],
+        "negative_examples": []
+      },
+      "redirects": {},
+      "finding": "context",
+      "note": "Commons identifies Mid-Autumn Festival decorations in Chinatown, Singapore and Shophouses in Chinatown, Singapore, which are more specific than the two blind labels."
+    }
+  ]
+}

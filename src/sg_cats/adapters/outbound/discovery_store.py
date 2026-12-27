@@ -225,6 +225,20 @@ class DiscoveryStore:
             row = q("SELECT * FROM file_snapshots WHERE page_id=?", page_id).fetchone()
             return dict(row) if row else None
 
+    def list_files(self, limit: int = 200) -> list[dict]:
+        with self.db.transaction() as q:
+            rows = q(
+                """SELECT page_id,title,categories,thumb_path,privacy_route,security_status
+                   FROM file_snapshots ORDER BY page_id LIMIT ?""",
+                limit,
+            ).fetchall()
+            out = []
+            for row in rows:
+                item = dict(row)
+                item["categories"] = json.loads(item["categories"])
+                out.append(item)
+            return out
+
     def record_category_expectation(self, expectation: CategoryExpectation) -> None:
         with self.db.transaction() as q:
             now = self.db.now(q)

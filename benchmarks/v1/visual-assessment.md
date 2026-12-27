@@ -1,0 +1,18 @@
+# Suggested subject categories for the 12 sample photographs
+
+I reviewed the local JPEGs and used file titles for location context. I saw benchmark labels during setup, so this is a manual review, unsuitable as a blinded evaluation. I did not compare against current Commons assignments or check category spelling, redirects or hierarchy. Each suggested name omits the Category: prefix. Use the most specific matching category available for each distinct subject.
+
+| Photograph | Suggested categories | Evidence and limits |
+|---|---|---|
+| [ex_lm_01.jpg](images/ex_lm_01.jpg) | Singapore River · Promenades in Singapore · Tensile structures in Singapore | The paved river walk and fabric canopies dominate. The title places it at the former Merlion Park. No Merlion statue is visible. |
+| [ex_lm_02.jpg](images/ex_lm_02.jpg) | Esplanade Bridge at night · Esplanade – Theatres on the Bay at night · Reflections in water in Singapore | Blue-lit bridge spans and a glowing dome face the water. The tower is too small for a confident hotel identification. |
+| [ex_hdb_01.jpg](images/ex_hdb_01.jpg) | Car parks in Toa Payoh · Public housing in Toa Payoh · Storm clouds in Singapore | Parked cars and residential blocks sit beneath a dark cloud bank. The title supplies the neighbourhood. No legible block number supports Block 10. |
+| [ex_shop_01.jpg](images/ex_shop_01.jpg) | Gemmill Lane · Shophouses in Singapore | Two-storey units have shuttered windows and a covered walkway. The title names Gemmill Lane. There is no evidence for Pagoda Street. |
+| [ex_road_01.jpg](images/ex_road_01.jpg) | Anti-smoking campaigns in Singapore · Road markings in Singapore | A painted warning about smoking and tar is the subject. The title indicates a pedestrian crossing. No street name establishes Orchard Road. |
+| [ex_rel_01.jpg](images/ex_rel_01.jpg) | Sri Mariamman Temple, Singapore · Hindu sculptures in Singapore | The title identifies the temple. The close-up shows colourful sculpted figures and cows on its exterior. Leave individual figures unnamed. |
+| [ex_sign_01.jpg](images/ex_sign_01.jpg) | Raffles' Landing Site · Commemorative plaques in Singapore · Stamford Raffles | The inscription explicitly commemorates Raffles landing here on 28 January 1819. It gives no basis for Chinatown. |
+| [ex_park_01.jpg](images/ex_park_01.jpg) | Singapore Botanic Gardens · Lawns in Singapore | Paths border an open lawn with mature trees and flowering shrubs. The garden name comes from the title. No specific garden section is identifiable. |
+| [ex_sky_01.jpg](images/ex_sky_01.jpg) | Panoramics of Marina Bay, Singapore · Skyline of Singapore · Marina Bay Sands · Singapore Flyer · Esplanade – Theatres on the Bay | The wide view includes the wheel on the left, the three linked towers across the bay, the foreground domes and the downtown skyline on the right. The camera platform is uncertain. |
+| [ex_int_01.jpg](images/ex_int_01.jpg) | Changi Airport control tower · Silhouettes of palm trees | The tower appears behind triangular glazing and palm fronds. Its shape agrees with the title. Withhold the precise indoor viewpoint. The image does not support National Gallery Singapore. |
+| [ex_amb_01.jpg](images/ex_amb_01.jpg) | Hotel courtyards · Outdoor dining · Fountains in Singapore | Tables under green parasols surround a fountain beside an arcaded hotel building. Raffles Hotel is a title-based lead. Withhold the property name for the identification test. |
+| [ex_unk_01.jpg](images/ex_unk_01.jpg) | Chinese calligraphy · Chinese architectural ornament · Pagodas | A vertical plaque reads 入雲塔, consistent with the title “Entering the Clouds Pagoda”. Painted brackets frame the lettering. Withhold the precise site and country pending corroboration. |

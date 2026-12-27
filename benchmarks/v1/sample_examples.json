@@ -1,0 +1,480 @@
+{
+  "version": "v1",
+  "examples": [
+    {
+      "example_id": "ex_lm_01",
+      "subject_type": "landmarks",
+      "cluster_id": "cl_merlion_01",
+      "verified_subjects": [
+        "Former Merlion Park",
+        "Singapore River",
+        "Waterfront promenade"
+      ],
+      "applicable_categories": [
+        "Category:Merlion Park",
+        "Category:Singapore River"
+      ],
+      "acceptable_alternatives": [],
+      "negative_examples": [
+        "Category:Merlion",
+        "Category:Marina Bay Sands"
+      ],
+      "withhold_identification": false,
+      "existing_categories": [
+        "Category:CC-BY-2.5",
+        "Category:CC-BY-SA-3.0-migrated",
+        "Category:GFDL",
+        "Category:License migration redundant",
+        "Category:Merlion Park"
+      ],
+      "inherited_label_checked": true,
+      "restricted": false,
+      "image_file": "ex_lm_01.jpg",
+      "file_title": "File:Former Merlion Park.JPG",
+      "page_id": 1035545
+    },
+    {
+      "example_id": "ex_lm_02",
+      "subject_type": "landmarks",
+      "cluster_id": "cl_merlion_01",
+      "verified_subjects": [
+        "Esplanade - Theatres on the Bay",
+        "Esplanade Bridge",
+        "Swissôtel The Stamford",
+        "Merlion Park",
+        "Reflections of lights on water"
+      ],
+      "applicable_categories": [
+        "Category:Esplanade - Theatres on the Bay at night",
+        "Category:Esplanade Bridge at night",
+        "Category:Merlion Park",
+        "Category:Swissôtel The Stamford at night",
+        "Category:Water reflections of lights in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Esplanade - Theatres on the Bay",
+        "Category:Esplanade Bridge",
+        "Category:Swissôtel The Stamford"
+      ],
+      "negative_examples": [
+        "Category:Marina Bay Sands"
+      ],
+      "withhold_identification": false,
+      "existing_categories": [
+        "Category:Esplanade - Theatres on the Bay at night",
+        "Category:Esplanade Bridge at night",
+        "Category:Merlion Park",
+        "Category:Swissôtel The Stamford at night",
+        "Category:Water reflections of lights in Singapore"
+      ],
+      "inherited_label_checked": true,
+      "restricted": false,
+      "image_file": "ex_lm_02.jpg",
+      "file_title": "File:Beautiful Night (31318267).jpeg",
+      "page_id": 71315647
+    },
+    {
+      "example_id": "ex_hdb_01",
+      "subject_type": "ordinary_buildings_hdb",
+      "cluster_id": "cl_toapayoh_blk10",
+      "verified_subjects": [
+        "Outdoor car park in Toa Payoh",
+        "Housing and Development Board flats in Toa Payoh"
+      ],
+      "applicable_categories": [
+        "Category:Outdoor car parks in Singapore",
+        "Category:Toa Payoh",
+        "Category:Housing and Development Board flats in Toa Payoh"
+      ],
+      "acceptable_alternatives": [
+        "Category:Housing and Development Board flats",
+        "Category:Car parks in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Bedok"
+      ],
+      "withhold_identification": false,
+      "existing_categories": [
+        "Category:CC-BY-SA-3.0",
+        "Category:Files with coordinates missing SDC location of creation",
+        "Category:Outdoor car parks in Singapore",
+        "Category:Panoramio files uploaded by Panoramio upload bot",
+        "Category:Panoramio images reviewed by trusted users"
+      ],
+      "inherited_label_checked": true,
+      "restricted": false,
+      "image_file": "ex_hdb_01.jpg",
+      "file_title": "File:Car park in Toa Payoh, Singapore.jpg",
+      "page_id": 54644853
+    },
+    {
+      "example_id": "ex_shop_01",
+      "subject_type": "shophouses",
+      "cluster_id": "cl_chinatown_pagoda",
+      "verified_subjects": [
+        "Gemmill Lane",
+        "Shophouses in Telok Ayer",
+        "Street lights"
+      ],
+      "applicable_categories": [
+        "Category:Shophouses in Chinatown, Singapore",
+        "Category:Street lights in Singapore",
+        "Category:Streets in Singapore",
+        "Category:Telok Ayer"
+      ],
+      "acceptable_alternatives": [
+        "Category:Shophouses in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Pagoda Street",
+        "Category:Little India, Singapore"
+      ],
+      "withhold_identification": false,
+      "existing_categories": [
+        "Category:Copyrighted free use",
+        "Category:Shophouses in Chinatown, Singapore",
+        "Category:Street lights in Singapore",
+        "Category:Streets in Singapore",
+        "Category:Taken with Canon PowerShot A520"
+      ],
+      "inherited_label_checked": true,
+      "restricted": false,
+      "image_file": "ex_shop_01.jpg",
+      "file_title": "File:Gemmill Lane, Jan 06.JPG",
+      "page_id": 541580
+    },
+    {
+      "example_id": "ex_road_01",
+      "subject_type": "roads_infrastructure",
+      "cluster_id": "cl_orchard_rd",
+      "verified_subjects": [
+        "Anti-smoking campaign message",
+        "Pedestrian crossing in the Orchard Road area",
+        "Painted road markings"
+      ],
+      "applicable_categories": [
+        "Category:Anti-smoking",
+        "Category:Campaigns in Singapore",
+        "Category:Health in Singapore",
+        "Category:Orchard Road, Singapore",
+        "Category:Pedestrian crossings in Singapore",
+        "Category:Public notices in Singapore",
+        "Category:Road markings in Singapore",
+        "Category:Smoking cessation"
+      ],
+      "acceptable_alternatives": [
+        "Category:Pedestrian crossings",
+        "Category:Road markings"
+      ],
+      "negative_examples": [
+        "Category:Shenton Way"
+      ],
+      "withhold_identification": false,
+      "existing_categories": [
+        "Category:Anti-smoking",
+        "Category:CC-BY-SA-2.0",
+        "Category:Campaigns in Singapore",
+        "Category:Flickr images reviewed by trusted users",
+        "Category:Health in Singapore"
+      ],
+      "inherited_label_checked": true,
+      "restricted": false,
+      "image_file": "ex_road_01.jpg",
+      "file_title": "File:AntismokingMessage-PedestrianCrossing-Singapore-20050904.jpg",
+      "page_id": 8480990
+    },
+    {
+      "example_id": "ex_rel_01",
+      "subject_type": "religious_buildings",
+      "cluster_id": "cl_sri_mariamman",
+      "verified_subjects": [
+        "Exterior sculptures at Sri Mariamman Temple, Singapore"
+      ],
+      "applicable_categories": [
+        "Category:Sculptures in the Sri Mariamman Temple, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Sri Mariamman Temple, Singapore"
+      ],
+      "negative_examples": [
+        "Category:Buddha Tooth Relic Temple and Museum"
+      ],
+      "withhold_identification": false,
+      "existing_categories": [
+        "Category:CC-BY-SA-4.0",
+        "Category:Self-published work",
+        "Category:Singapore photographs taken on 2016-12-11",
+        "Category:Sri Mariamman Temple, Singapore"
+      ],
+      "inherited_label_checked": true,
+      "restricted": false,
+      "image_file": "ex_rel_01.jpg",
+      "file_title": "File:2016 - Indian Temple - Sri Mariamman Temple outside.jpg",
+      "page_id": 54597579
+    },
+    {
+      "example_id": "ex_sign_01",
+      "subject_type": "signs_plaques_inscriptions",
+      "cluster_id": "cl_plaque_01",
+      "verified_subjects": [
+        "Commemorative plaque at Raffles' Landing Site",
+        "Stamford Raffles landing in Singapore in 1819"
+      ],
+      "applicable_categories": [
+        "Category:Plaques in Singapore",
+        "Category:Statue of Stamford Raffles, Raffle's Landing Site"
+      ],
+      "acceptable_alternatives": [
+        "Category:Stamford Raffles"
+      ],
+      "negative_examples": [
+        "Category:Street signs in Singapore",
+        "Category:Chinatown, Singapore"
+      ],
+      "withhold_identification": false,
+      "existing_categories": [
+        "Category:Artworks main subject 3D work",
+        "Category:Artworks with Wikidata item",
+        "Category:Artworks with Wikidata item missing genre",
+        "Category:August 2023 Singapore photographs",
+        "Category:CC-BY-SA-4.0"
+      ],
+      "inherited_label_checked": true,
+      "restricted": false,
+      "image_file": "ex_sign_01.jpg",
+      "file_title": "File:At Singapore 2023 099.jpg",
+      "page_id": 137279314
+    },
+    {
+      "example_id": "ex_park_01",
+      "subject_type": "parks_natural_features",
+      "cluster_id": "cl_botanic_01",
+      "verified_subjects": [
+        "Singapore Botanic Gardens",
+        "Lawn and garden paths"
+      ],
+      "applicable_categories": [
+        "Category:Singapore Botanic Gardens"
+      ],
+      "acceptable_alternatives": [
+        "Category:Botanical gardens in Singapore",
+        "Category:Parks in Singapore"
+      ],
+      "negative_examples": [
+        "Category:East Coast Park"
+      ],
+      "withhold_identification": false,
+      "existing_categories": [
+        "Category:CC-BY-SA-4.0",
+        "Category:Files with coordinates missing SDC location of creation",
+        "Category:Self-published work",
+        "Category:Singapore Botanic Gardens",
+        "Category:Singapore photographs taken on 2016-04-03"
+      ],
+      "inherited_label_checked": true,
+      "restricted": false,
+      "image_file": "ex_park_01.jpg",
+      "file_title": "File:2016-04-03 Singapore Botanic Gardens 02.jpg",
+      "page_id": 48679749
+    },
+    {
+      "example_id": "ex_sky_01",
+      "subject_type": "skylines_distant",
+      "cluster_id": "cl_cbd_skyline",
+      "verified_subjects": [
+        "Marina Bay panorama",
+        "Central Business District skyline",
+        "Marina Bay Sands",
+        "Singapore Flyer",
+        "Esplanade - Theatres on the Bay"
+      ],
+      "applicable_categories": [
+        "Category:Panoramics of Marina Bay, Singapore",
+        "Category:Skylines of the Central Business District, Singapore",
+        "Category:Marina Bay Sands",
+        "Category:Singapore Flyer",
+        "Category:Esplanade - Theatres on the Bay"
+      ],
+      "acceptable_alternatives": [
+        "Category:Skylines of Singapore",
+        "Category:Marina Bay, Singapore"
+      ],
+      "negative_examples": [
+        "Category:Jurong East"
+      ],
+      "withhold_identification": false,
+      "existing_categories": [
+        "Category:CC-BY-3.0",
+        "Category:Files with coordinates missing SDC location of creation",
+        "Category:Photos imported with import-500px",
+        "Category:Skylines of Singapore"
+      ],
+      "inherited_label_checked": true,
+      "restricted": false,
+      "image_file": "ex_sky_01.jpg",
+      "file_title": "File:Cbd (215599713).jpeg",
+      "page_id": 71413434
+    },
+    {
+      "example_id": "ex_int_01",
+      "subject_type": "interiors",
+      "cluster_id": "cl_national_gallery",
+      "verified_subjects": [
+        "Singapore Changi Airport Control Tower",
+        "View through the glazing of Jewel Changi Airport"
+      ],
+      "applicable_categories": [
+        "Category:Singapore Changi Airport Control Tower",
+        "Category:Jewel Changi Airport"
+      ],
+      "acceptable_alternatives": [
+        "Category:Air traffic control towers",
+        "Category:Singapore Changi Airport"
+      ],
+      "negative_examples": [
+        "Category:Interior of National Gallery Singapore",
+        "Category:National Gallery Singapore",
+        "Category:National Museum of Singapore"
+      ],
+      "withhold_identification": false,
+      "existing_categories": [],
+      "inherited_label_checked": true,
+      "restricted": false,
+      "image_file": "ex_int_01.jpg",
+      "file_title": "File:Changi Airport control tower.jpg",
+      "page_id": 80029106
+    },
+    {
+      "example_id": "ex_amb_01",
+      "subject_type": "ambiguous_metadata",
+      "cluster_id": "cl_ambiguous_01",
+      "verified_subjects": [
+        "Raffles Hotel courtyard",
+        "Outdoor dining area",
+        "Fountain",
+        "Palm trees",
+        "Balconies"
+      ],
+      "applicable_categories": [
+        "Category:Courtyards in the Raffles Hotel",
+        "Category:Open air restaurant and café areas",
+        "Category:Fountains in Singapore",
+        "Category:Arecaceae in Singapore",
+        "Category:Balconies in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Raffles Hotel"
+      ],
+      "negative_examples": [
+        "Category:Marina Bay Sands"
+      ],
+      "withhold_identification": false,
+      "existing_categories": [
+        "Category:Arecaceae in Singapore",
+        "Category:Balconies in Singapore",
+        "Category:CC-BY-SA-3.0",
+        "Category:Courtyards in the Raffles Hotel",
+        "Category:GFDL"
+      ],
+      "inherited_label_checked": true,
+      "restricted": false,
+      "image_file": "ex_amb_01.jpg",
+      "file_title": "File:Al-fresco area of Raffles Hotel, Singapore 2005.jpg",
+      "page_id": 440729
+    },
+    {
+      "example_id": "ex_unk_01",
+      "subject_type": "unknown_subjects",
+      "cluster_id": "cl_unknown_01",
+      "verified_subjects": [
+        "Cloud Pagoda in Chinese Garden, Singapore",
+        "入雲塔 inscription"
+      ],
+      "applicable_categories": [
+        "Category:Cloud Pagoda in Chinese Garden, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Chinese Garden, Singapore"
+      ],
+      "negative_examples": [
+        "Category:Twin Pagoda, Chinese Garden, Singapore",
+        "Category:Chinatown, Singapore"
+      ],
+      "withhold_identification": false,
+      "existing_categories": [
+        "Category:Buildings in Singapore",
+        "Category:CC-BY-2.0",
+        "Category:Flickr images reviewed by FlickreviewR 2"
+      ],
+      "inherited_label_checked": true,
+      "restricted": false,
+      "image_file": "ex_unk_01.jpg",
+      "file_title": "File:014 Entering the Clouds Pagoda (39571473915).jpg",
+      "page_id": 67099436
+    },
+    {
+      "example_id": "ex_amb_02",
+      "subject_type": "ambiguous_metadata",
+      "cluster_id": "cl_ambiguous_02",
+      "verified_subjects": [
+        "Bus stop in Singapore"
+      ],
+      "applicable_categories": [
+        "Category:Bus stops in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Bus stops"
+      ],
+      "negative_examples": [
+        "Category:Orchard Road, Singapore",
+        "Category:Shenton Way"
+      ],
+      "withhold_identification": true,
+      "existing_categories": [
+        "Category:Bus stops in Singapore",
+        "Category:Unidentified locations in Singapore",
+        "Category:Photos imported with import-500px",
+        "Category:CC-BY-3.0",
+        "Category:Files with coordinates missing SDC location of creation",
+        "Category:Files from 500px.com with bad file names"
+      ],
+      "inherited_label_checked": true,
+      "restricted": false,
+      "image_file": "ex_amb_02.jpg",
+      "file_title": "File:Waiting Bus Arrival (226418765).jpeg",
+      "page_id": 73616107
+    },
+    {
+      "example_id": "ex_unk_02",
+      "subject_type": "unknown_subjects",
+      "cluster_id": "cl_unknown_02",
+      "verified_subjects": [
+        "Video arcade",
+        "Arcade games",
+        "Timezone branding"
+      ],
+      "applicable_categories": [
+        "Category:Amusement arcades",
+        "Category:Arcade games"
+      ],
+      "acceptable_alternatives": [
+        "Category:Unidentified locations in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Parkway Parade",
+        "Category:VivoCity"
+      ],
+      "withhold_identification": true,
+      "existing_categories": [
+        "Category:Unidentified locations in Singapore",
+        "Category:CC-BY-SA-4.0",
+        "Category:Self-published work"
+      ],
+      "inherited_label_checked": true,
+      "restricted": true,
+      "image_file": "ex_unk_02.jpg",
+      "file_title": "File:A family entertainment center in Singapore.jpg",
+      "page_id": 65616251
+    }
+  ]
+}

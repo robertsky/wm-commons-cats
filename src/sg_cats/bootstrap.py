@@ -1,6 +1,7 @@
 import os
 from dataclasses import dataclass, field
 from pathlib import Path
+from sg_cats.adapters.outbound.benchmark_store import JsonBenchmarkStore
 from sg_cats.adapters.outbound.catalogue import Catalogue
 from sg_cats.adapters.outbound.database import Database
 from sg_cats.adapters.outbound.discovery_store import DiscoveryStore
@@ -36,16 +37,19 @@ class App:
     graphs: GraphStore
     discovery: DiscoveryStore
     storage: LocalStorage
+    benchmarks: JsonBenchmarkStore
 
 
 def build(settings=None, clock=None):
     settings = settings or Settings.environment()
     jobs = Catalogue(Database(settings.profile, settings.location, clock))
     storage = LocalStorage(Path(settings.var_dir))
+    benchmarks = JsonBenchmarkStore(Path(settings.var_dir) / "benchmarks" / "annotations.json")
     return App(
         jobs,
         PythonRunner(jobs, FixtureAnalyser(), Disabled()),
         GraphStore(jobs.db),
         DiscoveryStore(jobs.db),
         storage,
+        benchmarks,
     )

@@ -16,10 +16,11 @@ from sg_cats.domains.discovery.model import (
 from sg_cats.domains.discovery.ports import SearchPage
 
 UPLOAD_PREFIX = "https://upload.wikimedia.org/"
+ALLOWED_MEDIA_PREFIXES = ("https://upload.wikimedia.org/", "https://thumb.wikimedia.org/")
 
 
 def _open_media(request, timeout):
-    if not request.full_url.startswith(UPLOAD_PREFIX):
+    if not request.full_url.startswith(ALLOWED_MEDIA_PREFIXES):
         raise ValueError("Unexpected media destination")
     return open_request.__globals__["build_opener"](open_request.__globals__["NoRedirect"]()).open(
         request, timeout=timeout
@@ -129,7 +130,7 @@ class CommonsDiscoveryAdapter:
 
     def fetch_thumbnail(self, file: DiscoveredFile) -> bytes:
         url = file.image.thumb_url
-        if not url or not url.startswith(UPLOAD_PREFIX):
+        if not url or not url.startswith(ALLOWED_MEDIA_PREFIXES):
             raise ValueError("Missing or untrusted thumbnail URL")
         req = Request(url, headers={"User-Agent": USER_AGENT})
         with self.media_transport(req, timeout=45) as resp:

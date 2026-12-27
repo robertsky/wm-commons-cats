@@ -1,0 +1,1964 @@
+{
+  "version": "v1",
+  "status": "draft_for_review",
+  "baseline_sha256": "d89dd3d33971b01c2784003454880eb29c40f278b930428c89fe31e07e6ceb86",
+  "sources_sha256": "c8f63e36f3950640a5717b05c5b307fe4727436d1879df110c4dcbe470c6713b",
+  "summary": {
+    "verified_redirects": 21,
+    "proposed_normalisations": 40,
+    "unresolved_recurring_missing_2plus": 26,
+    "total_unique_missing_applicable": 172,
+    "total_missing_applicable_occurrences": 260
+  },
+  "verified_redirects": {
+    "Category:Aerial roots": "Category:Pneumatophores",
+    "Category:Al-Abrar Mosque": "Category:Masjid Al-Abrar",
+    "Category:Bus interchanges in Singapore": "Category:Bus interchanges and stations in Singapore",
+    "Category:Deepavali in Singapore": "Category:Diwali in Singapore",
+    "Category:Esplanade – Theatres on the Bay": "Category:Esplanade - Theatres on the Bay",
+    "Category:Flight information display systems": "Category:Flight information displays",
+    "Category:Flowers in Singapore": "Category:Flowers of Singapore",
+    "Category:Helix Bridge": "Category:The Helix Bridge",
+    "Category:Historical photographs of Singapore": "Category:History of Singapore",
+    "Category:Jamae Mosque": "Category:Masjid Jamae",
+    "Category:Marina Bay": "Category:Marina Bay, Singapore",
+    "Category:No cycling signs": "Category:Cycling prohibition signs",
+    "Category:No smoking signs in Singapore": "Category:Smoking prohibition signs in Singapore",
+    "Category:Old Airport Road": "Category:Old Airport Road, Singapore",
+    "Category:Palms in Singapore": "Category:Arecaceae in Singapore",
+    "Category:Plants of Singapore": "Category:Flora of Singapore",
+    "Category:Rain Vortex": "Category:The Rain Vortex",
+    "Category:Street parking": "Category:Roadside parking",
+    "Category:Sultan Mosque, Singapore": "Category:Masjid Sultan",
+    "Category:Theatres in Singapore": "Category:Theaters in Singapore",
+    "Category:Toll booths": "Category:Tollbooths"
+  },
+  "proposed_normalisations": {
+    "Category:Angullia Mosque": {
+      "canonical": "Category:Masjid Angullia",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        149
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:ArtScience Museum": {
+      "canonical": "Category:ArtScience Museum, Marina Bay Sands",
+      "target_verified_in_snapshots": true,
+      "occurrences": 7,
+      "positions": [
+        37,
+        152,
+        224,
+        288,
+        299,
+        417,
+        450
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Bershka stores": {
+      "canonical": "Category:Bershka Clothing",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        110
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Bussorah Street": {
+      "canonical": "Category:Bussorah Street, Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        98
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Cantonment Link": {
+      "canonical": "Category:Cantonment Link, Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        109
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Certis CISCO": {
+      "canonical": "Category:Certis CISCO Security",
+      "target_verified_in_snapshots": true,
+      "occurrences": 2,
+      "positions": [
+        231,
+        473
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Changi Airport Terminal 4": {
+      "canonical": "Category:Singapore Changi Airport Terminal 4",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        238
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Church of the Nativity of the Blessed Virgin Mary, Singapore": {
+      "canonical": "Category:Church of the Nativity of the Blessed Virgin Mary (Singapore)",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        389
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Cocos nucifera in Singapore": {
+      "canonical": "Category:Coconut trees in Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        117
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Coffee shops in Singapore": {
+      "canonical": "Category:Kopi tiams in Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        349
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Commemorative plaques in Singapore": {
+      "canonical": "Category:Plaques in Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 3,
+      "positions": [
+        385,
+        452,
+        481
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Dorothy's, Singapore": {
+      "canonical": "Category:Dorothy's",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        382
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Ferns in Singapore": {
+      "canonical": "Category:Pteridophyta in Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        148
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Former Supreme Court Building, Singapore": {
+      "canonical": "Category:Old Supreme Court Building, Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 4,
+      "positions": [
+        179,
+        208,
+        229,
+        251
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Gopeng Street": {
+      "canonical": "Category:Gopeng Street, Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        147
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Hindu sculpture in Singapore": {
+      "canonical": "Category:Hindu sculptures in Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        465
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:ION Orchard": {
+      "canonical": "Category:Interior of ION Orchard",
+      "target_verified_in_snapshots": true,
+      "occurrences": 2,
+      "positions": [
+        258,
+        259
+      ],
+      "note": "Verify scope before promoting (e.g. interior vs whole-building)"
+    },
+    "Category:Information signs in Singapore": {
+      "canonical": "Category:Information boards in Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 2,
+      "positions": [
+        355,
+        420
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Interiors of Esplanade – Theatres on the Bay": {
+      "canonical": "Category:Interior of the Esplanade - Theatres on the Bay",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        451
+      ],
+      "note": "Verify scope before promoting (e.g. interior vs whole-building)"
+    },
+    "Category:Interiors of Singapore Changi Airport": {
+      "canonical": "Category:Interior of Singapore Changi Airport",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        60
+      ],
+      "note": "Verify scope before promoting (e.g. interior vs whole-building)"
+    },
+    "Category:Jalan Kayu": {
+      "canonical": "Category:Jalan Kayu, Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        434
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Joo Chiat Place": {
+      "canonical": "Category:Joo Chiat Place, Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        458
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Koon Seng Road": {
+      "canonical": "Category:Koon Seng Road, Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 2,
+      "positions": [
+        59,
+        254
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Merlion of Singapore": {
+      "canonical": "Category:Merlion",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        312
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Orchard Road": {
+      "canonical": "Category:Orchard Road, Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 3,
+      "positions": [
+        30,
+        259,
+        368
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Payphones in Singapore": {
+      "canonical": "Category:Pay phones in Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        131
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Pedestrian bridges in Singapore": {
+      "canonical": "Category:Footbridges in Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 2,
+      "positions": [
+        23,
+        359
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Public housing in Tampines": {
+      "canonical": "Category:Housing and Development Board flats in Tampines",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        317
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Raffles Hotel Singapore": {
+      "canonical": "Category:Raffles Hotel",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        396
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Restaurant signs in Singapore": {
+      "canonical": "Category:Restaurant signs",
+      "target_verified_in_snapshots": true,
+      "occurrences": 2,
+      "positions": [
+        439,
+        486
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Road intersections in Singapore": {
+      "canonical": "Category:Road junctions in Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 7,
+      "positions": [
+        53,
+        77,
+        84,
+        203,
+        243,
+        289,
+        473
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Skyline of Singapore": {
+      "canonical": "Category:Skylines of Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 12,
+      "positions": [
+        90,
+        116,
+        118,
+        128,
+        138,
+        142,
+        151,
+        190,
+        346,
+        362,
+        416,
+        428
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Spiral staircases in Singapore": {
+      "canonical": "Category:Spiral stairs in Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        165
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Statues of Durga": {
+      "canonical": "Category:Sculptures of Durga",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        112
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Street name signs in Singapore": {
+      "canonical": "Category:Street signs in Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 3,
+      "positions": [
+        89,
+        109,
+        458
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Sultan Mosque": {
+      "canonical": "Category:Masjid Sultan",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        160
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Supertree Grove": {
+      "canonical": "Category:Supertree Grove, Gardens by the Bay",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        212
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:The Float @ Marina Bay": {
+      "canonical": "Category:The Float@Marina Bay",
+      "target_verified_in_snapshots": true,
+      "occurrences": 1,
+      "positions": [
+        86
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Traffic lights in Singapore": {
+      "canonical": "Category:Traffic signals in Singapore",
+      "target_verified_in_snapshots": true,
+      "occurrences": 3,
+      "positions": [
+        319,
+        345,
+        402
+      ],
+      "note": "Observed canonical Commons title"
+    },
+    "Category:Views from aircraft windows": {
+      "canonical": "Category:Cabin window views of aircraft wings",
+      "target_verified_in_snapshots": true,
+      "occurrences": 2,
+      "positions": [
+        101,
+        261
+      ],
+      "note": "Observed canonical Commons title"
+    }
+  },
+  "unresolved_recurring_missing": [
+    {
+      "title": "Category:Footpaths in Singapore",
+      "occurrences": 6,
+      "positions": [
+        19,
+        182,
+        318,
+        325,
+        366,
+        457
+      ]
+    },
+    {
+      "title": "Category:Residential high-rises in Singapore",
+      "occurrences": 6,
+      "positions": [
+        115,
+        138,
+        143,
+        277,
+        296,
+        314
+      ]
+    },
+    {
+      "title": "Category:Shopping mall interiors in Singapore",
+      "occurrences": 5,
+      "positions": [
+        126,
+        184,
+        244,
+        327,
+        429
+      ]
+    },
+    {
+      "title": "Category:Singapore at night",
+      "occurrences": 4,
+      "positions": [
+        215,
+        351,
+        365,
+        428
+      ]
+    },
+    {
+      "title": "Category:High-rise residential buildings in Singapore",
+      "occurrences": 4,
+      "positions": [
+        354,
+        390,
+        425,
+        430
+      ]
+    },
+    {
+      "title": "Category:Interiors of Hindu temples in Singapore",
+      "occurrences": 3,
+      "positions": [
+        6,
+        185,
+        205
+      ]
+    },
+    {
+      "title": "Category:Cityscapes of Singapore",
+      "occurrences": 3,
+      "positions": [
+        34,
+        38,
+        247
+      ]
+    },
+    {
+      "title": "Category:Atria in Singapore",
+      "occurrences": 3,
+      "positions": [
+        57,
+        126,
+        146
+      ]
+    },
+    {
+      "title": "Category:Marina Bay at night",
+      "occurrences": 3,
+      "positions": [
+        116,
+        237,
+        267
+      ]
+    },
+    {
+      "title": "Category:Shutters in Singapore",
+      "occurrences": 3,
+      "positions": [
+        168,
+        181,
+        210
+      ]
+    },
+    {
+      "title": "Category:Orchids in Singapore",
+      "occurrences": 3,
+      "positions": [
+        387,
+        436,
+        438
+      ]
+    },
+    {
+      "title": "Category:Leaves in Singapore",
+      "occurrences": 2,
+      "positions": [
+        11,
+        285
+      ]
+    },
+    {
+      "title": "Category:Marina Bay, Singapore at night",
+      "occurrences": 2,
+      "positions": [
+        47,
+        281
+      ]
+    },
+    {
+      "title": "Category:Electronics stores in Singapore",
+      "occurrences": 2,
+      "positions": [
+        48,
+        400
+      ]
+    },
+    {
+      "title": "Category:Porticos in Singapore",
+      "occurrences": 2,
+      "positions": [
+        51,
+        404
+      ]
+    },
+    {
+      "title": "Category:Cloud Forest (Gardens by the Bay)",
+      "occurrences": 2,
+      "positions": [
+        121,
+        187
+      ]
+    },
+    {
+      "title": "Category:Lakes in Singapore",
+      "occurrences": 2,
+      "positions": [
+        135,
+        145
+      ]
+    },
+    {
+      "title": "Category:Historical markers in Singapore",
+      "occurrences": 2,
+      "positions": [
+        149,
+        462
+      ]
+    },
+    {
+      "title": "Category:Red flowers in Singapore",
+      "occurrences": 2,
+      "positions": [
+        169,
+        284
+      ]
+    },
+    {
+      "title": "Category:Cycling signs in Singapore",
+      "occurrences": 2,
+      "positions": [
+        191,
+        286
+      ]
+    },
+    {
+      "title": "Category:Waterfronts in Singapore",
+      "occurrences": 2,
+      "positions": [
+        215,
+        474
+      ]
+    },
+    {
+      "title": "Category:Streets in Singapore at night",
+      "occurrences": 2,
+      "positions": [
+        216,
+        427
+      ]
+    },
+    {
+      "title": "Category:Port of Singapore",
+      "occurrences": 2,
+      "positions": [
+        344,
+        479
+      ]
+    },
+    {
+      "title": "Category:Flower Dome",
+      "occurrences": 2,
+      "positions": [
+        347,
+        464
+      ]
+    },
+    {
+      "title": "Category:Condominiums in Singapore",
+      "occurrences": 2,
+      "positions": [
+        384,
+        443
+      ]
+    },
+    {
+      "title": "Category:Road traffic in Singapore",
+      "occurrences": 2,
+      "positions": [
+        397,
+        468
+      ]
+    }
+  ],
+  "all_missing_applicable": [
+    {
+      "title": "Category:Skyline of Singapore",
+      "occurrences": 12,
+      "positions": [
+        90,
+        116,
+        118,
+        128,
+        138,
+        142,
+        151,
+        190,
+        346,
+        362,
+        416,
+        428
+      ]
+    },
+    {
+      "title": "Category:ArtScience Museum",
+      "occurrences": 7,
+      "positions": [
+        37,
+        152,
+        224,
+        288,
+        299,
+        417,
+        450
+      ]
+    },
+    {
+      "title": "Category:Road intersections in Singapore",
+      "occurrences": 7,
+      "positions": [
+        53,
+        77,
+        84,
+        203,
+        243,
+        289,
+        473
+      ]
+    },
+    {
+      "title": "Category:Footpaths in Singapore",
+      "occurrences": 6,
+      "positions": [
+        19,
+        182,
+        318,
+        325,
+        366,
+        457
+      ]
+    },
+    {
+      "title": "Category:Residential high-rises in Singapore",
+      "occurrences": 6,
+      "positions": [
+        115,
+        138,
+        143,
+        277,
+        296,
+        314
+      ]
+    },
+    {
+      "title": "Category:Shopping mall interiors in Singapore",
+      "occurrences": 5,
+      "positions": [
+        126,
+        184,
+        244,
+        327,
+        429
+      ]
+    },
+    {
+      "title": "Category:Former Supreme Court Building, Singapore",
+      "occurrences": 4,
+      "positions": [
+        179,
+        208,
+        229,
+        251
+      ]
+    },
+    {
+      "title": "Category:Singapore at night",
+      "occurrences": 4,
+      "positions": [
+        215,
+        351,
+        365,
+        428
+      ]
+    },
+    {
+      "title": "Category:High-rise residential buildings in Singapore",
+      "occurrences": 4,
+      "positions": [
+        354,
+        390,
+        425,
+        430
+      ]
+    },
+    {
+      "title": "Category:Interiors of Hindu temples in Singapore",
+      "occurrences": 3,
+      "positions": [
+        6,
+        185,
+        205
+      ]
+    },
+    {
+      "title": "Category:Orchard Road",
+      "occurrences": 3,
+      "positions": [
+        30,
+        259,
+        368
+      ]
+    },
+    {
+      "title": "Category:Cityscapes of Singapore",
+      "occurrences": 3,
+      "positions": [
+        34,
+        38,
+        247
+      ]
+    },
+    {
+      "title": "Category:Atria in Singapore",
+      "occurrences": 3,
+      "positions": [
+        57,
+        126,
+        146
+      ]
+    },
+    {
+      "title": "Category:Street name signs in Singapore",
+      "occurrences": 3,
+      "positions": [
+        89,
+        109,
+        458
+      ]
+    },
+    {
+      "title": "Category:Marina Bay at night",
+      "occurrences": 3,
+      "positions": [
+        116,
+        237,
+        267
+      ]
+    },
+    {
+      "title": "Category:Shutters in Singapore",
+      "occurrences": 3,
+      "positions": [
+        168,
+        181,
+        210
+      ]
+    },
+    {
+      "title": "Category:Traffic lights in Singapore",
+      "occurrences": 3,
+      "positions": [
+        319,
+        345,
+        402
+      ]
+    },
+    {
+      "title": "Category:Commemorative plaques in Singapore",
+      "occurrences": 3,
+      "positions": [
+        385,
+        452,
+        481
+      ]
+    },
+    {
+      "title": "Category:Orchids in Singapore",
+      "occurrences": 3,
+      "positions": [
+        387,
+        436,
+        438
+      ]
+    },
+    {
+      "title": "Category:Leaves in Singapore",
+      "occurrences": 2,
+      "positions": [
+        11,
+        285
+      ]
+    },
+    {
+      "title": "Category:Pedestrian bridges in Singapore",
+      "occurrences": 2,
+      "positions": [
+        23,
+        359
+      ]
+    },
+    {
+      "title": "Category:Marina Bay, Singapore at night",
+      "occurrences": 2,
+      "positions": [
+        47,
+        281
+      ]
+    },
+    {
+      "title": "Category:Electronics stores in Singapore",
+      "occurrences": 2,
+      "positions": [
+        48,
+        400
+      ]
+    },
+    {
+      "title": "Category:Porticos in Singapore",
+      "occurrences": 2,
+      "positions": [
+        51,
+        404
+      ]
+    },
+    {
+      "title": "Category:Koon Seng Road",
+      "occurrences": 2,
+      "positions": [
+        59,
+        254
+      ]
+    },
+    {
+      "title": "Category:Views from aircraft windows",
+      "occurrences": 2,
+      "positions": [
+        101,
+        261
+      ]
+    },
+    {
+      "title": "Category:Cloud Forest (Gardens by the Bay)",
+      "occurrences": 2,
+      "positions": [
+        121,
+        187
+      ]
+    },
+    {
+      "title": "Category:Lakes in Singapore",
+      "occurrences": 2,
+      "positions": [
+        135,
+        145
+      ]
+    },
+    {
+      "title": "Category:Historical markers in Singapore",
+      "occurrences": 2,
+      "positions": [
+        149,
+        462
+      ]
+    },
+    {
+      "title": "Category:Red flowers in Singapore",
+      "occurrences": 2,
+      "positions": [
+        169,
+        284
+      ]
+    },
+    {
+      "title": "Category:Cycling signs in Singapore",
+      "occurrences": 2,
+      "positions": [
+        191,
+        286
+      ]
+    },
+    {
+      "title": "Category:Waterfronts in Singapore",
+      "occurrences": 2,
+      "positions": [
+        215,
+        474
+      ]
+    },
+    {
+      "title": "Category:Streets in Singapore at night",
+      "occurrences": 2,
+      "positions": [
+        216,
+        427
+      ]
+    },
+    {
+      "title": "Category:Certis CISCO",
+      "occurrences": 2,
+      "positions": [
+        231,
+        473
+      ]
+    },
+    {
+      "title": "Category:ION Orchard",
+      "occurrences": 2,
+      "positions": [
+        258,
+        259
+      ]
+    },
+    {
+      "title": "Category:Port of Singapore",
+      "occurrences": 2,
+      "positions": [
+        344,
+        479
+      ]
+    },
+    {
+      "title": "Category:Flower Dome",
+      "occurrences": 2,
+      "positions": [
+        347,
+        464
+      ]
+    },
+    {
+      "title": "Category:Information signs in Singapore",
+      "occurrences": 2,
+      "positions": [
+        355,
+        420
+      ]
+    },
+    {
+      "title": "Category:Condominiums in Singapore",
+      "occurrences": 2,
+      "positions": [
+        384,
+        443
+      ]
+    },
+    {
+      "title": "Category:Road traffic in Singapore",
+      "occurrences": 2,
+      "positions": [
+        397,
+        468
+      ]
+    },
+    {
+      "title": "Category:Restaurant signs in Singapore",
+      "occurrences": 2,
+      "positions": [
+        439,
+        486
+      ]
+    },
+    {
+      "title": "Category:Ganesha statues in Singapore",
+      "occurrences": 1,
+      "positions": [
+        3
+      ]
+    },
+    {
+      "title": "Category:Rain Oculus",
+      "occurrences": 1,
+      "positions": [
+        14
+      ]
+    },
+    {
+      "title": "Category:Sime Road",
+      "occurrences": 1,
+      "positions": [
+        23
+      ]
+    },
+    {
+      "title": "Category:Singapore Marriott Tang Plaza Hotel",
+      "occurrences": 1,
+      "positions": [
+        30
+      ]
+    },
+    {
+      "title": "Category:Skyline of Singapore at night",
+      "occurrences": 1,
+      "positions": [
+        32
+      ]
+    },
+    {
+      "title": "Category:Underground car parks in Singapore",
+      "occurrences": 1,
+      "positions": [
+        49
+      ]
+    },
+    {
+      "title": "Category:Ensifera of Singapore",
+      "occurrences": 1,
+      "positions": [
+        50
+      ]
+    },
+    {
+      "title": "Category:Peranakan architecture in Singapore",
+      "occurrences": 1,
+      "positions": [
+        59
+      ]
+    },
+    {
+      "title": "Category:Interiors of Singapore Changi Airport",
+      "occurrences": 1,
+      "positions": [
+        60
+      ]
+    },
+    {
+      "title": "Category:Fenghuang in art",
+      "occurrences": 1,
+      "positions": [
+        63
+      ]
+    },
+    {
+      "title": "Category:Cycleways in Singapore",
+      "occurrences": 1,
+      "positions": [
+        66
+      ]
+    },
+    {
+      "title": "Category:Outdoor exercise in Singapore",
+      "occurrences": 1,
+      "positions": [
+        75
+      ]
+    },
+    {
+      "title": "Category:Jalan Ayer",
+      "occurrences": 1,
+      "positions": [
+        77
+      ]
+    },
+    {
+      "title": "Category:High-angle photographs of Singapore",
+      "occurrences": 1,
+      "positions": [
+        79
+      ]
+    },
+    {
+      "title": "Category:Light Rail Transit stations in Singapore",
+      "occurrences": 1,
+      "positions": [
+        82
+      ]
+    },
+    {
+      "title": "Category:The Float @ Marina Bay",
+      "occurrences": 1,
+      "positions": [
+        86
+      ]
+    },
+    {
+      "title": "Category:Killiney Kopitiam",
+      "occurrences": 1,
+      "positions": [
+        95
+      ]
+    },
+    {
+      "title": "Category:Four Seasons Hotel Singapore",
+      "occurrences": 1,
+      "positions": [
+        96
+      ]
+    },
+    {
+      "title": "Category:Bussorah Street",
+      "occurrences": 1,
+      "positions": [
+        98
+      ]
+    },
+    {
+      "title": "Category:Chinese religious sculptures in Singapore",
+      "occurrences": 1,
+      "positions": [
+        102
+      ]
+    },
+    {
+      "title": "Category:Jubilee Park, Singapore",
+      "occurrences": 1,
+      "positions": [
+        104
+      ]
+    },
+    {
+      "title": "Category:High-rise buildings in Singapore at night",
+      "occurrences": 1,
+      "positions": [
+        105
+      ]
+    },
+    {
+      "title": "Category:Johore Battery",
+      "occurrences": 1,
+      "positions": [
+        108
+      ]
+    },
+    {
+      "title": "Category:Cantonment Link",
+      "occurrences": 1,
+      "positions": [
+        109
+      ]
+    },
+    {
+      "title": "Category:Bershka stores",
+      "occurrences": 1,
+      "positions": [
+        110
+      ]
+    },
+    {
+      "title": "Category:Clothing stores in Singapore",
+      "occurrences": 1,
+      "positions": [
+        110
+      ]
+    },
+    {
+      "title": "Category:Statues of Durga",
+      "occurrences": 1,
+      "positions": [
+        112
+      ]
+    },
+    {
+      "title": "Category:Cocos nucifera in Singapore",
+      "occurrences": 1,
+      "positions": [
+        117
+      ]
+    },
+    {
+      "title": "Category:Shihlin Taiwan Street Snacks",
+      "occurrences": 1,
+      "positions": [
+        124
+      ]
+    },
+    {
+      "title": "Category:Warning signs about monkeys",
+      "occurrences": 1,
+      "positions": [
+        125
+      ]
+    },
+    {
+      "title": "Category:Payphones in Singapore",
+      "occurrences": 1,
+      "positions": [
+        131
+      ]
+    },
+    {
+      "title": "Category:Reflections of trees in water",
+      "occurrences": 1,
+      "positions": [
+        135
+      ]
+    },
+    {
+      "title": "Category:Litter bins in Singapore",
+      "occurrences": 1,
+      "positions": [
+        136
+      ]
+    },
+    {
+      "title": "Category:Moving walkways in airports",
+      "occurrences": 1,
+      "positions": [
+        139
+      ]
+    },
+    {
+      "title": "Category:Airport terminal interiors",
+      "occurrences": 1,
+      "positions": [
+        139
+      ]
+    },
+    {
+      "title": "Category:Concrete bridges in Singapore",
+      "occurrences": 1,
+      "positions": [
+        141
+      ]
+    },
+    {
+      "title": "Category:Gopeng Street",
+      "occurrences": 1,
+      "positions": [
+        147
+      ]
+    },
+    {
+      "title": "Category:Ferns in Singapore",
+      "occurrences": 1,
+      "positions": [
+        148
+      ]
+    },
+    {
+      "title": "Category:Angullia Mosque",
+      "occurrences": 1,
+      "positions": [
+        149
+      ]
+    },
+    {
+      "title": "Category:World War II memorials in Singapore",
+      "occurrences": 1,
+      "positions": [
+        154
+      ]
+    },
+    {
+      "title": "Category:Hindu shrines in Singapore",
+      "occurrences": 1,
+      "positions": [
+        156
+      ]
+    },
+    {
+      "title": "Category:Statues of Nataraja",
+      "occurrences": 1,
+      "positions": [
+        157
+      ]
+    },
+    {
+      "title": "Category:Teck Lim Road",
+      "occurrences": 1,
+      "positions": [
+        158
+      ]
+    },
+    {
+      "title": "Category:People studying",
+      "occurrences": 1,
+      "positions": [
+        159
+      ]
+    },
+    {
+      "title": "Category:Sultan Mosque",
+      "occurrences": 1,
+      "positions": [
+        160
+      ]
+    },
+    {
+      "title": "Category:Spiral staircases in Singapore",
+      "occurrences": 1,
+      "positions": [
+        165
+      ]
+    },
+    {
+      "title": "Category:Projection mapping in Singapore",
+      "occurrences": 1,
+      "positions": [
+        167
+      ]
+    },
+    {
+      "title": "Category:Flyovers in Singapore",
+      "occurrences": 1,
+      "positions": [
+        176
+      ]
+    },
+    {
+      "title": "Category:Infinity pool of Marina Bay Sands",
+      "occurrences": 1,
+      "positions": [
+        190
+      ]
+    },
+    {
+      "title": "Category:Pedestrian zones in Singapore",
+      "occurrences": 1,
+      "positions": [
+        194
+      ]
+    },
+    {
+      "title": "Category:Elevated railways in Singapore",
+      "occurrences": 1,
+      "positions": [
+        200
+      ]
+    },
+    {
+      "title": "Category:Singapore skyline at night",
+      "occurrences": 1,
+      "positions": [
+        204
+      ]
+    },
+    {
+      "title": "Category:Tourist buses in Singapore",
+      "occurrences": 1,
+      "positions": [
+        207
+      ]
+    },
+    {
+      "title": "Category:Supertree Grove",
+      "occurrences": 1,
+      "positions": [
+        212
+      ]
+    },
+    {
+      "title": "Category:Expressways in Singapore",
+      "occurrences": 1,
+      "positions": [
+        213
+      ]
+    },
+    {
+      "title": "Category:Pink flowers in Singapore",
+      "occurrences": 1,
+      "positions": [
+        220
+      ]
+    },
+    {
+      "title": "Category:Cable-stayed bridges in Singapore",
+      "occurrences": 1,
+      "positions": [
+        222
+      ]
+    },
+    {
+      "title": "Category:Changi Airport Terminal 4",
+      "occurrences": 1,
+      "positions": [
+        238
+      ]
+    },
+    {
+      "title": "Category:Louis Vuitton Island Maison",
+      "occurrences": 1,
+      "positions": [
+        242
+      ]
+    },
+    {
+      "title": "Category:Altars in Singapore",
+      "occurrences": 1,
+      "positions": [
+        245
+      ]
+    },
+    {
+      "title": "Category:Wood carvings in Singapore",
+      "occurrences": 1,
+      "positions": [
+        248
+      ]
+    },
+    {
+      "title": "Category:Sheares Link",
+      "occurrences": 1,
+      "positions": [
+        256
+      ]
+    },
+    {
+      "title": "Category:Sunset Square",
+      "occurrences": 1,
+      "positions": [
+        266
+      ]
+    },
+    {
+      "title": "Category:Water lilies in Singapore",
+      "occurrences": 1,
+      "positions": [
+        269
+      ]
+    },
+    {
+      "title": "Category:Waiting rooms in Singapore",
+      "occurrences": 1,
+      "positions": [
+        270
+      ]
+    },
+    {
+      "title": "Category:Bandstand, Singapore Botanic Gardens",
+      "occurrences": 1,
+      "positions": [
+        276
+      ]
+    },
+    {
+      "title": "Category:Skylines of Singapore at night",
+      "occurrences": 1,
+      "positions": [
+        281
+      ]
+    },
+    {
+      "title": "Category:Skyscrapers in Raffles Place",
+      "occurrences": 1,
+      "positions": [
+        282
+      ]
+    },
+    {
+      "title": "Category:Mandarin Oriental, Singapore",
+      "occurrences": 1,
+      "positions": [
+        283
+      ]
+    },
+    {
+      "title": "Category:Cycle paths in Singapore",
+      "occurrences": 1,
+      "positions": [
+        286
+      ]
+    },
+    {
+      "title": "Category:Merlion Park at night",
+      "occurrences": 1,
+      "positions": [
+        290
+      ]
+    },
+    {
+      "title": "Category:Tiong Bahru Heritage Trail",
+      "occurrences": 1,
+      "positions": [
+        292
+      ]
+    },
+    {
+      "title": "Category:Seng Poh Garden",
+      "occurrences": 1,
+      "positions": [
+        292
+      ]
+    },
+    {
+      "title": "Category:Black and white photographs of people in Singapore",
+      "occurrences": 1,
+      "positions": [
+        295
+      ]
+    },
+    {
+      "title": "Category:Architectural sculpture in Singapore",
+      "occurrences": 1,
+      "positions": [
+        300
+      ]
+    },
+    {
+      "title": "Category:Tropical gardens in Singapore",
+      "occurrences": 1,
+      "positions": [
+        303
+      ]
+    },
+    {
+      "title": "Category:Chinese restaurants in Singapore",
+      "occurrences": 1,
+      "positions": [
+        304
+      ]
+    },
+    {
+      "title": "Category:Bungalows in Singapore",
+      "occurrences": 1,
+      "positions": [
+        305
+      ]
+    },
+    {
+      "title": "Category:Forests in Singapore",
+      "occurrences": 1,
+      "positions": [
+        307
+      ]
+    },
+    {
+      "title": "Category:Church doors in Singapore",
+      "occurrences": 1,
+      "positions": [
+        310
+      ]
+    },
+    {
+      "title": "Category:Merlion of Singapore",
+      "occurrences": 1,
+      "positions": [
+        312
+      ]
+    },
+    {
+      "title": "Category:Public housing in Tampines",
+      "occurrences": 1,
+      "positions": [
+        317
+      ]
+    },
+    {
+      "title": "Category:Tampines Sunshine",
+      "occurrences": 1,
+      "positions": [
+        317
+      ]
+    },
+    {
+      "title": "Category:Changi Tree",
+      "occurrences": 1,
+      "positions": [
+        322
+      ]
+    },
+    {
+      "title": "Category:Dual carriageways in Singapore",
+      "occurrences": 1,
+      "positions": [
+        323
+      ]
+    },
+    {
+      "title": "Category:Direction signs in Singapore",
+      "occurrences": 1,
+      "positions": [
+        330
+      ]
+    },
+    {
+      "title": "Category:Computer stores in Singapore",
+      "occurrences": 1,
+      "positions": [
+        331
+      ]
+    },
+    {
+      "title": "Category:Heritage Trees in Singapore",
+      "occurrences": 1,
+      "positions": [
+        333
+      ]
+    },
+    {
+      "title": "Category:Garden signs in Singapore",
+      "occurrences": 1,
+      "positions": [
+        343
+      ]
+    },
+    {
+      "title": "Category:Downtown Core, Singapore",
+      "occurrences": 1,
+      "positions": [
+        346
+      ]
+    },
+    {
+      "title": "Category:Coffee shops in Singapore",
+      "occurrences": 1,
+      "positions": [
+        349
+      ]
+    },
+    {
+      "title": "Category:Araceae in Singapore",
+      "occurrences": 1,
+      "positions": [
+        356
+      ]
+    },
+    {
+      "title": "Category:Chinese inscriptions in Singapore",
+      "occurrences": 1,
+      "positions": [
+        358
+      ]
+    },
+    {
+      "title": "Category:Stone tablets",
+      "occurrences": 1,
+      "positions": [
+        358
+      ]
+    },
+    {
+      "title": "Category:Belilios Road",
+      "occurrences": 1,
+      "positions": [
+        360
+      ]
+    },
+    {
+      "title": "Category:The Centrepoint, Singapore",
+      "occurrences": 1,
+      "positions": [
+        368
+      ]
+    },
+    {
+      "title": "Category:Commercial buildings in Singapore",
+      "occurrences": 1,
+      "positions": [
+        372
+      ]
+    },
+    {
+      "title": "Category:Sing Avenue",
+      "occurrences": 1,
+      "positions": [
+        373
+      ]
+    },
+    {
+      "title": "Category:One-way street signs in Singapore",
+      "occurrences": 1,
+      "positions": [
+        373
+      ]
+    },
+    {
+      "title": "Category:Dorothy's, Singapore",
+      "occurrences": 1,
+      "positions": [
+        382
+      ]
+    },
+    {
+      "title": "Category:Garden arches",
+      "occurrences": 1,
+      "positions": [
+        387
+      ]
+    },
+    {
+      "title": "Category:Church of the Nativity of the Blessed Virgin Mary, Singapore",
+      "occurrences": 1,
+      "positions": [
+        389
+      ]
+    },
+    {
+      "title": "Category:Solar panels in Singapore",
+      "occurrences": 1,
+      "positions": [
+        390
+      ]
+    },
+    {
+      "title": "Category:Sports facilities in Singapore",
+      "occurrences": 1,
+      "positions": [
+        391
+      ]
+    },
+    {
+      "title": "Category:Raffles Hotel Singapore",
+      "occurrences": 1,
+      "positions": [
+        396
+      ]
+    },
+    {
+      "title": "Category:Colonial architecture in Singapore",
+      "occurrences": 1,
+      "positions": [
+        399
+      ]
+    },
+    {
+      "title": "Category:Ants of Singapore",
+      "occurrences": 1,
+      "positions": [
+        403
+      ]
+    },
+    {
+      "title": "Category:YMCA of Singapore",
+      "occurrences": 1,
+      "positions": [
+        405
+      ]
+    },
+    {
+      "title": "Category:CDL Green Gallery",
+      "occurrences": 1,
+      "positions": [
+        419
+      ]
+    },
+    {
+      "title": "Category:Nature reserves of Singapore",
+      "occurrences": 1,
+      "positions": [
+        420
+      ]
+    },
+    {
+      "title": "Category:Cicadellidae of Singapore",
+      "occurrences": 1,
+      "positions": [
+        423
+      ]
+    },
+    {
+      "title": "Category:Lim Chu Kang Road",
+      "occurrences": 1,
+      "positions": [
+        433
+      ]
+    },
+    {
+      "title": "Category:Jalan Kayu",
+      "occurrences": 1,
+      "positions": [
+        434
+      ]
+    },
+    {
+      "title": "Category:Residential buildings in Singapore at night",
+      "occurrences": 1,
+      "positions": [
+        442
+      ]
+    },
+    {
+      "title": "Category:Waterfront View",
+      "occurrences": 1,
+      "positions": [
+        443
+      ]
+    },
+    {
+      "title": "Category:Kampong Bugis",
+      "occurrences": 1,
+      "positions": [
+        446
+      ]
+    },
+    {
+      "title": "Category:Low-rise buildings in Singapore",
+      "occurrences": 1,
+      "positions": [
+        449
+      ]
+    },
+    {
+      "title": "Category:Interiors of Esplanade – Theatres on the Bay",
+      "occurrences": 1,
+      "positions": [
+        451
+      ]
+    },
+    {
+      "title": "Category:Iron Man (Marvel Comics)",
+      "occurrences": 1,
+      "positions": [
+        453
+      ]
+    },
+    {
+      "title": "Category:Queue barriers",
+      "occurrences": 1,
+      "positions": [
+        454
+      ]
+    },
+    {
+      "title": "Category:Joo Chiat Place",
+      "occurrences": 1,
+      "positions": [
+        458
+      ]
+    },
+    {
+      "title": "Category:Everitt Road",
+      "occurrences": 1,
+      "positions": [
+        458
+      ]
+    },
+    {
+      "title": "Category:Tourist signs in Singapore",
+      "occurrences": 1,
+      "positions": [
+        459
+      ]
+    },
+    {
+      "title": "Category:Conservatories in Singapore",
+      "occurrences": 1,
+      "positions": [
+        464
+      ]
+    },
+    {
+      "title": "Category:Hindu sculpture in Singapore",
+      "occurrences": 1,
+      "positions": [
+        465
+      ]
+    },
+    {
+      "title": "Category:Roads in Singapore at night",
+      "occurrences": 1,
+      "positions": [
+        469
+      ]
+    },
+    {
+      "title": "Category:On-street parking in Singapore",
+      "occurrences": 1,
+      "positions": [
+        470
+      ]
+    },
+    {
+      "title": "Category:Palms in landscapes",
+      "occurrences": 1,
+      "positions": [
+        472
+      ]
+    },
+    {
+      "title": "Category:Singapore Roads",
+      "occurrences": 1,
+      "positions": [
+        479
+      ]
+    },
+    {
+      "title": "Category:Singapore Chin Woo Athletic Association",
+      "occurrences": 1,
+      "positions": [
+        484
+      ]
+    },
+    {
+      "title": "Category:Chinese signs in Singapore",
+      "occurrences": 1,
+      "positions": [
+        484
+      ]
+    }
+  ]
+}
