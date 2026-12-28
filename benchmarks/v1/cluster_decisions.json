@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "decisions": {
+    "cl_mbs_evening_crop": {
+      "status": "approved",
+      "cluster_id": "cl_mbs_evening_crop",
+      "members": [
+        "blind_4ed231ed0a7291df",
+        "blind_e2d6a404b90b5c45"
+      ],
+      "note": "Position 417 is a crop of position 152, as credited on Commons."
+    }
+  }
+}

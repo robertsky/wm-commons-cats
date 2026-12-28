@@ -784,6 +784,279 @@
       "restricted": false,
       "commons_error": false,
       "resolution_note": ""
+    },
+    "blind_74f8cbe27f0a9353": {
+      "position": 215,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Reflections at Keppel Bay at night"
+      ],
+      "applicable_categories": [
+        "Category:Reflections at Keppel Bay"
+      ],
+      "acceptable_alternatives": [
+        "Category:Buildings in Singapore at night"
+      ],
+      "negative_examples": [
+        "Category:Marina Bay Sands"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "The distinctive illuminated towers identify Reflections at Keppel Bay. Remove Category:Unidentified locations in Singapore and replace it with Category:Reflections at Keppel Bay."
+    },
+    "blind_757c5241b1daf7cc": {
+      "position": 216,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Beach Road, Singapore at night",
+        "DUO Galleria in the background"
+      ],
+      "applicable_categories": [
+        "Category:Beach Road, Singapore",
+        "Category: DUO Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Roads in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Expressways in Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": "Taken from the pedestrian overhead bridge outside PARKROYAL on Beach Road, looking along Beach Road towards DUO Galleria, visible in the background. Remove Category:Unidentified locations in Singapore."
+    },
+    "blind_782efb64551b41dd": {
+      "position": 220,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "6 Battery Road (former Standard Chartered Bank Building)",
+        "Pink flowers in the foreground"
+      ],
+      "applicable_categories": [
+        "Category:6 Battery Road",
+        "Category:Flowers of Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Skyscrapers in Singapore",
+        "Category:Cityscapes of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Public housing in Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": "The central background tower is 6 Battery Road, formerly the Standard Chartered Bank Building. The foreground plant is likely Bougainvillea, pending botanical confirmation."
+    },
+    "blind_8ec5b4f84b362ca0": {
+      "position": 270,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "First World Hotel reception lobby",
+        "Resorts World Genting, Genting Highlands, Malaysia"
+      ],
+      "applicable_categories": [
+        "Category:First World Hotel"
+      ],
+      "acceptable_alternatives": [
+        "Category:Resorts World Genting",
+        "Category:Hotel lobbies"
+      ],
+      "negative_examples": [
+        "Category:Unidentified buildings in Singapore",
+        "Category:Airport check-in counters",
+        "Category:Hotels in Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": "Identified as the reception lobby of First World Hotel at Resorts World Genting, Malaysia. Reference photographs match the decorative arches, patterned valance, ornate counter panels and electronic queue display. Incorrectly categorised as an unidentified building in Singapore. Retain as an out-of-scope geographic negative for Singapore categorisation."
+    },
+    "blind_9770b561380f166a": {
+      "position": 285,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Backlit Ficus leaves and branches",
+        "Fort Canning Park, Singapore"
+      ],
+      "applicable_categories": [
+        "Category:Ficus leaves",
+        "Category:Plants in Fort Canning Park"
+      ],
+      "acceptable_alternatives": [
+        "Category:Fort Canning Park",
+        "Category:Trees in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Palm leaves"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": "The photographer identifies the genus as Ficus in the original title. Additional information on Flickr establishes the location as Fort Canning Park, Singapore. The exact species remains unidentified."
+    },
+    "blind_9eec989ab6dee30c": {
+      "position": 304,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Allenby House, Jalan Besar, Singapore",
+        "Multicoloured window shutters",
+        "Ground-floor restaurants"
+      ],
+      "applicable_categories": [
+        "Category:Jalan Besar, Singapore",
+        "Category:Shophouses in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Restaurants in Singapore",
+        "Category:Window shutters"
+      ],
+      "negative_examples": [
+        "Category:Hawker centres in Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": "Confirmed as Allenby House in Jalan Besar, consistent with the original photograph title. Remove Category:Unidentified buildings in Singapore. Consider creating a dedicated category for Allenby House if sufficient media are available."
+    },
+    "blind_9fe948cc51b59871": {
+      "position": 308,
+      "decision_status": "deferred",
+      "verified_subjects": [
+        "Close-up of a red rosebud opening between green sepals"
+      ],
+      "applicable_categories": [
+        "Category:Rose buds",
+        "Category:Red roses"
+      ],
+      "acceptable_alternatives": [
+        "Category:Rosa"
+      ],
+      "negative_examples": [
+        "Category:Hibiscus rosa-sinensis"
+      ],
+      "withhold_identification": true,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_b174ea8d05af1ade": {
+      "position": 345,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Pickering Street, Singapore",
+        "Junction of South Bridge Road, Upper Pickering Street and Pickering Street",
+        "CapitaSpring in the central background"
+      ],
+      "applicable_categories": [
+        "Category:Pickering Street, Singapore",
+        "Category:South Bridge Road, Singapore",
+        "Category:CapitaSpring"
+      ],
+      "acceptable_alternatives": [
+        "Category:Upper Pickering Street, Singapore",
+        "Category:Skyscrapers in Singapore",
+        "Category:Streets in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Residential buildings in Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Taken at the junction of South Bridge Road, Upper Pickering Street and Pickering Street, looking along Pickering Street towards CapitaSpring, visible in the central background. Remove Category:Unidentified locations in Singapore. Retain Category:2023 in Singapore."
+    },
+    "blind_bd98cfedf685ac29": {
+      "position": 357,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Geylang Road near 310 Geylang Road, Singapore",
+        "Shopfronts",
+        "Pedestrian pavement"
+      ],
+      "applicable_categories": [
+        "Category:Geylang Road, Singapore",
+        "Category:Sidewalks in Singapore",
+        "Category:Shops in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Streets in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Pedestrian malls in Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Embedded GPS coordinates (1.312408, 103.879639) establish the camera location near 310 Geylang Road, facing west-southwest at 246.17 degrees. The location falls within Aljunied, consistent with the filename. Remove Category:Unidentified locations in Singapore."
+    },
+    "blind_c3a7bd480cbab839": {
+      "position": 367,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Timber boardwalk along a forested reservoir shoreline",
+        "Reflections of trees in water",
+        "Black-and-white landscape photography"
+      ],
+      "applicable_categories": [
+        "Category:Boardwalks in Singapore",
+        "Category:Black and white photographs of Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Reservoirs in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Road bridges in Singapore"
+      ],
+      "withhold_identification": true,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": "Visual comparison suggests Lower Peirce Reservoir boardwalk as a strong candidate, particularly the transverse timber decking, exposed silver fasteners and unrailed waterside alignment. MacRitchie Reservoir remains possible. No embedded GPS coordinates or distinctive landmarks establish the exact location."
+    },
+    "blind_c8cc9256981bf3f5": {
+      "position": 375,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Shop row with coloured shutters and tiled awnings"
+      ],
+      "applicable_categories": [
+        "Category:Shops in Singapore",
+        "Category:Shophouses in Singapore",
+        "Category:Housing and Development Board flats in Toa Payoh"
+      ],
+      "acceptable_alternatives": [
+        "Category:Commercial buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Office skyscrapers in Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": false,
+      "resolution_note": ""
+    },
+    "blind_e6e3fa2243116ed2": {
+      "position": 427,
+      "decision_status": "approved",
+      "verified_subjects": [
+        "Beach Road, Singapore at night",
+        "View from the pedestrian overhead bridge outside PARKROYAL on Beach Road"
+      ],
+      "applicable_categories": [
+        "Category:Beach Road, Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Streets in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Expressways in Singapore"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_error": true,
+      "resolution_note": "Photographed from the pedestrian overhead bridge outside PARKROYAL on Beach Road, facing northeast. Embedded GPS coordinates and camera heading support the identification. Same photographic location as positions 105 and 216, facing approximately opposite to position 216. Remove Category:Unidentified locations in Singapore."
     }
   }
 }

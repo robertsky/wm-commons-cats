@@ -11,6 +11,7 @@ from sg_cats.domains.evaluation.model import BenchmarkExample, SubjectType
 from sg_cats.domains.security.authority import Actor, require_reviewer
 from sg_cats.shared.records import Conflict
 from sg_cats.adapters.outbound.fixture import SAMPLE
+from .cluster_review import approved_clusters, register_cluster_routes
 from .scheduler import tick
 
 BENCHMARKS_DIR = Path(__file__).resolve().parents[4] / "benchmarks" / "v1"
@@ -60,7 +61,7 @@ class AdjudicationInput(BaseModel):
     # ASVS V2.2: strict schema validation on all reviewer adjudication inputs
     model_config = ConfigDict(extra="forbid", strict=True)
     example_id: str = Field(min_length=1, max_length=64)
-    position: int = Field(ge=1, le=10000)
+    position: int | None = Field(ge=1, le=10000)
     decision_status: Literal["approved", "needs_followup", "deferred", "pending"]
     verified_subjects: list[str] = []
     applicable_categories: list[str] = []
@@ -257,7 +258,16 @@ def create_api(app, port=8765, benchmarks_dir: Path | None = None):
         if not queue_path.exists():
             return {"items": [], "summary": {}}
         queue_data = json.loads(queue_path.read_text(encoding="utf-8"))
+        assigned = approved_clusters(bm_dir)
         saved = _load_adjudications().get("decisions", {})
+        # Keep local GPS evidence out of blind inputs and saved annotations.
+        gps_path = app.storage.root / "gps" / "review.json"
+        gps = {}
+        if gps_path.is_file():
+            for row in json.loads(gps_path.read_bytes()):
+                gps[(row["id"], row["page"])] = {
+                    key: row.get(key) for key in ("exif", "camera", "other", "heading", "ref", "changed")
+                }
         suggested_fixes = {
             3: {
                 "verified_subjects": ["Garlanded Sri Bhairavar shrine"],
@@ -345,8 +355,22 @@ def create_api(app, port=8765, benchmarks_dir: Path | None = None):
             ("p3a", "p3_commons_miscategorisations"),
             ("p3b", "p3_other_reviews"),
             ("p4", "p4_candidate_additions"),
+            ("p5", "p5_gps"),
         ]
+        # Reuse the frozen comparison records for the second pass. The priority
+        # queue wins on duplicate IDs, regardless of its current decision status.
+        remaining = []
+        for path in sorted(bm_dir.glob("comparison_batch_*/discrepancies.json")):
+            batch = json.loads(path.read_bytes())
+            for row in batch["records"]:
+                remaining.append({
+                    **row, "batch": batch["batch"],
+                    "permanent_link": f"https://commons.wikimedia.org/wiki/Special:PermanentLink/{row['revision']}",
+                })
+        queue_data["remaining"] = sorted(remaining, key=lambda row: row["position"])
+        sections.append(("remaining", "remaining"))
         items = []
+        rest = []
         seen = set()
         for priority, key in sections:
             for raw in queue_data.get(key, []):
@@ -356,9 +380,12 @@ def create_api(app, port=8765, benchmarks_dir: Path | None = None):
                 seen.add(eid)
                 dec = saved.get(eid, {})
                 sug = suggested_fixes.get(raw["position"])
-                items.append({
+                target = rest if priority == "remaining" else items
+                target.append({
                     **raw,
                     "priority": priority,
+                    "cluster_id": assigned.get(eid, raw.get("cluster_id")),
+                    "gps": gps.get((eid, raw["page_id"])),
                     "image_file": f"{eid}.jpg",
                     "blind_verified_subjects": list(raw.get("blind_subjects", [])),
                     "blind_applicable_categories": list(raw.get("applicable_categories", [])),
@@ -369,17 +396,24 @@ def create_api(app, port=8765, benchmarks_dir: Path | None = None):
                     "acceptable_alternatives": dec.get("acceptable_alternatives", raw.get("acceptable_alternatives", [])),
                     "negative_examples": dec.get("negative_examples", raw.get("negative_examples", [])),
                     "verified_subjects": dec.get("verified_subjects", raw.get("blind_subjects", [])),
-                    "withhold_identification": dec.get("withhold_identification", False),
-                    "restricted": dec.get("restricted", False),
+                    "withhold_identification": dec.get("withhold_identification", raw.get("withhold_identification", False)),
+                    "restricted": dec.get("restricted", raw.get("restricted", False)),
                     "commons_error": dec.get("commons_error", bool(raw.get("commons_error_suspected", False))),
                     "resolution_note": dec.get("resolution_note", ""),
                     "decision_status": dec.get("decision_status", raw.get("decision_status", "pending")),
                 })
-        return {"items": items, "summary": queue_data.get("summary", {})}
+        return {"items": items, "remaining": rest, "summary": queue_data.get("summary", {})}
 
     @api.post("/benchmark/adjudication")
     def save_adjudication(item: AdjudicationInput):
         require_reviewer(Actor.REVIEWER)
+        if item.position is None or item.example_id.startswith("ex_"):
+            queue = json.loads((bm_dir / "adjudication_queue.json").read_bytes())
+            if item.position is not None or not any(
+                row["example_id"] == item.example_id and row["position"] is None
+                for row in queue.get("p5_gps", [])
+            ):
+                return JSONResponse({"error": "Invalid sample position"}, status_code=422)
         data = _load_adjudications()
         decisions = data.setdefault("decisions", {})
         decisions[item.example_id] = {
@@ -459,6 +493,13 @@ def create_api(app, port=8765, benchmarks_dir: Path | None = None):
         _atomic_write_json(bm_dir / "alias_table.json", data)
         return {"approved_redirects": count, "approved_count": len(data["alias_table"])}
 
+    register_cluster_routes(api, bm_dir, app.storage, _atomic_write_json)
+
+    @api.get("/benchmark/cluster-review.js")
+    def cluster_script():
+        return Response(Path(__file__).with_name("cluster_review.js").read_bytes(),
+                        media_type="application/javascript")
+
     return api
 
 
@@ -514,6 +555,7 @@ button.secondary{background:#4a6b73}
 .pills button{background:#e7f0ef;color:#183840;padding:.25rem .6rem;font-size:.8rem}
 .pills button.active{background:#183840;color:white}
 .badge{display:inline-block;padding:.1rem .4rem;border-radius:.25rem;font-size:.75rem;font-weight:700;background:#d7e5e4;color:#183840;margin-right:.3rem}
+.badge.cluster-pending{background:#e6defa;color:#522485}
 .badge.approved{background:#c8ebd9;color:#0f5132}
 .badge.rejected{background:#f8d7da;color:#842029}
 .badge.p1{background:#f8d7da;color:#842029}
@@ -535,6 +577,60 @@ button.secondary{background:#4a6b73}
 article{display:grid;grid-template-columns:72px 1fr;gap:.75rem;background:#f7faf9;border:1px solid #d7e5e4;padding:.65rem;margin:.5rem 0;border-radius:.4rem;align-items:center}
 article img{width:72px;height:54px;object-fit:cover;border-radius:.3rem;background:#d7e5e4}
 .meta{color:#4a6b73;font-size:.82rem}
+.layout.cluster-mode{display:block}
+.cluster-mode>div:first-child,.cluster-mode #list{display:none}
+.cluster-tools{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.cluster-body{display:grid;grid-template-columns:255px minmax(0,1fr);gap:1rem}
+#clusterGroups{max-height:78vh;overflow:auto;position:sticky;top:12px}
+#clusterForm button:disabled{opacity:.5;cursor:default}
+#clusterGroups button{display:block;background:#edf4f4;color:#183840;text-align:left;margin-bottom:.4rem;width:100%;font-size:.87rem}
+#clusterGroups button.active{background:#126457;color:white}
+#clusterGroups span{display:block;opacity:.85;font-size:.8rem;font-weight:400}
+#clusterTitle{margin-top:0}
+#clusterForm{margin:.7rem 0;gap:.45rem}
+#clusterForm input{min-width:0}
+#clusterForm .reject{background:#943d34}
+#clusterValidation{color:#8b3029}
+#clusterValidation:empty,#clusterMessage:empty{display:none}
+#clusterMessage{font-weight:600}
+#clusterPhotos{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr))}
+#clusterPhotos article{display:flex;flex-direction:column;align-items:stretch;gap:.4rem;margin:0;overflow-wrap:anywhere;font-size:.88rem}
+#clusterPhotos img{height:200px;width:100%;object-fit:contain;background:#10252b}
+#clusterPhotos a{color:#00645d}
+@media(max-width:760px){.cluster-body{display:block}#clusterGroups{position:static;max-height:180px;margin-bottom:.75rem}}
+#photoCluster{font-size:.85rem}
+#photoCluster strong{overflow-wrap:anywhere}
+#photoCluster button{padding:.35rem .6rem}
+#photoProposals:empty{display:none}
+#photoProposals details{border:1px solid #bdd7d3;border-radius:.45rem;background:white;padding:.55rem .7rem;font-size:.88rem;overflow-wrap:anywhere}
+#photoProposals details+details{margin-top:.45rem}
+#photoProposals summary{font-weight:600;cursor:pointer}
+#photoProposals button,#closeProposal{font-size:.84rem;padding:.35rem .65rem}
+#photoProposals .reject{background:#943d34}
+#photoProposals .proposal-members{display:flex;gap:.4rem;flex-wrap:wrap;margin:.5rem 0}
+#photoProposals .proposal-members a{display:grid;justify-items:center;text-align:center;color:#126457;font-size:.8rem}
+#photoProposals .proposal-members img{width:82px;height:58px;object-fit:contain;background:#10252b;border-radius:.2rem}
+#photoProposals .proposal-members .selected{font-weight:700;text-decoration:underline}
+#photoProposals [role=alert]{color:#943d34}
+#proposalDialog{width:min(910px,90vw);max-height:86vh;overflow:auto;border:0;border-radius:.6rem;color:inherit}
+#proposalDialog::backdrop{background:#10252b99}
+#closeProposal{float:right;margin-left:.5rem}
+#assignDialog{width:min(650px,90vw);border:0;border-radius:.65rem;padding:0;color:inherit}
+#assignDialog::backdrop{background:#10252b99}
+#assignForm h2{margin:0}
+#assignForm [hidden],#photoCluster [hidden]{display:none!important}
+#assignForm>*,#assignForm input,#assignForm select{min-width:0}
+#assignError{color:#943d34}
+#assignError:empty{display:none}
+#assignPhotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.6rem;max-height:36vh;overflow:auto}
+#assignPhotos div{display:grid;align-content:start;font-size:.78rem;overflow-wrap:anywhere}
+#assignPhotos img{width:100%;height:100px;object-fit:contain;background:#10252b;border-radius:.25rem}
+#assignSave:disabled{opacity:.5;cursor:default}
+#adjGps{background:#e3f3f1;padding:.55rem .7rem;border-radius:.35rem;font-size:.9rem;line-height:1.55}
+#adjGps:empty{display:none}
+#adjGps.check,.badge.check{background:#fff0cd;color:#684609}
+#adjGps a{color:#005d60;margin-left:.55rem}
+#adjGps code{font-size:.92rem;user-select:all}
 #msg{font-weight:600;min-height:1.4em;color:#126457}
 </style>
 <small>SG COMMONS / PHASE 3 BENCHMARK</small>
@@ -544,6 +640,7 @@ article img{width:72px;height:54px;object-fit:cover;border-radius:.3rem;backgrou
 <div class="layout">
  <div>
   <div class="preview">
+   <button type="button" id="photoBack" class="secondary hidden" style="margin-bottom:.55rem"></button>
    <img id="previewImg" alt="Selected photograph preview">
    <div id="previewCaption">Select a sample or discovered photograph to preview its image.</div>
   </div>
@@ -604,14 +701,24 @@ article img{width:72px;height:54px;object-fit:cover;border-radius:.3rem;backgrou
     <label><input type="checkbox" name="inherited_label_checked" checked> Inherited label checked</label>
     <label><input type="checkbox" name="restricted"> Restricted (local only)</label>
    </div>
+   <div id="sampleDraft" class="cluster-tools hidden">
+    <span role="status"></span><button type="button" class="secondary">Discard draft</button>
+   </div>
    <div><button type="submit">Save annotation</button> <button type="button" class="secondary" id="clear">Clear form</button></div>
   </form>
   <form id="adjForm" class="hidden">
    <div id="adjMeta" class="meta"></div>
+   <div class="cluster-tools" id="photoCluster">
+    <strong id="photoClusterLabel"></strong>
+    <button type="button" id="createPhotoCluster">New cluster</button>
+    <button type="button" class="secondary" id="addPhotoCluster">Add to cluster</button>
+   </div>
+   <div id="photoProposals"></div>
+   <div id="adjGps"></div>
    <div id="adjNote" style="font-size:.9rem;background:#fff;padding:.5rem .65rem;border-radius:.35rem;border:1px solid #d7e5e4"></div>
    <div class="compare-grid">
     <div class="compare-card">
-     <h3>Before · Blind assessment (read-only)</h3>
+     <h3 id="adjBeforeTitle">Before · Blind assessment (read-only)</h3>
      <div id="adjBefore"></div>
     </div>
     <div class="compare-card">
@@ -625,6 +732,9 @@ article img{width:72px;height:54px;object-fit:cover;border-radius:.3rem;backgrou
     <button type="button" id="adjResetBlind">Reset to blind</button>
    </div>
    <strong style="font-size:.85rem;color:#126457">After · Ground truth to save (editable)</strong>
+   <div id="adjDraft" class="cluster-tools hidden">
+    <span role="status"></span><button type="button" class="secondary">Discard draft</button>
+   </div>
    <label>Verified subjects (separate with |)<input name="verified_subjects"></label>
    <label>Applicable categories (separate with |)<input name="applicable_categories"></label>
    <label>Acceptable alternatives (separate with |)<input name="acceptable_alternatives"></label>
@@ -667,15 +777,75 @@ article img{width:72px;height:54px;object-fit:cover;border-radius:.3rem;backgrou
    <button type="button" data-tab="samples" class="active">Bundled samples</button>
    <button type="button" data-tab="blind">Blind queue</button>
    <button type="button" data-tab="adjudication">Adjudication</button>
+   <button type="button" data-tab="remaining">Remaining photos</button>
+   <button type="button" data-tab="clusters">Cluster review</button>
    <button type="button" data-tab="aliases">Alias table</button>
    <button type="button" data-tab="privacy">Privacy fixtures</button>
    <button type="button" data-tab="discovered">Discovered photos</button>
    <button type="button" data-tab="saved">Saved annotations</button>
   </div>
+  <section id="clusterReview" class="hidden">
+   <div class="cluster-tools">
+    <strong id="clusterProgress"></strong>
+    <select id="clusterStatus" aria-label="Cluster status">
+     <option value="open">To review</option><option value="all">All proposals</option>
+     <option value="draft">Drafts</option><option value="approved">Approved</option><option value="rejected">Rejected</option>
+    </select>
+    <select id="clusterTier" aria-label="Evidence">
+     <option value="">All evidence</option><option>Strong</option><option>Site</option><option>Check</option><option>Confirmed</option><option>Manual</option>
+    </select>
+    <input type="search" id="clusterSearch" placeholder="Place, ID or #position" aria-label="Find a cluster">
+   </div>
+   <p id="clusterMessage" role="status"></p>
+   <div class="cluster-body">
+    <div id="clusterGroups"></div>
+    <div id="clusterEditor">
+     <h2 id="clusterTitle"></h2>
+     <div id="clusterEvidence"></div>
+     <div class="meta">Approve applies the displayed ID and members. Reject removes this proposal’s assignment. Drafts stay unassigned.</div>
+     <form id="clusterForm">
+      <label>Cluster ID<input name="cluster_id" required maxlength="128" pattern="[a-zA-Z0-9_\\-]+"></label>
+      <label>Photo positions or sample IDs · separate with |<input name="members" required></label>
+      <label>Review note<input name="note" maxlength="2000"></label>
+      <div id="clusterValidation" role="alert"></div>
+      <div class="cluster-tools">
+       <button type="submit" value="approved">Approve</button>
+       <button type="submit" value="draft" class="secondary">Save draft</button>
+       <button type="submit" value="rejected" class="reject">Reject</button>
+       <button type="button" class="secondary" id="restoreCluster">Restore proposal</button>
+      </div>
+     </form>
+     <div id="clusterPhotos"></div>
+    </div>
+   </div>
+  </section>
   <div id="subFilters" class="pills hidden"></div>
   <section id="list"></section>
  </div>
 </div>
+<dialog id="proposalDialog" aria-labelledby="clusterTitle">
+ <button type="button" class="secondary" id="closeProposal">Close</button>
+</dialog>
+<dialog id="assignDialog" aria-labelledby="assignHeading">
+ <form id="assignForm">
+  <h2 id="assignHeading">Group photos</h2>
+  <div id="assignCurrent"></div>
+  <label id="assignSelectLabel">Existing cluster<select name="destination"></select></label>
+  <label id="assignTitleLabel">Cluster name<input name="title" maxlength="160" placeholder="e.g. Beach Road at night"></label>
+  <label id="assignIdLabel">Cluster ID<input name="cluster_id" maxlength="128" required></label>
+  <label>Additional positions or sample IDs · separate with |
+   <input name="extra" autocomplete="off" placeholder="e.g. 25 | 137 | 408">
+  </label>
+  <div class="meta">The current photo is included. Saving the cluster leaves your photo edits open.</div>
+  <div id="assignPhotos"></div>
+  <div id="assignError" role="alert"></div>
+  <div class="cluster-tools">
+   <button type="submit" id="assignSave">Save cluster</button>
+   <button type="button" class="secondary" id="assignCancel">Cancel</button>
+  </div>
+ </form>
+</dialog>
+<script src="/benchmark/cluster-review.js"></script>
 <script>
 const form=document.querySelector('#f'), adjForm=document.querySelector('#adjForm'), aliasPanel=document.querySelector('#aliasPanel');
 const customAliasForm=document.querySelector('#customAliasForm'), subFilters=document.querySelector('#subFilters');
@@ -686,8 +856,8 @@ const adjBefore=document.querySelector('#adjBefore'), adjCommonsChips=document.q
 const adjApplySuggested=document.querySelector('#adjApplySuggested');
 const aliasStats=document.querySelector('#aliasStats');
 const split=v=>v.split('|').map(s=>s.trim()).filter(Boolean);
-let currentTab='samples', adjFilter='all', adjPendingOnly=false, aliasFilter='all';
-let state={samples:[],blind:[],privacy_fixtures:[],discovered:[],saved:[],adjudication:[],aliases:{verified_redirects:{},proposed_normalisations:{},unresolved_recurring_missing:[],decisions:{},alias_table:{}}};
+let currentTab='samples', adjFilter='all', adjPendingOnly=false, pendingClustersOnly=false, aliasFilter='all';
+let state={samples:[],blind:[],privacy_fixtures:[],discovered:[],saved:[],adjudication:[],remaining:[],aliases:{verified_redirects:{},proposed_normalisations:{},unresolved_recurring_missing:[],decisions:{},alias_table:{}}};
 let currentPageId=null, currentAdj=null;
 
 function updatePreview(imageFile, title){
@@ -701,13 +871,83 @@ function updatePreview(imageFile, title){
   previewCaption.textContent='No local image selected.';
  }
 }
+function isReviewTab(){return currentTab==='adjudication'||currentTab==='remaining'}
+function reviewLabel(item){return item.priority==='remaining'?'B'+item.batch:item.priority.toUpperCase()}
 function switchLeftPanel(){
- const isAdj=currentTab==='adjudication', isAlias=currentTab==='aliases';
+ const isAdj=isReviewTab(), isAlias=currentTab==='aliases';
+ document.querySelector('.layout').classList.toggle('cluster-mode',currentTab==='clusters');
+ document.querySelector('#clusterReview').classList.toggle('hidden',currentTab!=='clusters');
  form.classList.toggle('hidden', isAdj || isAlias);
  adjForm.classList.toggle('hidden', !isAdj);
  aliasPanel.classList.toggle('hidden', !isAlias);
  previewBox.classList.toggle('hidden', isAlias);
 }
+// Store only edits to named fields, separately from saved decisions and cluster proposals.
+function photoDrafts(editor,prefix,redraw){
+ const bar=document.getElementById(prefix+'Draft');
+ const fields=Array.from(editor.querySelectorAll('input[name],select[name],textarea[name]'));
+ const cache=new Map();
+ let key=null,base={},persistent=true;
+ const values=()=>Object.fromEntries(fields.map(f=>[f.name,f.type==='checkbox'?f.checked:f.value]));
+ function apply(data){
+  for(const f of fields){
+   const value=data[f.name];
+   if(f.type==='checkbox'&&typeof value==='boolean')f.checked=value;
+   else if(f.type!=='checkbox'&&typeof value==='string')f.value=value;
+  }
+ }
+ function display(draft){
+  bar.classList.toggle('hidden',!draft);
+  bar.querySelector('span').textContent=persistent?'Unsaved draft · This browser tab':
+   'Unsaved draft · Storage unavailable. Refreshing will lose these edits.';
+ }
+ function write(id,draft){
+  cache.set(id,draft);
+  try{
+   if(draft)sessionStorage.setItem(id,draft);
+   else sessionStorage.removeItem(id);
+   persistent=true;
+  }catch{persistent=false}
+  if(key===id)display(draft);
+ }
+ function track(){
+  if(!key)return;
+  const changed=Object.entries(values()).filter(([name,value])=>base[name]!==value);
+  write(key,changed.length?JSON.stringify(Object.fromEntries(changed)):null);
+ }
+ function open(id){
+  key=id?'sg-cats:benchmark:v1:draft:'+prefix+':'+id:null;
+  base=values();
+  let draft=cache.get(key);
+  try{
+   if(key&&draft===undefined)draft=sessionStorage.getItem(key);
+   if(draft)apply(JSON.parse(draft));
+  }catch{persistent=false}
+  cache.set(key,draft);
+  display(draft);
+ }
+ // Capture the submitted version so a late response cannot clear a different photo or newer edits.
+ function submitting(){
+  const id=key,submitted=cache.get(id),snapshot=values();
+  return ()=>{
+   if(!id||cache.get(id)!==submitted)return;
+   if(key===id)base=snapshot;
+   write(id,null);
+  };
+ }
+ editor.addEventListener('input',track);
+ editor.addEventListener('change',track);
+ bar.querySelector('button').onclick=()=>{
+  if(!key||!confirm('Discard the unsaved draft for this photo?'))return;
+  apply(base);
+  write(key,null);
+  redraw();
+ };
+ return {open,track,submitting};
+}
+const reviewDraft=photoDrafts(adjForm,'adj',renderAdjDiff);
+const redrawSample=()=>updatePreview(form.image_file.value,form.file_title.value||form.example_id.value);
+const sampleDraft=photoDrafts(form,'sample',redrawSample);
 function fill(ex){
  currentPageId=ex.page_id??null;
  form.example_id.value=ex.example_id||'';
@@ -723,7 +963,10 @@ function fill(ex){
  form.restricted.checked=!!ex.restricted;
  form.privacy_scenario.value=ex.privacy_scenario||'';
  form.expected_privacy_route.value=ex.expected_privacy_route||'';
- updatePreview(ex.image_file, ex.file_title||ex.example_id);
+ const sourceId=ex.example_id||ex.page_id||ex.image_file;
+ sampleDraft.open(sourceId?currentTab+':'+sourceId:null);
+ if(currentTab==="samples")rememberPhoto(ex);
+ redrawSample();
 }
 function renderAdjDiff(){
  adjDiff.replaceChildren();
@@ -750,7 +993,7 @@ function renderAdjDiff(){
  }
  if(!anyChange){
   const p=document.createElement('span');p.className='meta';
-  p.textContent='No edits yet — saving now will keep the original blind values as-is.';
+  p.textContent='Saving will keep the original labels.';
   adjDiff.append(p);
  }
 }
@@ -758,6 +1001,7 @@ function addCatToField(fieldName, cat){
  const vals=split(adjForm.elements[fieldName].value);
  if(!vals.includes(cat)) vals.push(cat);
  adjForm.elements[fieldName].value=vals.join(' | ');
+ reviewDraft.track();
  renderAdjDiff();
 }
 function applySuggestedToForm(item){
@@ -769,16 +1013,83 @@ function applySuggestedToForm(item){
  if(s.negative_examples!==undefined) adjForm.negative_examples.value=s.negative_examples.join(' | ');
  if(s.resolution_note) adjForm.resolution_note.value=s.resolution_note;
  if(s.commons_error!==undefined) adjForm.commons_error.checked=!!s.commons_error;
- renderAdjDiff();
 }
+function adjLabel(item){
+ return item.position==null?'Sample '+item.example_id:'Pos '+item.position+' (B'+item.batch+')';
+}
+function renderGps(item){
+ const panel=document.querySelector('#adjGps');
+ panel.replaceChildren();
+ panel.classList.toggle('check',item?.gps_flag==='Check');
+ if(!item)return;
+ const g=item.gps;
+ const line=text=>{
+  const row=document.createElement('div');row.textContent=text;panel.append(row);return row;
+ };
+ function point(label,pair){
+  const row=line(label+' · ');
+  const coords=document.createElement('code');
+  coords.textContent=pair.map(n=>n.toFixed(6)).join(', ');
+  const map=document.createElement('a');
+  map.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(pair.join(','));
+  map.target='_blank';map.rel='noopener noreferrer';map.textContent='Google Maps ↗';
+  row.append(coords,map);
+ }
+ if(!g)line('Local GPS audit unavailable.');
+ else{
+  const same=g.exif&&g.camera&&g.exif.every((n,i)=>Math.abs(n-g.camera[i])<0.000001);
+  if(g.exif)point(same?'Embedded GPS · matches Commons':'Embedded GPS',g.exif);
+  if(g.camera&&!same)point('Commons camera',g.camera);
+  if(!g.exif&&!g.camera)line('No camera coordinates available.');
+  for(const p of g.other||[]){
+   const label={object:'Subject location',landmark:'Landmark location'}[p.type]||'Other Commons point';
+   point(label,[p.lat,p.lon]);
+  }
+  if(g.heading!=null)line('Camera direction · '+g.heading+'°'+({T:' true',M:' magnetic'}[g.ref]||''));
+  if(g.changed)line('Commons page updated since the benchmark. The image file is unchanged.');
+ }
+ if(item.gps_note)line('GPS '+item.gps_flag.toLowerCase()+' · '+item.gps_note);
+}
+function showPhotoCluster(item){
+ document.querySelector('#photoCluster').classList.toggle('hidden',!item);
+ if(!item)return;
+ document.querySelector('#photoClusterLabel').textContent=item.cluster_id?'Cluster · '+item.cluster_id:'Unassigned';
+ document.querySelector('#createPhotoCluster').hidden=!!item.cluster_id;
+ document.querySelector('#addPhotoCluster').textContent=item.cluster_id?'Add photos to this cluster':'Add to cluster';
+}
+function showPhotoProposals(item){
+ clusterReview.forPhoto(item,state,()=>{
+  if(isReviewTab()&&currentAdj===item){
+   showPhotoCluster(item);
+   renderList();
+  }
+ });
+}
+function assignCurrent(create){
+ if(currentAdj)photoClusters.open(currentAdj,state,create,()=>{
+  showPhotoCluster(currentAdj);
+  showPhotoProposals(currentAdj);
+  renderList();
+ });
+}
+document.querySelector('#createPhotoCluster').onclick=()=>assignCurrent(true);
+document.querySelector('#addPhotoCluster').onclick=()=>assignCurrent(false);
 function fillAdj(item){
+ showPhotoCluster(item);
+ showPhotoProposals(item);
+ renderGps(item);
+ for(const control of adjForm.querySelectorAll('input,select,textarea,button'))control.disabled=!item;
+ if(!item){adjForm.reset();reviewDraft.open(null)}
  currentAdj=item||null;
+ rememberPhoto(currentAdj);
  if(!item){adjMeta.textContent='No item selected.';adjNote.textContent='';adjBefore.replaceChildren();adjCommonsChips.replaceChildren();adjDiff.replaceChildren();updatePreview('','');return}
  adjMeta.replaceChildren();
- const b=document.createElement('span');b.className='badge '+item.priority;b.textContent=item.priority.toUpperCase();
- const info=document.createTextNode(' Pos '+item.position+' (B'+item.batch+') · '+item.file_title+' · ');
+ const b=document.createElement('span');b.className='badge '+item.priority;b.textContent=reviewLabel(item);
+ document.querySelector('#adjBeforeTitle').textContent=item.position==null?'Before · Sample labels (read-only)':'Before · Blind assessment (read-only)';
+ const info=document.createTextNode(' '+adjLabel(item)+' · '+item.file_title+' · ');
  const a=document.createElement('a');a.href=item.permanent_link;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Open on Commons (rev '+item.revision+')';
  adjMeta.append(b, info, a);
+
  adjNote.textContent=item.note||'';
  adjBefore.replaceChildren();
  for(const [lbl, vals] of [
@@ -814,16 +1125,18 @@ function fillAdj(item){
  adjForm.restricted.checked=!!item.restricted;
  adjForm.commons_error.checked=!!item.commons_error;
  if(item.decision_status==='pending' && item.suggested){applySuggestedToForm(item)}
- else{renderAdjDiff()}
- updatePreview(item.image_file, 'Pos '+item.position+' · '+item.file_title);
+ reviewDraft.open(item.example_id);
+ renderAdjDiff();
+ updatePreview(item.image_file, adjLabel(item)+' · '+item.file_title);
 }
 for(const fn of ['verified_subjects','applicable_categories','acceptable_alternatives','negative_examples']){
  adjForm.elements[fn].oninput=renderAdjDiff;
 }
-adjApplySuggested.onclick=()=>applySuggestedToForm(currentAdj);
+adjApplySuggested.onclick=()=>{applySuggestedToForm(currentAdj);reviewDraft.track();renderAdjDiff()};
 document.querySelector('#adjUseCommons').onclick=()=>{
  if(!currentAdj)return;
  adjForm.applicable_categories.value=(currentAdj.commons_visible||[]).join(' | ');
+ reviewDraft.track();
  renderAdjDiff();
 };
 document.querySelector('#adjResetBlind').onclick=()=>{
@@ -833,43 +1146,156 @@ document.querySelector('#adjResetBlind').onclick=()=>{
  adjForm.acceptable_alternatives.value=(currentAdj.blind_acceptable_alternatives||[]).join(' | ');
  adjForm.negative_examples.value=(currentAdj.blind_negative_examples||[]).join(' | ');
  adjForm.resolution_note.value='';
+ reviewDraft.track();
  renderAdjDiff();
 };
 form.image_file.oninput=()=>updatePreview(form.image_file.value.trim(), form.file_title.value.trim());
 form.subject_type.onchange=()=>{if(form.subject_type.value==='portraits_people'){form.restricted.checked=true;if(!form.privacy_scenario.value)form.privacy_scenario.value='portrait';if(!form.expected_privacy_route.value)form.expected_privacy_route.value='biography'}};
-document.querySelector('#clear').onclick=()=>{currentPageId=null;form.reset();form.inherited_label_checked.checked=true;msg.textContent='';updatePreview('','')};
+document.querySelector('#clear').onclick=()=>{currentPageId=null;sampleDraft.open(null);form.reset();form.inherited_label_checked.checked=true;msg.textContent='';updatePreview('','')};
 
+const photoHistory=[];
+// Separate browser tabs (including a new tab opened for unsaved edits) keep independent trails.
+const photoViews=new Map();
+let navigationReady=false;
+function viewKey(tab){return 'sg-cats:benchmark:v1:photo-view:'+tab}
+function rememberPhoto(row){
+ if(!navigationReady)return;
+ const view={id:row?.example_id??null,adjFilter,adjPendingOnly,pendingClustersOnly,
+  trail:photoHistory.slice()};
+ photoViews.set(currentTab,view);
+ try{sessionStorage.setItem(viewKey(currentTab),JSON.stringify(view))}
+ catch{/* Keep tab switching functional if browser storage is unavailable. */}
+}
+function readPhotoView(tab){
+ if(!isReviewTab()&&tab!=='samples')return null;
+ if(photoViews.has(tab))return photoViews.get(tab);
+ try{
+  const view=JSON.parse(sessionStorage.getItem(viewKey(tab)));
+  if(view&&Array.isArray(view.trail)&&typeof view.adjFilter==='string'&&
+     typeof view.adjPendingOnly==='boolean'&&typeof view.pendingClustersOnly==='boolean')return view;
+ }catch{/* Ignore unavailable storage or invalid saved data. */}
+ return null;
+}
+const photoBack=document.getElementById('photoBack');
+function showPhotoBack(){
+ const previous=photoHistory.at(-1);
+ photoBack.classList.toggle('hidden',!previous);
+ photoBack.textContent=previous?'← Back to '+previous.label:'';
+}
+photoBack.onclick=()=>{
+ const previous=photoHistory.at(-1);
+ if(!previous)return;
+ const target=state[previous.tab].find(row=>row.example_id===previous.id);
+ if(!target){msg.textContent='Photo unavailable · '+previous.label;return}
+ photoHistory.pop();
+ activateTab(previous.tab,target,previous);
+ previewBox.scrollIntoView({block:'nearest'});
+};
+function activateTab(tab,target,restore){
+ const same=tab===currentTab;
+ currentTab=tab;
+ history.replaceState(null,'',isReviewTab()||tab==='clusters'?'#'+tab:location.pathname);
+ if(!target){
+  // Manual tab switches resume that tab's trail. Explicit jumps and Back carry their own.
+  restore=readPhotoView(tab);
+  photoHistory.length=0;
+  if(restore){
+   target=state[tab].find(row=>row.example_id===restore.id);
+   for(const entry of restore.trail){
+    if(!['adjudication','remaining'].includes(entry?.tab))continue;
+    const row=state[entry.tab].find(item=>item.example_id===entry.id);
+    if(row)photoHistory.push({...entry,label:adjLabel(row)});
+   }
+  }
+ }
+ showPhotoBack();
+ if(restore){
+  // A resolved proposal may have left the filtered list. Still open its original photo.
+  ({adjFilter,adjPendingOnly,pendingClustersOnly}=restore);
+ }else{
+  if(!target||!same){
+   adjFilter='all';
+   adjPendingOnly=tab==='remaining'&&state.remaining.some(x=>x.decision_status==='pending');
+  }
+  if(!target||!target.pendingClusters?.length)pendingClustersOnly=false;
+  if(target&&isReviewTab()){
+   if(target.decision_status!=='pending')adjPendingOnly=false;
+   if(!filteredAdjudication().includes(target))adjFilter='all';
+  }
+ }
+ for(const b of document.querySelectorAll('.tabs button'))b.classList.toggle('active',b.dataset.tab===tab);
+ switchLeftPanel();
+ renderSubFilters();
+ renderList();
+ if(tab==='blind')fill(state.blind[0]||{});
+ if(isReviewTab())fillAdj(target||nextReview());
+ else if(target)fill(target);
+ else if(tab==='samples')fill(state.samples[0]||{});
+}
 for(const btn of document.querySelectorAll('.tabs button')){
- btn.onclick=()=>{
-  currentTab=btn.dataset.tab;
-  for(const b of document.querySelectorAll('.tabs button'))b.classList.toggle('active', b===btn);
-  switchLeftPanel();
-  renderSubFilters();
-  renderList();
-  if(currentTab==='blind') fill(state.blind[0]||{});
-  if(currentTab==='adjudication') fillAdj(filteredAdjudication()[0]||null);
- };
+ btn.onclick=()=>{if(btn.dataset.tab!==currentTab)activateTab(btn.dataset.tab)};
+}
+function jumpToPhoto(id,event){
+ if(event&&(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey))return;
+ event?.preventDefault();
+ for(const tab of ['adjudication','remaining','samples']){
+  const target=state[tab].find(row=>row.example_id===id);
+  if(!target)continue;
+  if(event&&isReviewTab()&&currentAdj){
+   photoHistory.push({tab:currentTab,id:currentAdj.example_id,label:adjLabel(currentAdj),
+    adjFilter,adjPendingOnly,pendingClustersOnly});
+  }
+  activateTab(tab,target);
+  previewBox.scrollIntoView({block:'nearest'});
+  return;
+ }
+ msg.textContent='Photo unavailable · '+id;
 }
 
 function filteredAdjudication(){
- return state.adjudication.filter(it=>(adjFilter==='all'||it.priority===adjFilter)&&(!adjPendingOnly||it.decision_status==='pending'));
+ return state[currentTab].filter(it=>
+  (adjFilter==='all'||it.priority===adjFilter||it.gps_flag===adjFilter||'B'+it.batch===adjFilter)
+  &&(!adjPendingOnly||it.decision_status==='pending')
+  &&(!pendingClustersOnly||it.pendingClusters?.length));
+}
+function nextReview(){
+ const rows=filteredAdjudication();
+ return rows.find(it=>it.decision_status==='pending')||rows[0]||null;
 }
 
 function renderSubFilters(){
  subFilters.replaceChildren();
- if(currentTab==='adjudication'){
+ if(isReviewTab()){
   subFilters.classList.remove('hidden');
-  const opts=[['all','All'],['p1','P1 Conflicts'],['p2','P2 Collisions/Neg'],['p3a','P3a Commons Errors'],['p3b','P3b Reviews'],['p4','P4 Candidates']];
+  const opts=currentTab==='remaining'
+   ? [['all','All batches'],...Array.from(new Set(state.remaining.map(it=>'B'+it.batch)),b=>[b,b])]
+   : [['all','All'],['p1','P1 Conflicts'],['p2','P2 Collisions/Neg'],['p3a','P3a Commons Errors'],['p3b','P3b Reviews'],['p4','P4 Candidates'],['p5','P5 GPS additions'],['Check','GPS checks'],['Lead','GPS leads']];
   for(const [val,label] of opts){
    const b=document.createElement('button');b.type='button';b.textContent=label;b.classList.toggle('active',adjFilter===val);
-   b.onclick=()=>{adjFilter=val;renderSubFilters();renderList();fillAdj(filteredAdjudication()[0]||null)};
+   b.onclick=()=>{adjFilter=val;renderSubFilters();renderList();fillAdj(nextReview())};
    subFilters.append(b);
   }
   const lbl=document.createElement('label');lbl.style.display='inline-flex';lbl.style.alignItems='center';lbl.style.gap='.3rem';lbl.style.marginLeft='.4rem';
   const cb=document.createElement('input');cb.type='checkbox';cb.checked=adjPendingOnly;
-  cb.onchange=()=>{adjPendingOnly=cb.checked;renderList();fillAdj(filteredAdjudication()[0]||null)};
-  lbl.append(cb,'Pending only');
-  subFilters.append(lbl);
+  cb.onchange=()=>{adjPendingOnly=cb.checked;renderList();fillAdj(nextReview())};
+  lbl.append(cb,'Pending photos only');
+  const proposalLabel=document.createElement('label');
+  proposalLabel.style.display='inline-flex';
+  proposalLabel.style.alignItems='center';
+  proposalLabel.title='Include proposals awaiting approval or rejection, including saved drafts.';
+  const proposalBox=document.createElement('input');
+  proposalBox.type='checkbox';
+  proposalBox.checked=pendingClustersOnly;
+  proposalBox.onchange=()=>{
+   pendingClustersOnly=proposalBox.checked;
+   // Include already reviewed photos by default. Both filters can still be combined.
+   if(pendingClustersOnly){cb.checked=false;adjPendingOnly=false}
+   renderList();
+   if(!filteredAdjudication().includes(currentAdj))fillAdj(nextReview());
+   else rememberPhoto(currentAdj);
+  };
+  proposalLabel.append(proposalBox,'Pending cluster proposals');
+  subFilters.append(lbl,proposalLabel);
  }else if(currentTab==='aliases'){
   subFilters.classList.remove('hidden');
   const opts=[['all','All'],['redirect','Redirects'],['normalisation','Normalisations'],['unresolved','Unresolved'],['approved','Approved']];
@@ -941,10 +1367,22 @@ function renderAliasList(){
 
 function renderAdjudicationList(){
  const items=filteredAdjudication();
- const done=state.adjudication.filter(x=>x.decision_status!=='pending').length;
+ const group=state[currentTab];
+ const done=group.filter(x=>x.decision_status!=='pending').length;
+ const pendingRest=state.remaining.filter(x=>x.decision_status==='pending').length;
  const summary=document.createElement('p');summary.className='meta';
- summary.textContent=done+'/'+state.adjudication.length+' adjudicated · Showing '+items.length+' items.';
+ summary.textContent=done+'/'+group.length+' recorded · '+(group.length-done)+' pending · Showing '+items.length;
+ const proposalCount=group.filter(x=>x.pendingClusters?.length).length;
+ if(group.length&&group[0].pendingClusters===undefined)summary.textContent+=' · Cluster information unavailable';
+ else summary.textContent+=' · '+proposalCount+' photos with open proposals in this tab';
+ if(currentTab==='remaining')summary.textContent+=' · Excludes all priority queue photos.';
  list.append(summary);
+ if(currentTab==='adjudication'&&done===group.length&&pendingRest){
+  const start=document.createElement('button');start.type='button';
+  start.textContent='Continue with remaining photos ('+pendingRest+')';
+  start.onclick=()=>document.querySelector('[data-tab="remaining"]').click();
+  list.append(start);
+ }
  if(!items.length){const p=document.createElement('p');p.textContent='No adjudication items match this filter.';list.append(p);return}
  for(const it of items){
   const a=document.createElement('article');
@@ -952,13 +1390,31 @@ function renderAdjudicationList(){
   thumb.src='/benchmark/image/'+encodeURIComponent(it.image_file);thumb.alt=it.file_title;
   const info=document.createElement('div');
   const head=document.createElement('div');
-  const bp=document.createElement('span');bp.className='badge '+it.priority;bp.textContent=it.priority.toUpperCase();
+  const bp=document.createElement('span');bp.className='badge '+it.priority;bp.textContent=reviewLabel(it);
   const bs=document.createElement('span');bs.className='badge '+it.decision_status;bs.textContent=it.decision_status.toUpperCase();
-  const strong=document.createElement('strong');strong.textContent='#'+it.position+' '+it.file_title;
-  head.append(bp, bs, strong);
-  const meta=document.createElement('div');meta.className='meta';meta.textContent=it.note;
+  const strong=document.createElement('strong');strong.textContent=adjLabel(it)+' · '+it.file_title;
+  head.append(bp,bs);
+  if(it.pendingClusters?.length){
+   const proposals=it.pendingClusters;
+   const badge=document.createElement('span');
+   badge.className='badge cluster-pending';
+   badge.textContent=proposals.length>1?proposals.length+' cluster proposals':
+    proposals[0].status==='draft'?'Cluster draft':'Cluster proposed';
+   badge.title=proposals.map(g=>g.title+' ('+g.status+')').join(' · ');
+   head.append(badge);
+  }
+  if(it.gps_flag){
+   const flag=document.createElement('span');flag.className='badge '+it.gps_flag.toLowerCase();
+   flag.textContent='GPS '+it.gps_flag;head.append(flag);
+  }
+  head.append(strong);
+  if(it.cluster_id){
+   const assigned=document.createElement('div');assigned.className='meta';assigned.textContent='Cluster · '+it.cluster_id;
+   head.append(assigned);
+  }
+  const meta=document.createElement('div');meta.className='meta';meta.textContent=it.gps_note||it.note;
   const btn=document.createElement('button');btn.type='button';btn.className='secondary';btn.textContent='Adjudicate';
-  btn.style.marginTop='.35rem';btn.onclick=()=>fillAdj(it);
+  btn.style.marginTop='.35rem';btn.onclick=()=>{fillAdj(it);previewBox.scrollIntoView({block:'nearest'})};
   info.append(head, meta, btn);
   a.append(thumb, info);
   list.append(a);
@@ -967,7 +1423,8 @@ function renderAdjudicationList(){
 
 function renderList(){
  list.replaceChildren();
- if(currentTab==='adjudication'){renderAdjudicationList();return}
+ if(currentTab==='clusters'){clusterReview.open(state,refresh);return}
+ if(isReviewTab()){renderAdjudicationList();return}
  if(currentTab==='aliases'){renderAliasList();return}
  const items=currentTab==='privacy'?state.privacy_fixtures:state[currentTab];
  if(currentTab==='blind'){
@@ -998,21 +1455,23 @@ function renderList(){
 }
 
 async function refresh(){
- const [sr, er, br, ar, alr]=await Promise.all([
+ const [sr, er, br, ar, alr, clusters]=await Promise.all([
   fetch('/benchmark/samples'), fetch('/benchmark/examples'), fetch('/benchmark/blind'),
-  fetch('/benchmark/adjudication'), fetch('/benchmark/aliases')
+  fetch('/benchmark/adjudication'), fetch('/benchmark/aliases'),
+  fetch('/benchmark/clusters').then(r=>r.ok?r.json():null).catch(()=>null)
  ]);
  if(br.ok)state.blind=(await br.json()).pending;
  if(sr.ok){const s=await sr.json();state.samples=s.samples||[];state.privacy_fixtures=s.privacy_fixtures||[];state.discovered=s.discovered||[]}
  if(er.ok){const e=await er.json();state.saved=e.examples||[]}
- if(ar.ok){const a=await ar.json();state.adjudication=a.items||[]}
+ if(ar.ok){const a=await ar.json();state.adjudication=a.items||[];state.remaining=a.remaining||[]}
+ if(clusters)clusterReview.indexProposals(state,clusters.groups);
  if(alr.ok){state.aliases=await alr.json()}
  renderSubFilters();
  renderList();
  if(currentTab==='blind') fill(state.blind[0]||{});
- else if(currentTab==='adjudication'){
-  const still=currentAdj?state.adjudication.find(x=>x.example_id===currentAdj.example_id):null;
-  fillAdj(still||filteredAdjudication()[0]||null);
+ else if(isReviewTab()){
+  const still=currentAdj?filteredAdjudication().find(x=>x.example_id===currentAdj.example_id):null;
+  fillAdj(still||nextReview());
  }else if(currentTab!=='aliases' && !form.example_id.value && state.samples.length) fill(state.samples[0]);
 }
 
@@ -1031,13 +1490,20 @@ async function submitAdjudication(advance){
   commons_error:adjForm.commons_error.checked,
   resolution_note:adjForm.resolution_note.value.trim(),
  };
+ const saved=reviewDraft.submitting(),submittedPhoto=currentAdj;
  const r=await fetch('/benchmark/adjudication',{method:'POST',headers:{'Content-Type':'application/json','X-SG-Cats':'review'},body:JSON.stringify(payload)});
  if(!r.ok){msg.textContent='Adjudication save failed (HTTP '+r.status+').';return}
- msg.textContent='Saved adjudication for #'+payload.position+' ('+payload.decision_status+').';
+ saved();
+ const shouldAdvance=advance&&currentAdj===submittedPhoto;
+ msg.textContent='Saved adjudication for '+adjLabel(submittedPhoto)+' ('+payload.decision_status+').';
  await refresh();
- if(advance){
-  const nextPending=filteredAdjudication().find(x=>x.decision_status==='pending')||filteredAdjudication()[0]||null;
-  fillAdj(nextPending);
+ if(shouldAdvance&&isReviewTab()){
+  const pending=filteredAdjudication().filter(x=>x.decision_status==='pending');
+  const all=state[currentTab];
+  const index=all.findIndex(x=>x.example_id===payload.example_id);
+  const next=pending.find(x=>all.indexOf(x)>index)||pending[0];
+  if(next){fillAdj(next);previewBox.scrollIntoView({block:'nearest'})}
+  else msg.textContent+=' No pending photos in this selection.';
  }
 }
 adjForm.onsubmit=async e=>{e.preventDefault();await submitAdjudication(false)};
@@ -1075,11 +1541,18 @@ form.onsubmit=async e=>{
   privacy_scenario:form.privacy_scenario.value||null,
   expected_privacy_route:form.expected_privacy_route.value||null,
  };
+ const saved=sampleDraft.submitting();
  const r=await fetch('/benchmark/annotations',{method:'POST',headers:{'Content-Type':'application/json','X-SG-Cats':'review'},body:JSON.stringify(payload)});
  if(!r.ok){msg.textContent='Save failed (HTTP '+r.status+').';return}
+ saved();
  msg.textContent='Saved '+payload.example_id+' to local annotations.';
  await refresh();
 };
 switchLeftPanel();
-refresh();
+refresh().then(()=>{
+ navigationReady=true;
+ const tab=location.hash.slice(1);
+ if(tab.startsWith('photo/'))jumpToPhoto(decodeURIComponent(tab.slice(6)));
+ else activateTab(['adjudication','remaining','clusters'].includes(tab)?tab:'samples');
+});
 </script></html>"""

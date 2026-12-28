@@ -17,6 +17,28 @@ Offline benchmark definitions, synthetic privacy fixtures, and adversarial secur
 - `v1/privacy_fixtures.json`: Synthetic portrait, group, memorial, and masking fixtures kept separate from ordinary accuracy benchmarks.
 - `v1/adversarial_fixtures.json`: Offline prompt-injection and markup containment fixtures (visible lettering, tiny lettering, QR images, page comments, encoded metadata, and Unicode controls), scored separately from accuracy.
 
+## Reviewing the comparison results
+
+Use `/benchmark#adjudication` for the priority queue. **P5 GPS additions** contains 15 further benchmark photos and two bundled samples. **GPS checks** and **GPS leads** also include flagged photos already in earlier priorities. Samples use their example IDs and a null position. Their decisions do not modify the bundled sample labels.
+
+Use `/benchmark#remaining` for all other comparison records, sorted by position. Filter by batch or choose **All batches**. **Pending only** hides recorded decisions, including deferred cases. Clear it to revisit those cases. Both views save to `v1/adjudications.json` and keep the original comparison records intact.
+
+The adjudication API joins the optional local `var/gps/review.json` audit by example ID and Commons page ID. The file lives under the configured storage root and stays out of Git. Embedded coordinates, Commons camera tags and subject points may refer to different places. Opening a Google Maps link sends that point to Google. The page does not load external maps automatically. A missing audit leaves the labels and review workflow available.
+
+## Cluster review
+
+The right-hand lists in **Adjudication** and **Remaining photos** mark open proposals with **Cluster proposed** or **Cluster draft** badges. Hover over a badge for the group titles. **Pending cluster proposals** includes drafts and initially clears **Pending photos only** so photos with completed label decisions are included. Enable both filters for the intersection. Batch and priority filters still apply. Counts refer to unique photos in the tab. Saving a cluster decision refreshes the list without discarding open photo edits.
+
+Both **Adjudication** and **Remaining photos** show matching cluster proposals below the current photo’s cluster controls. Pending proposals and drafts expand automatically. Open a collapsed decision to revisit it. **Approve** or **Reject** acts on the entire displayed group. **Edit** opens the same editor as the Cluster review tab and supports drafts, membership changes and review notes. Closing the dialog discards unsaved cluster edits. Saved membership determines which photos show the proposal. Photo labels and decision status are saved separately.
+
+In **Adjudication** and **Remaining photos**, select **New cluster** or **Add to cluster**. The current photo is included automatically. Enter additional positions or sample IDs separated by `|` and check the preview. **Add photos to this cluster** extends the selected photo’s existing group. Direct saves take effect immediately and leave the photo’s unsaved labels in the form. The destination list includes approved clusters, fixed queue groups and sample clusters. Use **Cluster review** to browse all proposals.
+
+New manual groups appear under **Approved** in **Cluster review**. Rejecting a manual extension of a fixed group removes only the extension. Fixed members remain together. The manual group definition and edits are saved together in `v1/cluster_decisions.json`.
+
+Open `/benchmark#clusters`. The **To review** filter includes pending proposals and drafts. Search for a place or enter an exact position such as `#417`. Compare the previews, edit the ID and enter positions or sample IDs separated by `|`. **Restore proposal** resets the editor to the original suggestion. **Save draft** preserves edits for later. **Approve** assigns the displayed membership. **Reject** removes any previous assignment for that proposal. Reopen a decision using the Approved or Rejected filter. An approved proposal can be edited and approved again. Existing fixed clusters and sample IDs cannot be reassigned through another proposal.
+
+`v1/cluster_proposals.json` identifies photos by stable example ID. Only approved rows from `v1/cluster_decisions.json` contribute assignments through `approved_clusters` in `src/sg_cats/adapters/inbound/cluster_review.py`. The merged adjudication response includes these IDs and fixed queue assignments for both priority and remaining photos. Use the merged cluster IDs before calling `assign_grouped_splits`. Cluster decisions are independent of subject approvals and do not change frozen bundles. Timestamps and map points come from the optional local `var/clusters/proposals.json` audit. Evidence notes describe the original proposals.
+
 ## Withholding a location
 
 Both new thumbnails were resized to 330 pixels wide and re-encoded without camera metadata.

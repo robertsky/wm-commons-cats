@@ -9,7 +9,8 @@
     "p2_collisions_and_nonconflict_negative_matches": 5,
     "p3_commons_miscategorisations": 7,
     "p3_other_reviews": 32,
-    "p4_candidate_additions": 41
+    "p4_candidate_additions": 41,
+    "p5_gps": 17
   },
   "p1_blind_conflicts": [
     {
@@ -336,7 +337,9 @@
       ],
       "alternative_collisions": [],
       "note": "Aerial roots redirects to the negative Pneumatophores. The image shows hanging roots. Withhold that category pair until botanical review. The garden is identified.",
-      "decision_status": "pending"
+      "decision_status": "pending",
+      "gps_flag": "Lead",
+      "gps_note": "Botanic Gardens group. The filename and Tyersall GPS cluster support the park. Species requires separate evidence."
     },
     {
       "position": 214,
@@ -417,7 +420,9 @@
       ],
       "alternative_collisions": [],
       "note": "Positive-negative redirect collision: Aerial roots (applicable) redirects to Pneumatophores (negative). Commons identifies Singapore Botanic Gardens and unidentified plants; Forests in Singapore lacks an exact page.",
-      "decision_status": "pending"
+      "decision_status": "pending",
+      "gps_flag": "Lead",
+      "gps_note": "Botanic Gardens group. The filename and Tyersall GPS cluster support the park. Species requires separate evidence."
     },
     {
       "position": 397,
@@ -1065,7 +1070,10 @@
       "alternative_collisions": [],
       "note": "The title gives no reliable tower location. Retain uncertainty and avoid a definite landmark negative without verification.",
       "decision_status": "pending",
-      "commons_error_suspected": false
+      "commons_error_suspected": false,
+      "gps_flag": "Lead",
+      "gps_note": "Beach Road group with #216 and #427. The heading is roughly east.",
+      "cluster_id": "cl_beach_road_parkroyal_bridge"
     },
     {
       "position": 108,
@@ -1361,7 +1369,9 @@
       "alternative_collisions": [],
       "note": "The venue remains unidentified. Picnic tables exists as a plausible descriptive addition; People studying lacks an exact page.",
       "decision_status": "pending",
-      "commons_error_suspected": false
+      "commons_error_suspected": false,
+      "gps_flag": "Lead",
+      "gps_note": "The Commons camera point places the scene in Anak Bukit. The precise venue needs more evidence."
     },
     {
       "position": 214,
@@ -1439,7 +1449,9 @@
       "alternative_collisions": [],
       "note": "The location remains unidentified on Commons. Both proposed titles lack exact pages; avoid an unverified landmark negative without identifying the waterfront.",
       "decision_status": "pending",
-      "commons_error_suspected": false
+      "commons_error_suspected": false,
+      "gps_flag": "Lead",
+      "gps_note": "Keppel Bay waterfront. A camera over water can be valid and does not locate the towers themselves."
     },
     {
       "position": 216,
@@ -1473,7 +1485,10 @@
       "alternative_collisions": [],
       "note": "The road remains unidentified on Commons. Both proposed night titles lack exact pages.",
       "decision_status": "pending",
-      "commons_error_suspected": false
+      "commons_error_suspected": false,
+      "gps_flag": "Lead",
+      "gps_note": "Beach Road group. The southwest heading is nearly opposite #427.",
+      "cluster_id": "cl_beach_road_parkroyal_bridge"
     },
     {
       "position": 220,
@@ -1508,7 +1523,9 @@
       "alternative_collisions": [],
       "note": "The buildings and plant species remain unidentified on Commons. Pink flowers in Singapore lacks an exact page; review Skyscrapers in Singapore as a descriptive addition.",
       "decision_status": "pending",
-      "commons_error_suspected": false
+      "commons_error_suspected": false,
+      "gps_flag": "Check",
+      "gps_note": "Four city views share exactly 1.352083, 103.819836 in Central Water Catchment. Likely a generic Singapore pin. Do not infer a camera location from it."
     },
     {
       "position": 270,
@@ -1542,7 +1559,9 @@
       "alternative_collisions": [],
       "note": "The interior venue remains unidentified on Commons. Waiting rooms in Singapore lacks an exact page.",
       "decision_status": "pending",
-      "commons_error_suspected": false
+      "commons_error_suspected": false,
+      "gps_flag": "Lead",
+      "gps_note": "No coordinate evidence for or against Genting Highlands. Keep the visual comparison separate."
     },
     {
       "position": 285,
@@ -1576,7 +1595,9 @@
       "alternative_collisions": [],
       "note": "The plant remains unidentified on Commons (title suggests Ficus). Leaves in Singapore lacks an exact page.",
       "decision_status": "pending",
-      "commons_error_suspected": false
+      "commons_error_suspected": false,
+      "gps_flag": "Lead",
+      "gps_note": "The Commons camera point supports Fort Canning. It cannot identify the species."
     },
     {
       "position": 304,
@@ -1611,7 +1632,9 @@
       "alternative_collisions": [],
       "note": "The title identifies Allenby House in Jalan Besar, while Commons only lists Unidentified buildings in Singapore. Chinese restaurants in Singapore lacks an exact page; Shophouses in Singapore is a possible addition.",
       "decision_status": "pending",
-      "commons_error_suspected": false
+      "commons_error_suspected": false,
+      "gps_flag": "Lead",
+      "gps_note": "Lavender subzone is consistent with the Jalan Besar area. The title names Allenby House."
     },
     {
       "position": 307,
@@ -1651,7 +1674,9 @@
       "alternative_collisions": [],
       "note": "Positive-negative redirect collision: Aerial roots (applicable) redirects to Pneumatophores (negative). Commons identifies Singapore Botanic Gardens and unidentified plants; Forests in Singapore lacks an exact page.",
       "decision_status": "pending",
-      "commons_error_suspected": false
+      "commons_error_suspected": false,
+      "gps_flag": "Lead",
+      "gps_note": "Botanic Gardens group. The filename and Tyersall GPS cluster support the park. Species requires separate evidence."
     },
     {
       "position": 308,
@@ -1726,7 +1751,9 @@
       "alternative_collisions": [],
       "note": "The street remains unidentified on Commons (2023 in Singapore). Traffic lights in Singapore lacks an exact page; Skyscrapers in Singapore is a possible addition.",
       "decision_status": "pending",
-      "commons_error_suspected": false
+      "commons_error_suspected": false,
+      "gps_flag": "Lead",
+      "gps_note": "Current Commons camera point matches the supplied junction. Page revision changed since the benchmark. No embedded pair."
     },
     {
       "position": 357,
@@ -1761,7 +1788,9 @@
       "alternative_collisions": [],
       "note": "The filename suggests Aljunied while Commons only lists Unidentified locations in Singapore. Review Sidewalks in Singapore and Shops in Singapore as descriptive additions.",
       "decision_status": "pending",
-      "commons_error_suspected": false
+      "commons_error_suspected": false,
+      "gps_flag": "Lead",
+      "gps_note": "Embedded GPS supports the Geylang Road identification near 310 Geylang Road."
     },
     {
       "position": 367,
@@ -1865,7 +1894,10 @@
       "alternative_collisions": [],
       "note": "The street remains unidentified on Commons. Both proposed night titles lack exact pages.",
       "decision_status": "pending",
-      "commons_error_suspected": false
+      "commons_error_suspected": false,
+      "gps_flag": "Lead",
+      "gps_note": "Beach Road looking northeast. The camera is about 51 m from #105 and 89 m from #216. The view is nearly opposite #216. Review together.",
+      "cluster_id": "cl_beach_road_parkroyal_bridge"
     }
   ],
   "p4_candidate_additions": [
@@ -3314,6 +3346,653 @@
       "alternative_collisions": [],
       "note": "Both Singapore River and Victoria Theatre and Concert Hall match (and Marina Bay Sands is visible behind right). Asian Civilisations Museum is the central foreground building and exists as a strong addition.",
       "decision_status": "pending"
+    }
+  ],
+  "p5_gps": [
+    {
+      "position": 243,
+      "batch": 5,
+      "example_id": "blind_80ea7fb47aef2006",
+      "page_id": 57912832,
+      "file_title": "File:Singapore River, Singapore - panoramio (17).jpg",
+      "revision": 1322054011,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1322054011",
+      "decision_status": "pending",
+      "sampling_class": "roads_infrastructure",
+      "finding": "context",
+      "blind_subjects": [
+        "Traffic entering side street"
+      ],
+      "uncertainty": "road unclear",
+      "commons_visible": [
+        "Category:Cuscaden Road, Singapore",
+        "Category:Orchard Road, Singapore"
+      ],
+      "note": "Commons identifies Cuscaden Road and Orchard Road, Singapore. Road intersections in Singapore lacks an exact page.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Road intersections in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Streets in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Expressways in Singapore"
+      ],
+      "gps_flag": "Check",
+      "gps_note": "The Commons camera point falls in Clarke Quay. The filename says Singapore River but the source category is Orchard Road. Check the storefronts before choosing a street."
+    },
+    {
+      "position": 299,
+      "batch": 6,
+      "example_id": "blind_9dcd8496b289469f",
+      "page_id": 83562894,
+      "file_title": "File:Marina Sands Bay, from the Fullerton Hotel, Singapore 20170306.jpg",
+      "revision": 1277645096,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1277645096",
+      "decision_status": "pending",
+      "sampling_class": "landmarks",
+      "finding": "vocabulary",
+      "blind_subjects": [
+        "Marina Bay Sands and ArtScience Museum from Fullerton Hotel terrace"
+      ],
+      "uncertainty": null,
+      "commons_visible": [
+        "Category:Marina Bay Sands Hotel seen across Marina Bay",
+        "Category:The Fullerton Hotel Singapore"
+      ],
+      "note": "The Fullerton Hotel Singapore matches and Commons uses Marina Bay Sands Hotel seen across Marina Bay. ArtScience Museum lacks an exact page.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Marina Bay Sands",
+        "Category:ArtScience Museum",
+        "Category:The Fullerton Hotel Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Marina Bay, Singapore"
+      ],
+      "negative_examples": [
+        "Category:Singapore Flyer"
+      ],
+      "gps_flag": "Check",
+      "gps_note": "Four city views share exactly 1.352083, 103.819836 in Central Water Catchment. Likely a generic Singapore pin. Do not infer a camera location from it."
+    },
+    {
+      "position": 374,
+      "batch": 7,
+      "example_id": "blind_c8c562db319efb92",
+      "page_id": 74549529,
+      "file_title": "File:Escalator and staircase in the National Gallery Singapore.jpg",
+      "revision": 1232541956,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1232541956",
+      "decision_status": "pending",
+      "sampling_class": "interiors",
+      "finding": "context",
+      "blind_subjects": [
+        "National Gallery staircase and escalators"
+      ],
+      "uncertainty": null,
+      "commons_visible": [
+        "Category:Escalators in Singapore",
+        "Category:Interior of the National Gallery Singapore",
+        "Category:Staircases in Singapore",
+        "Category:Wooden walls"
+      ],
+      "note": "Escalators in Singapore matches. Commons uses the more specific Interior of the National Gallery Singapore plus Staircases in Singapore and Wooden walls.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:National Gallery Singapore",
+        "Category:Escalators in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Museums in Singapore"
+      ],
+      "negative_examples": [
+        "Category:National Museum of Singapore"
+      ],
+      "gps_flag": "Check",
+      "gps_note": "The embedded point falls in Marina Centre, about 950 m east of the gallery interior in #146. The wall signs identify the UOB City Hall Courtyard and Centre for Art Education. Keep the gallery identification and distrust the camera fix."
+    },
+    {
+      "position": 441,
+      "batch": 9,
+      "example_id": "blind_ed23732c2bd684ae",
+      "page_id": 71413423,
+      "file_title": "File:Marina Bay Sands (215599511).jpeg",
+      "revision": 1298512416,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1298512416",
+      "decision_status": "pending",
+      "sampling_class": "skylines_distant",
+      "finding": "context",
+      "blind_subjects": [
+        "Gardens by the Bay and illuminated Marina Bay skyline at dusk"
+      ],
+      "uncertainty": null,
+      "commons_visible": [
+        "Category:Gardens by the Bay at night",
+        "Category:Marina Bay Sands at night",
+        "Category:Night skylines in Singapore"
+      ],
+      "note": "Both Gardens by the Bay at night and Marina Bay Sands at night match. Commons also includes Night skylines in Singapore.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Gardens by the Bay at night",
+        "Category:Marina Bay Sands at night"
+      ],
+      "acceptable_alternatives": [
+        "Category:Singapore at night"
+      ],
+      "negative_examples": [
+        "Category:Sentosa at night"
+      ],
+      "gps_flag": "Check",
+      "gps_note": "Four city views share exactly 1.352083, 103.819836 in Central Water Catchment. Likely a generic Singapore pin. Do not infer a camera location from it."
+    },
+    {
+      "position": 456,
+      "batch": 9,
+      "example_id": "blind_f23f8b7e65ce42ae",
+      "page_id": 24429527,
+      "file_title": "File:Cyclists on Fort Canning Hill, Singapore - 20081222.jpg",
+      "revision": 1155908596,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1155908596",
+      "decision_status": "pending",
+      "sampling_class": "parks_natural_features",
+      "finding": "context",
+      "blind_subjects": [
+        "Cyclists on a park path with twin city towers beyond"
+      ],
+      "uncertainty": "Park name unclear",
+      "commons_visible": [
+        "Category:Cycling in Singapore",
+        "Category:Fort Canning Park",
+        "Category:Street lights in Singapore"
+      ],
+      "note": "Cycling in Singapore matches. The source adds Fort Canning Park and Street lights in Singapore.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Cycling in Singapore",
+        "Category:Parks in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Urban landscapes in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Mountain biking"
+      ],
+      "gps_flag": "Check",
+      "gps_note": "The Commons camera point is in Bencoolen, about 1.2 km from the median of this Fort Canning Park group. Verify the camera tag before using it."
+    },
+    {
+      "position": null,
+      "batch": null,
+      "example_id": "ex_sky_01",
+      "page_id": 71413434,
+      "file_title": "File:Cbd (215599713).jpeg",
+      "revision": 1325209418,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1325209418",
+      "decision_status": "pending",
+      "sampling_class": "skylines_distant",
+      "finding": "sample",
+      "blind_subjects": [
+        "Marina Bay panorama",
+        "Central Business District skyline",
+        "Marina Bay Sands",
+        "Singapore Flyer",
+        "Esplanade - Theatres on the Bay"
+      ],
+      "withhold_identification": false,
+      "restricted": false,
+      "commons_visible": [
+        "Category:Skylines of Singapore"
+      ],
+      "note": "Review the location separately from the original sample labels.",
+      "applicable_categories": [
+        "Category:Panoramics of Marina Bay, Singapore",
+        "Category:Skylines of the Central Business District, Singapore",
+        "Category:Marina Bay Sands",
+        "Category:Singapore Flyer",
+        "Category:Esplanade - Theatres on the Bay"
+      ],
+      "acceptable_alternatives": [
+        "Category:Skylines of Singapore",
+        "Category:Marina Bay, Singapore"
+      ],
+      "negative_examples": [
+        "Category:Jurong East"
+      ],
+      "gps_flag": "Check",
+      "gps_note": "Four city views share exactly 1.352083, 103.819836 in Central Water Catchment. Likely a generic Singapore pin. Do not infer a camera location from it."
+    },
+    {
+      "position": null,
+      "batch": null,
+      "example_id": "ex_amb_02",
+      "page_id": 73616107,
+      "file_title": "File:Waiting Bus Arrival (226418765).jpeg",
+      "revision": 1139918367,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1139918367",
+      "decision_status": "pending",
+      "sampling_class": "ambiguous_metadata",
+      "finding": "sample",
+      "blind_subjects": [
+        "Bus stop in Singapore"
+      ],
+      "withhold_identification": true,
+      "restricted": false,
+      "commons_visible": [
+        "Category:Bus stops in Singapore",
+        "Category:Unidentified locations in Singapore"
+      ],
+      "note": "Review the location separately from the original sample labels.",
+      "applicable_categories": [
+        "Category:Bus stops in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Bus stops"
+      ],
+      "negative_examples": [
+        "Category:Orchard Road, Singapore",
+        "Category:Shenton Way"
+      ],
+      "gps_flag": "Check",
+      "gps_note": "Camera sources differ by about 7.5 km. Embedded GPS falls in Bugis. The Commons point is well to the northeast. Investigate before naming the stop."
+    },
+    {
+      "position": 138,
+      "batch": 3,
+      "example_id": "blind_46a76bf465658072",
+      "page_id": 53428283,
+      "file_title": "File:Sky Scraping - panoramio.jpg",
+      "revision": 1309599685,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1309599685",
+      "decision_status": "pending",
+      "sampling_class": "unknown_subjects",
+      "finding": "context",
+      "blind_subjects": [
+        "High-rise residential skyline with slender towers above trees"
+      ],
+      "uncertainty": "District unknown",
+      "commons_visible": [
+        "Category:Clouds and blue sky in Singapore",
+        "Category:The Boulevard Residences",
+        "Category:Unidentified buildings in Singapore"
+      ],
+      "note": "Commons identifies The Boulevard Residences alongside unidentified background buildings. Both proposed titles lack exact pages.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Residential high-rises in Singapore",
+        "Category:Skyline of Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Cityscapes of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Industrial estates in Singapore"
+      ],
+      "gps_flag": "Lead",
+      "gps_note": "The camera falls in the Orchard Boulevard area. Identify the skyline separately."
+    },
+    {
+      "position": 196,
+      "batch": 4,
+      "example_id": "blind_6a92c3261ad930cb",
+      "page_id": 136377543,
+      "file_title": "File:At Singapore Botanic Gardens 2023 46.jpg",
+      "revision": 1067610025,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1067610025",
+      "decision_status": "pending",
+      "sampling_class": "unknown_subjects",
+      "finding": "context",
+      "blind_subjects": [
+        "Dense flowering garden border"
+      ],
+      "uncertainty": "species and venue unclear",
+      "commons_visible": [
+        "Category:Singapore Botanic Gardens",
+        "Category:Unidentified plants in Singapore"
+      ],
+      "note": "The source identifies Singapore Botanic Gardens and unidentified plants. Plants of Singapore redirects to Flora of Singapore.",
+      "redirects": {
+        "Category:Plants of Singapore": "Category:Flora of Singapore"
+      },
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Gardens in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Plants of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Mangroves of Singapore"
+      ],
+      "gps_flag": "Lead",
+      "gps_note": "Botanic Gardens group. The filename and Tyersall GPS cluster support the park. Species requires separate evidence."
+    },
+    {
+      "position": 231,
+      "batch": 5,
+      "example_id": "blind_7c869f3237d220d9",
+      "page_id": 54763485,
+      "file_title": "File:Certis Cisco at Paya Lebar - panoramio (1).jpg",
+      "revision": 853487535,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/853487535",
+      "decision_status": "pending",
+      "sampling_class": "unknown_subjects",
+      "finding": "vocabulary",
+      "blind_subjects": [
+        "Certis CISCO building among flats"
+      ],
+      "uncertainty": "building name unclear",
+      "commons_visible": [
+        "Category:Certis CISCO Security",
+        "Category:Paya Lebar",
+        "Category:Unidentified buildings in Singapore"
+      ],
+      "note": "Use Certis CISCO Security instead of the missing Certis CISCO title. Commons also supplies Paya Lebar alongside Unidentified buildings in Singapore.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Certis CISCO",
+        "Category:Office buildings in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Buildings in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Police stations in Singapore"
+      ],
+      "gps_flag": "Lead",
+      "gps_note": "Paired Certis CISCO views. The camera points are about 97 m apart. Both filenames name the building and both points fall in Geylang East. Review together."
+    },
+    {
+      "position": 241,
+      "batch": 5,
+      "example_id": "blind_7fd0b5e4889d2fed",
+      "page_id": 58937620,
+      "file_title": "File:Near Singapore 2014 - panoramio.jpg",
+      "revision": 1169731080,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1169731080",
+      "decision_status": "pending",
+      "sampling_class": "skylines_distant",
+      "finding": "context",
+      "blind_subjects": [
+        "Ships offshore with Marina Bay skyline"
+      ],
+      "uncertainty": "viewpoint unclear",
+      "commons_visible": [
+        "Category:Ships in Singapore",
+        "Category:Singapore Strait",
+        "Category:Skylines of Singapore"
+      ],
+      "note": "Both Ships in Singapore and Singapore Strait match. Commons also includes Skylines of Singapore.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Singapore Strait",
+        "Category:Ships in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Skyline of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Singapore River"
+      ],
+      "gps_flag": "Lead",
+      "gps_note": "Offshore viewpoint is plausible given the ships and distant skyline."
+    },
+    {
+      "position": 269,
+      "batch": 5,
+      "example_id": "blind_8ea73ecccea59514",
+      "page_id": 136377531,
+      "file_title": "File:At Singapore Botanic Gardens 2023 43.jpg",
+      "revision": 1067610007,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1067610007",
+      "decision_status": "pending",
+      "sampling_class": "unknown_subjects",
+      "finding": "context",
+      "blind_subjects": [
+        "Water lilies in tropical garden pond"
+      ],
+      "uncertainty": "garden unclear",
+      "commons_visible": [
+        "Category:Little Girl Swinging on Tree",
+        "Category:Singapore Botanic Gardens",
+        "Category:Unidentified plants in Singapore"
+      ],
+      "note": "Commons identifies Singapore Botanic Gardens and Little Girl Swinging on Tree. Water lilies in Singapore lacks an exact page; Ponds in Singapore is secondary.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Ponds in Singapore",
+        "Category:Water lilies in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Gardens in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Reservoirs in Singapore"
+      ],
+      "gps_flag": "Lead",
+      "gps_note": "Botanic Gardens group. The filename and Tyersall GPS cluster support the park. Species requires separate evidence."
+    },
+    {
+      "position": 293,
+      "batch": 6,
+      "example_id": "blind_9a36a87b1e172586",
+      "page_id": 85569943,
+      "file_title": "File:Singapore (SG), View from Marina Bay Sands, Singapore Flyer -- 2019 -- 4720.jpg",
+      "revision": 1322442050,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1322442050",
+      "decision_status": "pending",
+      "sampling_class": "landmarks",
+      "finding": "context",
+      "blind_subjects": [
+        "Elevated view of Singapore Flyer beside the race circuit and river"
+      ],
+      "uncertainty": null,
+      "commons_visible": [
+        "Category:Buildings in Singapore photographed in 2019",
+        "Category:Marina Bay Street Circuit",
+        "Category:Singapore Flyer",
+        "Category:Views from Marina Bay Sands"
+      ],
+      "note": "Both Marina Bay Street Circuit and Singapore Flyer match. Commons adds 2019 and Views from Marina Bay Sands.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Singapore Flyer",
+        "Category:Marina Bay Street Circuit"
+      ],
+      "acceptable_alternatives": [
+        "Category:Aerial photographs of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Gardens by the Bay"
+      ],
+      "gps_flag": "Lead",
+      "gps_note": "The camera is at Bayfront. The separate object point marks the Singapore Flyer."
+    },
+    {
+      "position": 303,
+      "batch": 6,
+      "example_id": "blind_9ed791c839fa441f",
+      "page_id": 136377506,
+      "file_title": "File:At Singapore Botanic Gardens 2023 35.jpg",
+      "revision": 1067609935,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1067609935",
+      "decision_status": "pending",
+      "sampling_class": "unknown_subjects",
+      "finding": "context",
+      "blind_subjects": [
+        "Tropical garden foliage with a red flower spike"
+      ],
+      "uncertainty": "Species and garden unclear",
+      "commons_visible": [
+        "Category:Singapore Botanic Gardens",
+        "Category:Unidentified plants in Singapore"
+      ],
+      "note": "The source identifies Singapore Botanic Gardens and unidentified plants. Tropical gardens in Singapore lacks an exact page.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Tropical gardens in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Gardens in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Rose gardens"
+      ],
+      "gps_flag": "Lead",
+      "gps_note": "Botanic Gardens group. The filename and Tyersall GPS cluster support the park. Species requires separate evidence."
+    },
+    {
+      "position": 403,
+      "batch": 8,
+      "example_id": "blind_db7d22b33b409387",
+      "page_id": 136377504,
+      "file_title": "File:At Singapore Botanic Gardens 2023 34.jpg",
+      "revision": 936227329,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/936227329",
+      "decision_status": "pending",
+      "sampling_class": "unknown_subjects",
+      "finding": "context",
+      "blind_subjects": [
+        "Ants on orange flower spike"
+      ],
+      "uncertainty": "Plant and ant species uncertain",
+      "commons_visible": [
+        "Category:Animals with Costus",
+        "Category:Singapore Botanic Gardens",
+        "Category:Unidentified Costus",
+        "Category:Unidentified Formicidae",
+        "Category:Unidentified plants in Singapore"
+      ],
+      "note": "Commons identifies Singapore Botanic Gardens, Costus and Unidentified Formicidae. Ants of Singapore lacks an exact page.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Ants of Singapore",
+        "Category:Flowers of Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Insects of Singapore"
+      ],
+      "negative_examples": [
+        "Category:Bees of Singapore"
+      ],
+      "gps_flag": "Lead",
+      "gps_note": "Botanic Gardens group. The filename and Tyersall GPS cluster support the park. Species requires separate evidence."
+    },
+    {
+      "position": 473,
+      "batch": 9,
+      "example_id": "blind_fa7e164dc51f5401",
+      "page_id": 54755605,
+      "file_title": "File:Certis Cisco at Paya Lebar - panoramio.jpg",
+      "revision": 853487528,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/853487528",
+      "decision_status": "pending",
+      "sampling_class": "unknown_subjects",
+      "finding": "vocabulary",
+      "blind_subjects": [
+        "Traffic at a junction beside the Certis CISCO building"
+      ],
+      "uncertainty": "Exact junction unknown",
+      "commons_visible": [
+        "Category:Certis CISCO Security",
+        "Category:Paya Lebar",
+        "Category:Unidentified buildings in Singapore"
+      ],
+      "note": "Use Certis CISCO Security instead of the missing Certis CISCO title. Commons also supplies Paya Lebar alongside Unidentified buildings in Singapore; Road intersections in Singapore lacks an exact page.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Certis CISCO",
+        "Category:Road intersections in Singapore"
+      ],
+      "acceptable_alternatives": [
+        "Category:Road traffic in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Singapore Police Force"
+      ],
+      "gps_flag": "Lead",
+      "gps_note": "Paired Certis CISCO views. The camera points are about 97 m apart. Both filenames name the building and both points fall in Geylang East. Review together."
+    },
+    {
+      "position": 477,
+      "batch": 9,
+      "example_id": "blind_fbeaca64a7e8ac4e",
+      "page_id": 136377470,
+      "file_title": "File:At Singapore Botanic Gardens 2023 25.jpg",
+      "revision": 947099213,
+      "permanent_link": "https://commons.wikimedia.org/wiki/Special:PermanentLink/947099213",
+      "decision_status": "pending",
+      "sampling_class": "unknown_subjects",
+      "finding": "context",
+      "blind_subjects": [
+        "Garden pond with lily pads surrounded by lush tropical planting"
+      ],
+      "uncertainty": "Garden name unknown",
+      "commons_visible": [
+        "Category:Little Girl Swinging on Tree",
+        "Category:Singapore Botanic Gardens",
+        "Category:Unidentified plants in Singapore"
+      ],
+      "note": "Commons identifies Singapore Botanic Gardens and Little Girl Swinging on Tree. Ponds in Singapore and Water gardens are secondary.",
+      "redirects": {},
+      "negative_matches": [],
+      "positive_negative_collisions": [],
+      "alternative_collisions": [],
+      "applicable_categories": [
+        "Category:Ponds in Singapore",
+        "Category:Water gardens"
+      ],
+      "acceptable_alternatives": [
+        "Category:Gardens in Singapore"
+      ],
+      "negative_examples": [
+        "Category:Reservoirs in Singapore"
+      ],
+      "gps_flag": "Lead",
+      "gps_note": "Botanic Gardens group. The filename and Tyersall GPS cluster support the park. Species requires separate evidence."
     }
   ]
 }

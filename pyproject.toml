@@ -21,7 +21,7 @@ sg-cats = "sg_cats.adapters.inbound.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-sg_cats = ["adapters/outbound/migrations/*/*.sql"]
+sg_cats = ["adapters/outbound/migrations/*/*.sql", "adapters/inbound/cluster_review.js"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]

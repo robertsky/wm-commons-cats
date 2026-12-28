@@ -321,3 +321,76 @@ def test_adjudication_and_alias_table_api(tmp_path):
     al_after = client.get("/benchmark/aliases").json()
     assert al_after["alias_table"]["Category:Skyline of Singapore"] == "Category:Skylines of Singapore"
     assert al_after["alias_table"]["Category:Helix Bridge"] == "Category:The Helix Bridge"
+
+
+def test_gps_review_queue(tmp_path):
+    bm = tmp_path / "benchmark"
+    bm.mkdir()
+    queue = (BENCHMARKS / "adjudication_queue.json").read_bytes()
+    (bm / "adjudication_queue.json").write_bytes(queue)
+    app = build(Settings(location=str(tmp_path / "db.sqlite"), var_dir=str(tmp_path / "var")))
+    client = TestClient(create_api(app, 8765, benchmarks_dir=bm),
+                        base_url="http://127.0.0.1:8765", client=("127.0.0.1", 50000))
+    endpoint = "/benchmark/adjudication"
+    rows = client.get(endpoint).json()["items"]
+    assert len(rows) == len({x["example_id"] for x in rows}) == 106
+    assert sum(x["priority"] == "p5" for x in rows) == 17
+    assert Counter(x.get("gps_flag") for x in rows) == {None: 76, "Check": 8, "Lead": 22}
+    assert all(x["gps"] is None for x in rows)
+    sample = next(x for x in rows if x["example_id"] == "ex_amb_02")
+    assert sample["position"] is None and sample["withhold_identification"]
+    gps = app.storage.root / "gps"
+    gps.mkdir(parents=True, exist_ok=True)
+    (gps / "review.json").write_text(json.dumps([
+        dict(id=sample["example_id"], page=sample["page_id"], exif=[1.3, 103.8],
+             camera=[1.4, 103.9], heading=0, subject="private"),
+        dict(id=rows[0]["example_id"], page=-1, camera=[1.1, 103.0]),
+    ]), encoding="utf8")
+    rows = client.get(endpoint).json()["items"]
+    assert rows[0]["gps"] is None
+    evidence = next(x["gps"] for x in rows if x["example_id"] == sample["example_id"])
+    assert evidence["heading"] == 0 and "subject" not in evidence
+    assert evidence["exif"] != evidence["camera"]
+    headers = {"Origin": "http://127.0.0.1:8765", "X-SG-Cats": "review"}
+    data = dict(example_id=sample["example_id"], position=None, decision_status="deferred",
+                withhold_identification=True)
+    assert client.post(endpoint, json=data, headers=headers).status_code == 200
+    assert client.post(endpoint, json=dict(data, example_id=rows[0]["example_id"]),
+                       headers=headers).status_code == 422
+    saved = json.loads((bm / "adjudications.json").read_bytes())["decisions"][sample["example_id"]]
+    assert saved["decision_status"] == "deferred" and "gps" not in saved
+    assert (bm / "adjudication_queue.json").read_bytes() == queue
+
+
+def test_remaining_photos_cover_the_benchmark_once(tmp_path):
+    import shutil
+
+    bm = tmp_path / "bm"
+    bm.mkdir()
+    shutil.copy(BENCHMARKS / "adjudication_queue.json", bm)
+    for batch in BENCHMARKS.glob("comparison_batch_*"):
+        folder = bm / batch.name
+        folder.mkdir()
+        shutil.copy(batch / "discrepancies.json", folder)
+    app = build(Settings(location=str(tmp_path / "db.sqlite"), var_dir=str(tmp_path / "var")))
+    client = TestClient(create_api(app, 8765, benchmarks_dir=bm),
+                        base_url="http://127.0.0.1:8765", client=("127.0.0.1", 50000))
+    endpoint = "/benchmark/adjudication"
+    response = client.get(endpoint).json()
+    queue, remaining = response["items"], response["remaining"]
+    assert len(queue) == 106 and len(remaining) == 382
+    assert len({x["example_id"] for x in queue + remaining}) == 488
+    assert sorted(x["position"] for x in queue + remaining if x["position"]) == list(range(1, 487))
+    assert [x["position"] for x in remaining] == sorted(x["position"] for x in remaining)
+    assert all(x["batch"] == (x["position"] - 1) // 54 + 1 for x in remaining)
+    first = remaining[0]
+    payload = dict(example_id=first["example_id"], position=first["position"],
+                   verified_subjects=["Updated label"], decision_status="approved")
+    headers = {"Origin": "http://127.0.0.1:8765", "X-SG-Cats": "review"}
+    assert client.post(endpoint, json=payload, headers=headers).status_code == 200
+    saved = client.get(endpoint).json()
+    assert saved["items"] == queue
+    assert saved["remaining"][0]["verified_subjects"] == ["Updated label"]
+    assert saved["remaining"][0]["blind_verified_subjects"] == first["blind_verified_subjects"]
+    assert saved["remaining"][0]["decision_status"] == "approved"
+    assert saved["remaining"][1:] == remaining[1:]

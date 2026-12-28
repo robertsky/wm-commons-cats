@@ -1,0 +1,690 @@
+{
+  "version": "v1",
+  "proposals": [
+    {
+      "proposal_id": "cl_mbs_evening_crop",
+      "title": "Marina Bay Sands, original and crop",
+      "tier": "Confirmed",
+      "note": "The source line on 417 explicitly names 152. Their clocks match exactly. The filename and metadata disagree on the date, so the source link is decisive. Treat the recorded time as a matching metadata value only.",
+      "members": [
+        "blind_4ed231ed0a7291df",
+        "blind_e2d6a404b90b5c45"
+      ]
+    },
+    {
+      "proposal_id": "cl_plaque_01",
+      "title": "Raffles’ Landing Site inscriptions",
+      "tier": "Strong",
+      "note": "Extend the existing sample cluster. English and Chinese versions of the same inscription, photographed 16 seconds apart.",
+      "members": [
+        "ex_sign_01",
+        "blind_fd444478c7b27cd6"
+      ]
+    },
+    {
+      "proposal_id": "cl_bugis_exit_c",
+      "title": "After Bugis Station Exit C",
+      "tier": "Strong",
+      "note": "Same named stop and date. 137 and 25 are two seconds apart. 408 is about an hour earlier.",
+      "members": [
+        "blind_469eec6c9f867c6b",
+        "blind_0d4a0b257f252131",
+        "blind_dcf632b559b5e7cd"
+      ]
+    },
+    {
+      "proposal_id": "cl_sim_lim_square",
+      "title": "Sim Lim Square atrium",
+      "tier": "Strong",
+      "note": "184 and 48 are three seconds apart. 331 has the same point. 400 shows the atrium on a separate visit.",
+      "members": [
+        "blind_6399f13d491168e6",
+        "blind_1842675fd2e9e067",
+        "blind_ace7cdf0f256109d",
+        "blind_dac7743b6e749a58"
+      ]
+    },
+    {
+      "proposal_id": "cl_koon_seng_terraces",
+      "title": "Koon Seng Road terraces",
+      "tier": "Strong",
+      "note": "Nearly identical camera points and filenames naming the same terrace row.",
+      "members": [
+        "blind_1b9a98d23a673bcf",
+        "blind_8737321c77988330"
+      ]
+    },
+    {
+      "proposal_id": "cl_kerbau_shops",
+      "title": "Kerbau Road shophouses",
+      "tier": "Strong",
+      "note": "Consecutive numbered views, identical coordinates and a 34-second gap.",
+      "members": [
+        "blind_3a5d7c0b551f10df",
+        "blind_194f2eef29b41f72"
+      ]
+    },
+    {
+      "proposal_id": "cl_syed_alwi_shops",
+      "title": "Syed Alwi Road shophouses",
+      "tier": "Strong",
+      "note": "Numbered 01 and 02. Facade and architectural detail, 41 seconds apart.",
+      "members": [
+        "blind_274f0d350c0de420",
+        "blind_5816e76bc91b5bdb"
+      ]
+    },
+    {
+      "proposal_id": "cl_amk_st31",
+      "title": "Ang Mo Kio Street 31",
+      "tier": "Strong",
+      "note": "The same tiled shelter setting and street, 49 seconds apart.",
+      "members": [
+        "blind_8456c61775e21751",
+        "blind_4fda7d256add21e4"
+      ]
+    },
+    {
+      "proposal_id": "cl_changi_memorial",
+      "title": "Changi memorial map and tree sign",
+      "tier": "Strong",
+      "note": "Panoramio photos 102103392 and 102103393 from the same source account. No reliable capture time.",
+      "members": [
+        "blind_5090ed94cc479f9b",
+        "blind_a5a14c7fea4f9a08"
+      ]
+    },
+    {
+      "proposal_id": "cl_certis_paya_lebar",
+      "title": "Certis CISCO, Paya Lebar",
+      "tier": "Strong",
+      "note": "Same named subject, Panoramio account and camera model, photographed a week apart.",
+      "members": [
+        "blind_7c869f3237d220d9",
+        "blind_fa7e164dc51f5401"
+      ]
+    },
+    {
+      "proposal_id": "cl_singapur_garden_34_37",
+      "title": "2023 Singapur garden sequence",
+      "tier": "Strong",
+      "note": "Frames 34, 35 and 37. The slatted facade connects 130 and 40. The same outing likely includes 120. Exact garden identity is a separate question.",
+      "members": [
+        "blind_4111b08b9e79bb07",
+        "blind_14095efdd7a61288",
+        "blind_3a9a0cb2130b2d3f"
+      ]
+    },
+    {
+      "proposal_id": "cl_sbg_walk_2014",
+      "title": "Botanic Gardens walk, 2014",
+      "tier": "Strong",
+      "note": "Sequential filenames and Commons times seven seconds apart. These are separate plant subjects.",
+      "members": [
+        "blind_ebe1cb9a4804589f",
+        "blind_028ff28ce6fd29f7"
+      ]
+    },
+    {
+      "proposal_id": "cl_sbg_walk_2023",
+      "title": "Botanic Gardens, 2023",
+      "tier": "Strong",
+      "note": "Tight geotagged run within the same numbered series. Wider walk includes 455 and 419, which are farther from the core.",
+      "members": [
+        "blind_fbeaca64a7e8ac4e",
+        "blind_08c9764ca2e1548b",
+        "blind_0b68240742dc310e",
+        "blind_db7d22b33b409387",
+        "blind_9ed791c839fa441f",
+        "blind_9f3c25f03b40fd73",
+        "blind_8ea73ecccea59514",
+        "blind_6a92c3261ad930cb"
+      ]
+    },
+    {
+      "proposal_id": "cl_gbtb_conservatory_visit",
+      "title": "Gardens by the Bay conservatory",
+      "tier": "Strong",
+      "note": "Same series and closely spaced cameras. 464 and 347 differ by 17 seconds. Compare 100 separately.",
+      "members": [
+        "blind_2b4a864ad74a2cd2",
+        "blind_f5d53b48b4ea9605",
+        "blind_b27da9fd96d48c89"
+      ]
+    },
+    {
+      "proposal_id": "cl_rochor_exit_a",
+      "title": "Rochor MRT Exit A",
+      "tier": "Strong",
+      "note": "Two signs on the same approach, matching filenames and camera points.",
+      "members": [
+        "blind_b0598a6e698dae03",
+        "blind_8541172a52246db7"
+      ]
+    },
+    {
+      "proposal_id": "cl_changi_t4_stop",
+      "title": "Changi Terminal 4 bus stop",
+      "tier": "Strong",
+      "note": "Same stop in two years. The arrival display and shelter are complementary views.",
+      "members": [
+        "blind_7f8b1daead2df6dd",
+        "blind_9d195b40f943099d"
+      ]
+    },
+    {
+      "proposal_id": "cl_toa_payoh_towers",
+      "title": "Toa Payoh tower sequence",
+      "tier": "Strong",
+      "note": "425 and 115 are five seconds apart. The other two flank that pair in the same photographer’s HDB series.",
+      "members": [
+        "blind_e7b79a4d491664a8",
+        "blind_e627d27766aab279",
+        "blind_364bbcc924c88dcd",
+        "blind_268f5111fdb57da1"
+      ]
+    },
+    {
+      "proposal_id": "cl_tampines_dec06",
+      "title": "Tampines HDB 8–11",
+      "tier": "Strong",
+      "note": "Consecutive filenames and the same camera session, spanning just over six minutes.",
+      "members": [
+        "blind_42d22ba71fad519d",
+        "blind_7265169a84aaf7f1",
+        "blind_6066ac1e72a54047",
+        "blind_7f112a1d5bb969e5"
+      ]
+    },
+    {
+      "proposal_id": "cl_tampines_mural",
+      "title": "Tampines numbered HDB pair",
+      "tier": "Strong",
+      "note": "Frames 02 and 03 made just over two minutes apart.",
+      "members": [
+        "blind_476726dbbb9c54ee",
+        "blind_24b4df7e88efe585"
+      ]
+    },
+    {
+      "proposal_id": "cl_shophouse_251_253",
+      "title": "Shophouse 251 and 253",
+      "tier": "Strong",
+      "note": "Matching camera, title series and a 62-second gap.",
+      "members": [
+        "blind_eb0880231e7cdfc9",
+        "blind_723842a37987f60f"
+      ]
+    },
+    {
+      "proposal_id": "cl_geylang_lor1",
+      "title": "Lorong 1 Geylang",
+      "tier": "Strong",
+      "note": "Same road and same minute-scale sequence, showing the junction and back lane.",
+      "members": [
+        "blind_26298451d4c11c33",
+        "blind_c1381b52d4185a33"
+      ]
+    },
+    {
+      "proposal_id": "cl_bedok_reservoir_estate",
+      "title": "Bedok Reservoir Estate",
+      "tier": "Strong",
+      "note": "Numbered pair within four minutes of each other, with different views of the estate.",
+      "members": [
+        "blind_143387a17a98b25a",
+        "blind_09a11a0a0659214a"
+      ]
+    },
+    {
+      "proposal_id": "cl_capitol_piazza",
+      "title": "Capitol Piazza interior",
+      "tier": "Strong",
+      "note": "Three views over eight minutes. The same photographer also returned to this small area on another date.",
+      "members": [
+        "blind_2c854b05ff003260",
+        "blind_3ee991c26bc60cd7",
+        "blind_81d828e68e37f671",
+        "blind_19d53d38930da9fc"
+      ]
+    },
+    {
+      "proposal_id": "cl_esplanade_waterfront",
+      "title": "Esplanade waterfront viewpoint",
+      "tier": "Strong",
+      "note": "78 and 352 match by name and time. The Merlion Park views are close to the same camera position, with different bearings.",
+      "members": [
+        "blind_2644645d5ffa53b9",
+        "blind_b678ebb00ddfc907",
+        "blind_9915969445363999",
+        "blind_d155ae124cd4802e"
+      ]
+    },
+    {
+      "proposal_id": "cl_marina_float",
+      "title": "Marina Bay waterfront, 2019",
+      "tier": "Strong",
+      "note": "Same 2019 camera series and a nine-metre separation. The skyline subjects differ.",
+      "members": [
+        "blind_7982ac141f4f19ca",
+        "blind_317bedadb4dc1a15"
+      ]
+    },
+    {
+      "proposal_id": "cl_fort_canning_path",
+      "title": "Fort Canning path",
+      "tier": "Strong",
+      "note": "The first two path views are 73 seconds apart. The hillside lettering is nearby on the same visit.",
+      "members": [
+        "blind_f282455c61a4a84b",
+        "blind_c315f352d9b71c87",
+        "blind_db0f83b0e486eb5e"
+      ]
+    },
+    {
+      "proposal_id": "cl_raffles_city_atrium",
+      "title": "Raffles City atrium",
+      "tier": "Strong",
+      "note": "Near-identical filename after removing spaces. Both approved labels describe the atrium with palms. Different visits.",
+      "members": [
+        "blind_5516e3fa299e1b55",
+        "blind_6a93261f35a6c668"
+      ]
+    },
+    {
+      "proposal_id": "cl_armenian_church",
+      "title": "Armenian Church",
+      "tier": "Site",
+      "note": "Repeated views of one church. The 2010 sequence, six-shot sequence and 219/482 pair are separate sessions.",
+      "members": [
+        "blind_18a2b76ac492936d",
+        "blind_8693cd7663c33a3e",
+        "blind_a103e5bc08d27091",
+        "blind_799f722a376244e7",
+        "blind_dcd336cdd005a743",
+        "blind_dbe40828cdc5ea8e",
+        "blind_ee475ad245ed1747",
+        "blind_aa016cbef1c53b1d",
+        "blind_994fe9fcc122ccf0",
+        "blind_d4077c93f7025f78",
+        "blind_1e3fb3f4aeda7e75",
+        "blind_76456031b0cc8ff9",
+        "blind_fe308c00b369ee36"
+      ]
+    },
+    {
+      "proposal_id": "cl_sri_veeramakaliamman",
+      "title": "Sri Veeramakaliamman Temple",
+      "tier": "Site",
+      "note": "The first five span midnight in six minutes. Two other pairs are geotagged at the temple. Keep the shrine and entrance views together for site-level evaluation.",
+      "members": [
+        "blind_ed9465c2304ac358",
+        "blind_6f3e851de6f1cae3",
+        "blind_32981cc842db5678",
+        "blind_667eba27f183e1e6",
+        "blind_02808e3594b5a25b",
+        "blind_f7927fcb0cf18725",
+        "blind_71da1ef90e07b92f",
+        "blind_35f50f1f758712b9",
+        "blind_7bb7c95bf922330d",
+        "blind_53dfa1f12815492e",
+        "blind_125f93712e258ae3",
+        "blind_bf3298389ce933e2",
+        "blind_5835e32f45925f99",
+        "blind_609b007f9d5c359b"
+      ]
+    },
+    {
+      "proposal_id": "cl_sri_mariamman",
+      "title": "Sri Mariamman Temple",
+      "tier": "Site",
+      "note": "Extend the sample cluster. 335, 58, 6 and 28 form a 12-minute visit. Check 300 separately before including it.",
+      "members": [
+        "ex_rel_01",
+        "blind_ad9a5df18d1cd6b8",
+        "blind_1a9cb2ddfeecb9ec",
+        "blind_0355b93f7da328c8",
+        "blind_0f320905ac5f281e",
+        "blind_51245fe04cbe1f66",
+        "blind_549f0633aa3cf15f",
+        "blind_6f97b4c3ac8fa637",
+        "blind_d1c2ce0054f13770"
+      ]
+    },
+    {
+      "proposal_id": "cl_thian_hock_keng",
+      "title": "Thian Hock Keng",
+      "tier": "Site",
+      "note": "Multiple courtyard, altar and facade series. Exclude 55 because the adjudication identifies Yu Huang Gong. Nearby directional signs alone are insufficient.",
+      "members": [
+        "blind_75dadd52fb99443c",
+        "blind_216b3c952974efec",
+        "blind_bf107701f80a0bb2",
+        "blind_79f5dfde2abaf69e",
+        "blind_84532cbe8e9dbfd4",
+        "blind_25a0d926eb9dfb31",
+        "blind_2417d09e45e03342",
+        "blind_81f8cdcf87490ea3",
+        "blind_9e45c87f732b4071",
+        "blind_2f2c9db02d092147",
+        "blind_1ca62c228f851066",
+        "blind_886aae23d4f06e74"
+      ]
+    },
+    {
+      "proposal_id": "cl_jewel_vortex",
+      "title": "Jewel Rain Vortex",
+      "tier": "Site",
+      "note": "Two pairs from different visits. All show the same indoor waterfall. Nearby airport signs do not establish another match.",
+      "members": [
+        "blind_089f05f509204980",
+        "blind_1da2b93249bbd5ca",
+        "blind_dd2559571716cd41",
+        "blind_f151bba08ff7c71c"
+      ]
+    },
+    {
+      "proposal_id": "cl_ambiguous_01",
+      "title": "Raffles Hotel",
+      "tier": "Site",
+      "note": "Courtyard, arcade and exterior views. Reuse the sample ID if accepted. Excludes 306, which names a different building.",
+      "members": [
+        "ex_amb_01",
+        "blind_09232832797f5a89",
+        "blind_8e68eec7c4146ef4",
+        "blind_af490dbf14a81670",
+        "blind_d84814f9a7455257",
+        "blind_da552edfe7b9c5c3"
+      ]
+    },
+    {
+      "proposal_id": "cl_victoria_theatre",
+      "title": "Victoria Theatre and Concert Hall",
+      "tier": "Site",
+      "note": "Repeated clock tower and facade views across several years. Exclude the broader museum view at 478.",
+      "members": [
+        "blind_15028381c10c7655",
+        "blind_4867df59207b7ea3",
+        "blind_6bf9d1c71703cdb1",
+        "blind_8f63e02e3d57fcaf",
+        "blind_a3bda1c2f7fbd0d6",
+        "blind_fb839b4123c59d55"
+      ]
+    },
+    {
+      "proposal_id": "cl_national_gallery_sg",
+      "title": "National Gallery Singapore",
+      "tier": "Site",
+      "note": "The two interior images share a date and camera credit. Distrust 374’s camera fix. Use a distinct ID because cl_national_gallery is already attached to an airport control tower sample.",
+      "members": [
+        "blind_4aa1503ccaeaee05",
+        "blind_c8c562db319efb92",
+        "blind_57e9c6a4cf54fbc1",
+        "blind_6145dfb0b51bd5af",
+        "blind_7a7c590c83fe06db",
+        "blind_85d389f4f6518386",
+        "blind_b5ac84ffd1206862"
+      ]
+    },
+    {
+      "proposal_id": "cl_orchard_tang",
+      "title": "Tang Plaza and Orchard junction",
+      "tier": "Site",
+      "note": "Same credited photographer and distinctive tower, six years apart. Compare the viewing directions.",
+      "members": [
+        "blind_1028c01e1c659dc1",
+        "blind_89f4972e5bf8f7e5"
+      ]
+    },
+    {
+      "proposal_id": "cl_ion_orchard",
+      "title": "ION Orchard interiors",
+      "tier": "Site",
+      "note": "39 and 258 are about two minutes apart. 327 is a separate visit and floor.",
+      "members": [
+        "blind_136318ef5855e724",
+        "blind_88a9ee88b7bc8805",
+        "blind_aab51645a6a2ba64"
+      ]
+    },
+    {
+      "proposal_id": "cl_bayfront_view",
+      "title": "Bayfront elevated viewpoints",
+      "tier": "Site",
+      "note": "Camera points within about 35 m across different years. Different skyline subjects. Confirm the viewing platform before grouping.",
+      "members": [
+        "blind_3a58b09c3bd0cc55",
+        "blind_9a36a87b1e172586",
+        "blind_dd282fafc908ba31"
+      ]
+    },
+    {
+      "proposal_id": "cl_orchid_garden",
+      "title": "Botanic Gardens orchid series",
+      "tier": "Site",
+      "note": "Same visit, all camera points within about 105 m. Confirm scope for the heliconia photo.",
+      "members": [
+        "blind_eb6d96ef4d3cd846",
+        "blind_9084a3de614fec79",
+        "blind_d158b04ec1448c84"
+      ]
+    },
+    {
+      "proposal_id": "cl_lower_peirce_check",
+      "title": "Check reservoir identity",
+      "tier": "Check",
+      "note": "Same Panoramio account. Both titles say MacRitchie, but the camera tags lie near Lower Peirce Reservoir. 201 is close to the dam. The shared date is an upload date. Do not group with other MacRitchie photos yet. Compare Commons file Lower Peirce Reservoir Coastal Promenade.jpg.",
+      "members": [
+        "blind_6e3956bcb97b0fd4",
+        "blind_93671a686cf445e2"
+      ]
+    },
+    {
+      "proposal_id": "cl_macritchie_jetty",
+      "title": "MacRitchie waterside pair",
+      "tier": "Check",
+      "note": "Consecutive Panoramio IDs 122892685 and 122892686. Same camera and date, roughly 245 m apart.",
+      "members": [
+        "blind_44ef30a12d263c59",
+        "blind_7a3b00db34d808e8"
+      ]
+    },
+    {
+      "proposal_id": "cl_macritchie_walk",
+      "title": "MacRitchie Reservoir walk",
+      "tier": "Check",
+      "note": "Same named series, frames 14 and 40. Different sections of the walk.",
+      "members": [
+        "blind_a9a2e6c771ebf13c",
+        "blind_8f0ea2523a112ff9"
+      ]
+    },
+    {
+      "proposal_id": "cl_marina_hotels",
+      "title": "Marina hotel street sequence",
+      "tier": "Check",
+      "note": "Frames 29 and 26, 83 seconds apart. Different hotels. Shared sequence alone does not validate either original category.",
+      "members": [
+        "blind_970c7bd5a3acb306",
+        "blind_d9d3d24fae610b49"
+      ]
+    },
+    {
+      "proposal_id": "cl_tampines_july",
+      "title": "Tampines HDB July sequence",
+      "tier": "Check",
+      "note": "Same photographer and numbered series. 31 is over an hour later. Distinct buildings may warrant separate groups.",
+      "members": [
+        "blind_550fe2a0105c5c10",
+        "blind_eeb1ce4808bf0464",
+        "blind_04d40796c52782f0",
+        "blind_a888bd28b08863a3",
+        "blind_1032c4c38a1f34bd"
+      ]
+    },
+    {
+      "proposal_id": "cl_toa_payoh_late",
+      "title": "Toa Payoh later HDB sequence",
+      "tier": "Check",
+      "note": "Same afternoon as the tower series. 143 and 314 are three minutes apart. Check blocks and estates before combining.",
+      "members": [
+        "blind_edc8048c839edf28",
+        "blind_3590d1d9a73ac1ca",
+        "blind_7094ecc1387e91b8",
+        "blind_18a776f4f516d0de",
+        "blind_e6d93f972380556e",
+        "blind_7f23fef2bb4c99b5",
+        "blind_49fea08765339c32",
+        "blind_a33273e7534badfe"
+      ]
+    },
+    {
+      "proposal_id": "cl_tampines_sunshine",
+      "title": "Tampines blocks 717 and 723",
+      "tier": "Check",
+      "note": "Matching date-stamped title format. Different blocks, three minutes apart.",
+      "members": [
+        "blind_e61d9132d3bdbe96",
+        "blind_a3ca059dca37a4e3"
+      ]
+    },
+    {
+      "proposal_id": "cl_kampong_glam_walk",
+      "title": "Kampong Glam street walk",
+      "tier": "Check",
+      "note": "Five streets in seven minutes. A common walk does not prove identical subject matter.",
+      "members": [
+        "blind_7834eab5bb056515",
+        "blind_fa18b672ac2ec268",
+        "blind_2c8670f7957d0b4f",
+        "blind_945af318889c8cab",
+        "blind_61ff61555d542024"
+      ]
+    },
+    {
+      "proposal_id": "cl_chinatown_roads",
+      "title": "Chinatown street pair",
+      "tier": "Check",
+      "note": "Teck Lim Road and Jiak Chuan Road, about four minutes apart. Check the corner buildings.",
+      "members": [
+        "blind_42f673220eba5e64",
+        "blind_a16915aef0a52fc5"
+      ]
+    },
+    {
+      "proposal_id": "cl_little_india_walk",
+      "title": "Little India, 2023",
+      "tier": "Check",
+      "note": "Campbell Lane and Kerbau Road, same visit. Compare 13 against the Kerbau pair.",
+      "members": [
+        "blind_c5232f31b695e229",
+        "blind_087b2daf0b581982"
+      ]
+    },
+    {
+      "proposal_id": "cl_jalan_kayu",
+      "title": "Jalan Kayu walk",
+      "tier": "Check",
+      "note": "One minute apart. Check whether the signs refer to the same stretch.",
+      "members": [
+        "blind_eaabf30dd256f857",
+        "blind_d58aae4760b3758b"
+      ]
+    },
+    {
+      "proposal_id": "cl_kampong_glam_pair",
+      "title": "Aliwal Street and Pahang Street",
+      "tier": "Check",
+      "note": "Same short sequence on adjacent streets. Check for overlapping facades.",
+      "members": [
+        "blind_ad9ac98e86a03d51",
+        "blind_8eeacc289d6ff380"
+      ]
+    },
+    {
+      "proposal_id": "cl_esplanade_foyer",
+      "title": "Esplanade interiors",
+      "tier": "Check",
+      "note": "407 and 56 share a short session. 170 shows a separate concourse view.",
+      "members": [
+        "blind_dceb912b139c702f",
+        "blind_199fc999a8be35a5",
+        "blind_58359e28fae3692a"
+      ]
+    },
+    {
+      "proposal_id": "cl_garden_glasshouse",
+      "title": "Gardens by the Bay outing",
+      "tier": "Check",
+      "note": "Two different photography sessions. Compare conservatory identity before merging.",
+      "members": [
+        "blind_673b6bcbd50c2606",
+        "blind_675a25ec657c6257",
+        "blind_e4dccaf6ea721bd9",
+        "blind_3af08baae9b654b4"
+      ]
+    },
+    {
+      "proposal_id": "cl_chinatown_evening",
+      "title": "Chinatown night walk",
+      "tier": "Check",
+      "note": "Same credit, one minute apart by Commons time. Check the temple identity of 300 before linking the two subjects.",
+      "members": [
+        "blind_9df7158fa8135b6b",
+        "blind_c23181235d2d0427"
+      ]
+    },
+    {
+      "proposal_id": "cl_sg_river",
+      "title": "Singapore River series",
+      "tier": "Check",
+      "note": "Frames 01 and 07, 18 minutes apart. Check shared landmarks.",
+      "members": [
+        "blind_0d905469ce70cde1",
+        "blind_fc534ecb34f551c7"
+      ]
+    },
+    {
+      "proposal_id": "cl_sbg_wider",
+      "title": "Botanic Gardens, wider walk",
+      "tier": "Check",
+      "note": "Opposite ends of the same walk. Compare each against the 2023 Botanic Gardens core before including either.",
+      "members": [
+        "blind_f1e57f7686b28ce2",
+        "blind_e4101124bcddb035"
+      ]
+    },
+    {
+      "proposal_id": "cl_archive_plates",
+      "title": "Photographic Views of Singapore",
+      "tier": "Check",
+      "note": "Consecutive historical plates 18 and 19. Shared publication, different scenes.",
+      "members": [
+        "blind_3286f7952bd4fd52",
+        "blind_37cc26f931a0ecd6"
+      ]
+    },
+    {
+      "proposal_id": "cl_archive_f01140",
+      "title": "Historical album F01140",
+      "tier": "Check",
+      "note": "Same catalogue prefix. Album-level link only.",
+      "members": [
+        "blind_5be6d298b856dcaa",
+        "blind_9f05cbd52dad17bc",
+        "blind_b15e3a69cef5821e"
+      ]
+    },
+    {
+      "proposal_id": "cl_archive_aa3188",
+      "title": "Historical album AA3188",
+      "tier": "Check",
+      "note": "Same catalogue prefix. Album-level link only.",
+      "members": [
+        "blind_74c4c465f965a0b7",
+        "blind_e18c94700903db28",
+        "blind_fc8d8e5cb40d185c"
+      ]
+    }
+  ]
+}

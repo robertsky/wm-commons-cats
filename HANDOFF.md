@@ -1,14 +1,24 @@
-# Phase 3 benchmark comparison complete & adjudication in progress (36/89) - ready-for-handoff
+# Phase 3 benchmark comparison complete & adjudication in progress (48/106 recorded) - ready-for-handoff
 
-Phase 3 benchmark code, all nine blind-vs-Commons comparison batches (486/486), adjudication queue, draft alias table, browser adjudication/alias UI and 36/89 saved adjudications are committed on `trunk` and pushed. Original data (`blind_assessments.json`, `blind_sources.json`, `blind_queue.json`) and Commons untouched. No jobs running.
+Phase 3 benchmark code, all nine blind-vs-Commons comparison batches (486/486), adjudication queue, draft alias table, browser adjudication/alias UI and 48/106 saved adjudications are included in this checkpoint on `trunk`. Original data (`blind_assessments.json`, `blind_sources.json`, `blind_queue.json`) and Commons untouched. Updated review server on port 8766.
 
-Adjudication progress in `benchmarks/v1/adjudications.json`: 36/89 unique items approved — P1 blind conflicts 7/7, P2 collisions/negative matches 5/5, P3a Commons mis-categorisations 6/6 (all 7 incl. 397), P3b other reviews 18/30 (12 remaining), P4 candidate additions 0/41. Alias table decisions (`benchmarks/v1/alias_table.json`) not yet started (21 verified redirects, 40 snapshot-verified normalisations, 26 unresolved recurring missing titles in `alias_table_draft.json`).
+Adjudication progress in `benchmarks/v1/adjudications.json`: 48/106 recorded (47 approved, one deferred at position 308) — P1 blind conflicts 7/7, P2 collisions/negative matches 5/5, P3a Commons mis-categorisations 6/6 (all 7 incl. 397), P3b other reviews 30/30 recorded, P4 candidate additions 0/41, P5 GPS additions 0/17. Second pass 0/382. Alias table decisions (`benchmarks/v1/alias_table.json`) not yet started (21 verified redirects, 40 snapshot-verified normalisations, 26 unresolved recurring missing titles in `alias_table_draft.json`).
 
 Cross-batch Python verification passed across all 486 unique positions, example IDs and page IDs, confirming unchanged `blind_assessments.json` SHA-256 (`d89dd3d33971b01c2784003454880eb29c40f278b930428c89fe31e07e6ceb86`) and `blind_sources.json` SHA-256 (`c8f63e36f3950640a5717b05c5b307fe4727436d1879df110c4dcbe470c6713b`), JSON round-trip, schema parity, local JPEG SHA-256, original SHA-1, revisions, source category visible membership and 54 PermanentLink rows per batch. Totals across 486 files: 142/805 applicable labels literally matched across 132 files; 260 missing applicable; 2 negative matches (14, 397); 2 positive-negative redirect collisions (21, 307); 2 alternative redirect collisions (4, 214). Findings: `context` 294, `vocabulary` 73, `candidate` 41, `review` 39, `match` 17, `alias` 15, `conflict` 7.
 
+## Local GPS audit complete
+At ee48dce on trunk, preserved the user’s local adjudications. Local-only report in var/gps/index.html and review.json. Commons metadata checked 2026-12-28 via fetch.py using the authorized project user-agent. All 486 source SHA-1s matched. Embedded pairs 166, Commons camera only 50, object only 4, neither 266. Checked 15 additional real photos separately. Three synthetic fixtures excluded. No Commons edits. Rebuild offline with .venv/Scripts/python.exe var/gps/audit.py then var/gps/report.py using the same interpreter. Source manifest hash matched, assessment hash matched with LF normalization. node var/gps/check.cjs passed seven filter checks.  Review flagged locations, especially 374, 243, 456 and the repeated generic pin, then compare 427 with 105 and 216. Keep GPS outside blind inputs.
+
+## Adjudication interface
+
+Changes in src/sg_cats/adapters/inbound/api.py, benchmarks/v1/adjudication_queue.json, benchmarks/README.md and tests/integration/test_benchmark_phase3.py. GPS audit remains local. Added 15 benchmark rows and two sample IDs with null positions, kept original priorities. All other comparison rows feed Remaining photos. Pre-existing user decisions unchanged. Live node var/gps/live.cjs passed map links, filters, previews and queue counts. All eight tests passed with .venv/Scripts/python.exe -m pytest tests/integration/test_benchmark_phase3.py -q, including all 486 image hashes. node var/gps/flow.cjs passed simulated completion and resume.
+
+## Beach Road cluster
+Positions 105, 216 and 427 share cluster_id cl_beach_road_parkroyal_bridge in benchmarks/v1/adjudication_queue.json. Preserve this field from the merged queue when promoting decisions. Both local API instances returned exactly these three IDs. assign_grouped_splits kept them together for three seeds (default held_out). No bundle frozen.
+
 ## Next concrete actions
 
-1. Start the local UI (`.venv/Scripts/python.exe -m sg_cats serve --port 8766`, outside sandbox) and open `http://127.0.0.1:8766/benchmark` to finish the remaining 53 adjudication items (12 P3b reviews, 41 P4 candidates) and approve/edit `alias_table.json` in the **Alias table** tab.
+1. Use the updated server at http://127.0.0.1:8766/benchmark#adjudication (restart with .venv/Scripts/python.exe -m sg_cats serve --port 8766 if needed). The original server on 8765 predates these changes. Review 58 pending priority items, then 382 remaining photos in #remaining. Resolve deferred 308 and review aliases.
 2. Complete privacy review, cluster assignment (`cluster_id`) and promotion of adjudicated records into the frozen Phase 3 ground-truth bundle.
 3. Keep Commons read-only until explicit editorial approval is given.
 
@@ -48,3 +58,27 @@ Added Blind queue tab and API in src/sg_cats/adapters/inbound/api.py, integratio
 - Repository benchmark definitions: `benchmarks/README.md`, `benchmarks/v1/sample_examples.json`, `benchmarks/v1/privacy_fixtures.json`, `benchmarks/v1/adversarial_fixtures.json`
 - Tests: `tests/unit/evaluation/test_evaluation_domain.py`, `tests/integration/observability/test_langfuse_phase3.py`, `tests/security/test_adversarial_suite.py`, `tests/integration/test_benchmark_phase3.py`
 - Docs: `DECISIONS.md`, `HANDOFF.md`
+
+## Cluster candidate audit
+Local-only var/clusters/index.html and proposals.json cover 501 photos and 125,250 pairs. Rebuild offline with .venv/Scripts/python.exe var/clusters/report.py. node var/clusters/verify.cjs passed eight filters and membership checks. Review the 58 pending proposals, especially 481/ex_sign_01 and 201/278. Avoid cl_national_gallery already used by airport sample. Beach Road unchanged. No running audit jobs.
+
+
+## Cluster review live
+On trunk ee48dce, 152 and 417 approved as cl_mbs_evening_crop in benchmarks/v1/cluster_decisions.json. Review remaining 58 via http://127.0.0.1:8766/benchmark#clusters. Portable suggestions in benchmarks/v1/cluster_proposals.json. API joins approved IDs to priority and remaining records. Adjudications untouched. Changes in src/sg_cats/adapters/inbound/api.py, cluster_review.py and cluster_review.js, pyproject.toml, benchmarks/README.md and tests/integration/test_cluster_review.py. Eight integration tests passed with pytest tests/integration/test_cluster_review.py tests/integration/test_benchmark_phase3.py -q -k "not blind_collection". node var/clusters/live.cjs verified live assignments and simulated edit, draft, approval and rejection. No browser visual check.
+
+
+## Direct cluster editing
+Adjudication and Remaining photos on port 8766 now create and extend approved groups through /benchmark/clusters/assign without saving photo labels. Manual groups and edits live in benchmarks/v1/cluster_decisions.json. Same code and test paths as above. Nine targeted tests passed including stale membership and fixed group protection. node var/clusters/assign_live.cjs exercises the live page scripts with simulated saves. Real decisions unchanged. No visual browser test.
+
+
+## Inline cluster proposals
+Adjudication and Remaining photos on 8766 show all proposals matching current membership. Decisions use the existing cluster API, with the shared editor moved into a dialog for edits. Changed src/sg_cats/adapters/inbound/api.py and cluster_review.js plus benchmarks/README.md. Nine targeted integration checks passed with the same pytest command above. node var/clusters/inline_live.cjs, live.cjs and assign_live.cjs passed against live data with simulated mutations. Both decision files retained their hashes. No browser visual check. Review the remaining proposals in context or via #clusters.
+
+
+## Proposal badges and filtering
+On port 8766, both right-hand lists now flag pending and draft cluster proposals and filter independently of photo review status. Changes in src/sg_cats/adapters/inbound/api.py, cluster_review.js and benchmarks/README.md. Nine targeted pytest tests and node var/clusters/{badges,inline_live,live,assign_live}.cjs passed using simulated writes. 42 priority and 166 remaining photos have open proposals at this checkpoint. Decision hashes unchanged. No browser visual check.
+
+## Cluster photo navigation
+On port 8766, inline proposal thumbnails jump by example ID across review queues and bundled samples. Back restores prior photos and filters. Per-tab sessionStorage retains navigation and per-photo form drafts through reloads. Save clears the submitted draft, discard restores initial fields, and blocked storage falls back to memory. Tested served scripts with simulated reload, navigation, isolation, late saves and discard. Nine integration tests passed. Decision files unchanged.
+
+Resume at http://127.0.0.1:8766/benchmark#adjudication with P4 candidate additions. The review server remains running locally. Browser drafts and local GPS audits are outside Git.
